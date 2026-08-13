@@ -91,9 +91,20 @@ Ajith confirmed: Arpitha's design instructions and exports outrank the PDF; the 
 - The `Footer.png` design export still carries the TBH Education prototype disclaimer and "Register for 2028 admissions updates" CTA; the build uses the locked copy (UGC line, "Register your interest"), but the design file should be updated so nobody reapplies it
 - The tab-bar export spells its CTA "Regsiter your interest"; the build keeps "Register your interest" per the locked copy
 
+### Update, 14 Aug (later): Harsh's suggested edits found and applied
+
+The review-copy doc contains **suggestion-mode edits**; every plain-text export flattens them by concatenating deleted and inserted characters, which is what produced "INR 125 lakh", "INR 1425 lakh", and "entrepreneursfounders" in earlier reads. Rendering the doc's PDF export and isolating the suggestion-coloured spans (#137333) resolved them:
+
+- **Fees (applied)**: 15 struck → 12 inserted; 25 struck → 14 inserted. The page now reads **Indian student: INR 12 lakh/year · International student: INR 14 lakh/year**. The 15/25 in the build handoff and the PDF are superseded.
+- **Persona sentence (already correct)**: original "…consultants, or founders" with "aspiring entrepreneurs" and "minimum" inserted — the accepted state is exactly what the build has carried since v1.
+
+Those are the only two suggestion sites in the doc. After applying, all 48 copy blocks were re-verified verbatim against the rendered page, with a stale-value sweep confirming no "INR 15 lakh", "INR 25 lakh", "founders", or superseded phrasing anywhere.
+
+Note: the suggestions are still open (unaccepted) in the doc; the build reflects their accepted state per Ajith's direction.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
-2. **Career support wording.** Harsh's open comment above.
+2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").
 
 ## Not verified / open
 - Derailed webfont: no font files supplied — `@font-face` hook still commented, Helvetica Neue bold interim stands
