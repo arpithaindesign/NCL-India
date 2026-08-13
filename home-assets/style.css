@@ -392,6 +392,7 @@ a {
   align-items: center;
   width: 100%;
   padding: var(--section-padding);
+  padding-bottom: calc(var(--section-padding) / 2);
   background: var(--colour-background);
 }
 
@@ -432,6 +433,7 @@ a {
   gap: 24px;
   width: 100%;
   padding: var(--section-padding);
+  padding-top: calc(var(--section-padding) / 2);
   background: var(--colour-background);
 }
 
@@ -447,9 +449,9 @@ a {
   margin: 0;
   font-family: var(--font-heading);
   font-weight: var(--text-heading-weight);
-  font-size: var(--text-heading2-size);
-  line-height: var(--text-heading2-line-height);
-  letter-spacing: var(--text-heading2-letter-spacing);
+  font-size: var(--text-subheading-size);
+  line-height: var(--text-subheading-line-height);
+  letter-spacing: var(--text-subheading-letter-spacing);
   color: #051435;
 }
 
