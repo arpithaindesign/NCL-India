@@ -102,6 +102,10 @@ Those are the only two suggestion sites in the doc. After applying, all 48 copy 
 
 Note: the suggestions are still open (unaccepted) in the doc; the build reflects their accepted state per Ajith's direction.
 
+### Update, 14 Aug (later still): immersion card row redesigned at Ajith's request
+
+A deliberate divergence from the mock, requested with a free hand ("don't mind Arpitha's system for now"): one shared 28px inner margin for headings and body, photos full-bleed to the card edges (kills the one-sided offset sliver), all three cards in tint with equal emphasis (navy middle flattened), and crop focus kept on the subjects — card 3's crop pinned hard left so the Apple-branded laptop stays out of frame at all rendered sizes. Logged in `design-notes-for-arpitha.md` for her to ratify or counter-propose.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").

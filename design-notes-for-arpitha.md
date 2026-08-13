@@ -3,9 +3,9 @@ From the UMM build session, 14 August 2026. These are the points we deliberately
 
 ## Immersion cards (International study / Paid placement / Short-term global projects)
 
-1. **Internal alignment.** Each card carries three left edges: the card edge, the text at ~12px, and the photo at ~48px. Nothing inside the card aligns with anything else, and because the photo is flush right and bottom, the inset exists only on one side, so it can read as accidental rather than as an offset-frame motif. Suggestion: either align text and photo to one shared inner margin, or push the text inset to match the photo's 48px so the offset reads deliberate. We built the two-edge treatment as per the mock.
+1. **Internal alignment.** Each card in the mock carries three left edges: the card edge, the text at ~12px, and the photo at ~48px, with the photo flush right and bottom, so the inset exists on one side only. **Update 14 Aug: at Ajith's request the build now diverges from the mock here** — one shared 28px inner margin for all text, photos full-bleed to the card edges. Review the live page and either ratify or propose the offset treatment with a consistent internal grid.
 
-2. **Emphasis logic.** The navy middle card strongly signals "flagship", but nothing else supports the emphasis: no tag, no CTA, same body structure as its neighbours. If Paid placement is the hero route, consider a supporting signal; if the three routes are equal, consider tint for all three.
+2. **Emphasis logic.** The mock's navy middle card signals "flagship", but nothing supports the emphasis: no tag, no CTA, same body structure. **Update 14 Aug: the build now renders all three cards in tint, equal emphasis, per Ajith.** If Paid placement should be the hero route, it needs a supporting signal (tag or CTA) plus the navy back.
 
 3. **Art direction on the photos.** The human scale jumps card to card (waist-up centre, full scene right, three-quarter left), which keeps the row from reading as a set. A consistent framing distance across the three would help. In the build we adjusted crop focus with CSS (`object-position`) as a stopgap: card 1 now crops toward the student rather than the staircase, card 3 crops left.
 
