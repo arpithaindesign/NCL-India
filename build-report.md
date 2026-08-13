@@ -59,7 +59,27 @@ Measured against PDF word/pixel coordinates at the 1728 frame; all now within ±
 - All 7 in-page anchors resolve and scroll; accordions toggle by click and keyboard (aria-expanded wired); focus-visible outlines on both light and dark surfaces
 - Copy compared against the locked doc, not the PDF (PDF carries superseded copy)
 
+## Update, 13 Aug: design assets wired in
+
+Assets from the Drive folder (`icons and logo`, `imagery`, `components`, owner arpitha.indesign@gmail.com) are downloaded to `assets/` and live in the page. Component reference exports are in `design-refs/` for comparison; they are not embedded.
+
+**Placeholders replaced**: masthead cover photo, university logo (top nav and footer, transparent PNG with white wordmark), three immersion photos (student mobility, work placement, global projects), closing-block photo, three accreditor badges (AACSB, AMBA, EQUIS), eight employer logos (Accenture, Whitbread, Capita, EY, KPMG, Amazon, Barclays, British Airways), and all twelve icons: six career-role icons and six benefit icons, mapped in PDF order. The icon PNGs carry their own tint circle in the alpha channel (20% on role icons, 80% on benefit icons), so they are used as supplied.
+
+**Copy recovered from the design**: the six accordion module descriptions, previously the placeholder "Module description — from design", are now the real text from the `Mod 1`–`Mod 6` component exports.
+
+**Design note applied** (`instructions` file in the folder): the in-page tab bar is now sticky and acts as the main navigation; the active tab underline is the tint accent #cde8f6, not white (this was a genuine error in the first build, confirmed against the PDF); the two study/focus cards hold equal height; top-nav side margin is 80px.
+
+**Accordion interaction**: the design note asks for hover-expand reverting on mouseleave; the build handoff requires click/tap because hover never fires on touch. Both are wired. Hover drives it on hover-capable pointers, click pins a row open (so clicking an already-hovered row does not collapse it), and keyboard focus opens. The cards reserve the tallest expanded height, so expanding never shifts the page.
+
+### Conflicts that need your decision
+1. **Footer copy.** The `Footer.png` design export carries a prototype disclaimer: "TBH Education prepared this site to illustrate proposed messaging and structure… TBH Education, August 2026." with the CTA "Register for 2028 admissions updates". The locked copy has the UGC regulatory line and "Register your interest". **The locked copy is what is in the build.** These look like two different things (a pitch-prototype disclaimer vs the real regulatory footer) rather than a revision, so confirm which belongs on this page.
+2. **Employer strip claim.** With real logos supplied, the strip label is now the PDF's "A few of the businesses that have hired our graduates", marked `.pending`: the India campus has no graduates yet (first intake 2028), so this claim needs approval or a rewrite.
+3. **"Prototype" tag.** The supplied logo lockup has "Prototype" set beside "India campus" and it renders in both the nav and the footer. Intentional for the prototype, but it ships if nobody removes it.
+4. **Nav band height.** `Nav Bar.png` exports at a 64px band; the PDF and the build use 80px. Left at the PDF value per the note to check before changing heights.
+5. The design's tab-bar export spells the CTA "Regsiter your interest". Kept as "Register your interest" per the locked copy.
+
 ## Not verified / open
-- Derailed webfont: no font files in the folder — `@font-face` hook still commented, Helvetica Neue bold interim stands
-- Accreditor logos, employer logos, all photography: placeholders by design
+- Derailed webfont: no font files supplied — `@font-face` hook still commented, Helvetica Neue bold interim stands
+- Accreditor card descriptions: logos supplied, wording still pending from the accreditors
+- Related-courses photography: no images supplied, three placeholders remain
 - Fee values, grade values, eligibility boards, 1% claim, careers-service claims: rendered but pending confirmation as marked
