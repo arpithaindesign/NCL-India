@@ -34,6 +34,13 @@ document.querySelectorAll('.pathway-card__toggle').forEach((toggle) => {
   toggle.addEventListener('click', () => {
     const card = toggle.closest('.pathway-card');
     const expanded = card.getAttribute('data-expanded') === 'true';
+    if (!expanded) {
+      // one open at a time: fold any open sibling as this one unfolds
+      card.closest('.pathway-accordion').querySelectorAll('.pathway-card[data-expanded="true"]').forEach((open) => {
+        open.setAttribute('data-expanded', 'false');
+        open.querySelector('.pathway-card__toggle').setAttribute('aria-expanded', 'false');
+      });
+    }
     card.setAttribute('data-expanded', String(!expanded));
     toggle.setAttribute('aria-expanded', String(!expanded));
   });

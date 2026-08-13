@@ -1223,7 +1223,11 @@ a {
   background: #051435;
   border: 1px solid #051435;
   box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
-  transition: background-color 0.2s ease, border-color 0.2s ease;
+  transition: background-color 220ms ease, border-color 220ms ease;
+}
+
+.pathway-card[data-expanded="true"] {
+  transition-duration: 320ms;
 }
 
 .pathway-card__toggle {
@@ -1246,23 +1250,41 @@ a {
   line-height: var(--text-subheading-line-height);
   letter-spacing: var(--text-subheading-letter-spacing);
   color: #fbfbfb;
-  transition: color 0.2s ease;
+  transition: color 320ms ease;
 }
 
 .pathway-card__icon {
   flex-shrink: 0;
   display: flex;
   color: #fbfbfb;
-  transition: color 0.2s ease;
+  transition: color 320ms ease;
 }
 
+/* the plus rotates into an x on the same clock; the swap glyph is retired */
 .pathway-card__icon .icon-x {
   display: none;
+}
+.pathway-card__icon .icon-plus {
+  transition: transform 320ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.pathway-card[data-expanded="true"] .pathway-card__icon .icon-plus {
+  transform: rotate(45deg);
 }
 
 .pathway-card:not([data-expanded="true"]):hover .pathway-card__icon,
 .pathway-card:not([data-expanded="true"]):focus-within .pathway-card__icon {
   color: var(--primary-midblue-heading);
+}
+
+.pathway-card__panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 220ms ease;
+}
+
+.pathway-card__panel-inner {
+  overflow: hidden;
+  min-height: 0;
 }
 
 .pathway-card__summary,
@@ -1273,6 +1295,9 @@ a {
   font-size: var(--text-body-size);
   line-height: var(--text-body-line-height);
   letter-spacing: var(--text-body-letter-spacing);
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 160ms ease, transform 160ms ease;
 }
 
 .pathway-card__summary {
@@ -1280,8 +1305,18 @@ a {
 }
 
 .pathway-card__desc {
-  display: none;
   color: var(--text-body-colour);
+}
+
+/* collapsed: the summary panel is the open one */
+.pathway-card:not([data-expanded="true"]) .pathway-card__panel--summary {
+  grid-template-rows: 1fr;
+  transition-duration: 320ms;
+}
+.pathway-card:not([data-expanded="true"]) .pathway-card__summary {
+  opacity: 1;
+  transform: none;
+  transition: opacity 240ms ease 100ms, transform 240ms cubic-bezier(0.22, 0.61, 0.36, 1) 100ms;
 }
 
 .pathway-card[data-expanded="true"] {
@@ -1296,21 +1331,16 @@ a {
   color: #000000;
 }
 
-.pathway-card[data-expanded="true"] .icon-plus {
-  display: none;
-}
-
-.pathway-card[data-expanded="true"] .icon-x {
-  display: block;
-}
-
-.pathway-card[data-expanded="true"] .pathway-card__summary {
-  display: none;
+.pathway-card[data-expanded="true"] .pathway-card__panel--desc {
+  grid-template-rows: 1fr;
+  transition-duration: 320ms;
 }
 
 .pathway-card[data-expanded="true"] .pathway-card__desc {
-  display: block;
+  opacity: 1;
+  transform: none;
   color: var(--colour-text-accentbkgnd);
+  transition: opacity 240ms ease 100ms, transform 240ms cubic-bezier(0.22, 0.61, 0.36, 1) 100ms;
 }
 
 .pathway__cta-row {
@@ -2271,6 +2301,15 @@ a {
 @media (prefers-reduced-motion: reduce) {
   .hero__content {
     animation: none;
+  }
+  .pathway-card,
+  .pathway-card__title,
+  .pathway-card__icon,
+  .pathway-card__icon .icon-plus,
+  .pathway-card__panel,
+  .pathway-card__summary,
+  .pathway-card__desc {
+    transition: none;
   }
   .cta__icon {
     transition: none;
