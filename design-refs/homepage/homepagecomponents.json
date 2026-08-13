@@ -1,0 +1,6669 @@
+{
+  "extractedAt": "2026-08-13T11:14:49.063Z",
+  "figmaFileKey": "",
+  "figmaFileName": "Newcastle India_Website Plan",
+  "pageId": "841:1232",
+  "pageName": "Mainpage v3.0",
+  "components": [
+    {
+      "componentName": "Student mobility",
+      "description": "",
+      "componentSetId": "1082:5500",
+      "variantProperties": [
+        {
+          "name": "Property 1",
+          "values": [
+            "Default",
+            "Expand",
+            "Variant3"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Property 1": {
+            "propName": "property 1",
+            "type": "enum",
+            "values": [
+              "default",
+              "expand",
+              "variant3"
+            ],
+            "default": "default"
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1082:5499",
+          "properties": {
+            "Property 1": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 640,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#051435"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1082:5567",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Student exchange",
+              "content": "Student exchange",
+              "textStyleName": "Text-Subheading",
+              "textStyleId": "S:07d6de840d0228e2ad2faf485990e3d685a258cc,",
+              "fontFamily": "Derailed",
+              "fontSize": 28,
+              "fontWeight": "Bold",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.4000000059604645
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            },
+            {
+              "name": "A year at any of the 250+ partner universities abroad",
+              "content": "A year at any of the 250+ partner universities abroad",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 12,
+            "paddingBottom": 24,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 24,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": []
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#051435",
+              "weight": 1,
+              "align": "OUTSIDE"
+            }
+          ],
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "variableName": null,
+              "variableId": null,
+              "color": "rgba(0, 0, 0, 0.25)",
+              "offset": {
+                "x": 0,
+                "y": 4
+              },
+              "radius": 4,
+              "spread": 0
+            }
+          ],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1158:6949",
+          "properties": {
+            "Property 1": "Variant3"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 640,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#051435"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1158:6957",
+              "fallbackSvg": null,
+              "size": 18.000003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#0173BC"
+              }
+            },
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1158:6958",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#0173BC"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Student exchange",
+              "content": "Student exchange",
+              "textStyleName": "Text-Subheading",
+              "textStyleId": "S:07d6de840d0228e2ad2faf485990e3d685a258cc,",
+              "fontFamily": "Derailed",
+              "fontSize": 28,
+              "fontWeight": "Bold",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.4000000059604645
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            },
+            {
+              "name": "A year at any of the 250+ partner universities abroad",
+              "content": "A year at any of the 250+ partner universities abroad",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 12,
+            "paddingBottom": 24,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 24,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": []
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#051435",
+              "weight": 1,
+              "align": "OUTSIDE"
+            }
+          ],
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "variableName": null,
+              "variableId": null,
+              "color": "rgba(0, 0, 0, 0.25)",
+              "offset": {
+                "x": 0,
+                "y": 4
+              },
+              "radius": 4,
+              "spread": 0
+            }
+          ],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1082:5501",
+          "properties": {
+            "Property 1": "Expand"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 640,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1082:5577",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Student exchange",
+              "content": "Student exchange",
+              "textStyleName": "Text-Subheading",
+              "textStyleId": "S:07d6de840d0228e2ad2faf485990e3d685a258cc,",
+              "fontFamily": "Derailed",
+              "fontSize": 28,
+              "fontWeight": "Bold",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.4000000059604645
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            },
+            {
+              "name": "You spend a year of your degree at a partner university abroad. You live there, you study there, and you return for your final year.",
+              "content": "You spend a year of your degree at a partner university abroad. You live there, you study there, and you return for your final year.",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 12,
+            "paddingBottom": 24,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 24,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": []
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#051435",
+              "weight": 1,
+              "align": "OUTSIDE"
+            }
+          ],
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "variableName": null,
+              "variableId": null,
+              "color": "rgba(0, 0, 0, 0.25)",
+              "offset": {
+                "x": 0,
+                "y": 4
+              },
+              "radius": 4,
+              "spread": 0
+            }
+          ],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "Property 1=Default",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 309",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 312",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Student exchange",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "A year at any of the 250+ partner universities abroad",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Property 1=Variant3",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 309",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 312",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Student exchange",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "A year at any of the 250+ partner universities abroad",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Property 1=Expand",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 309",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 313",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Student exchange",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "XCircle",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "You spend a year of your degree at a partner university abroad. You live there, you study there, and you return for your final year.",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "Paid placement",
+      "description": "",
+      "componentSetId": "1082:5513",
+      "variantProperties": [
+        {
+          "name": "Property 1",
+          "values": [
+            "Default",
+            "Expand",
+            "Variant3"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Property 1": {
+            "propName": "property 1",
+            "type": "enum",
+            "values": [
+              "default",
+              "expand",
+              "variant3"
+            ],
+            "default": "default"
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1082:5514",
+          "properties": {
+            "Property 1": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 640,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#051435"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1082:5581",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Paid placement",
+              "content": "Paid placement",
+              "textStyleName": "Text-Subheading",
+              "textStyleId": "S:07d6de840d0228e2ad2faf485990e3d685a258cc,",
+              "fontFamily": "Derailed",
+              "fontSize": 28,
+              "fontWeight": "Bold",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.4000000059604645
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            },
+            {
+              "name": "A year in industry",
+              "content": "A year in industry",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 12,
+            "paddingBottom": 24,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 24,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": []
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#051435",
+              "weight": 1,
+              "align": "OUTSIDE"
+            }
+          ],
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "variableName": null,
+              "variableId": null,
+              "color": "rgba(0, 0, 0, 0.25)",
+              "offset": {
+                "x": 0,
+                "y": 4
+              },
+              "radius": 4,
+              "spread": 0
+            }
+          ],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1158:6966",
+          "properties": {
+            "Property 1": "Variant3"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 640,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#051435"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1158:6974",
+              "fallbackSvg": null,
+              "size": 18.000003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#0173BC"
+              }
+            },
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1158:6975",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#0173BC"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Paid placement",
+              "content": "Paid placement",
+              "textStyleName": "Text-Subheading",
+              "textStyleId": "S:07d6de840d0228e2ad2faf485990e3d685a258cc,",
+              "fontFamily": "Derailed",
+              "fontSize": 28,
+              "fontWeight": "Bold",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.4000000059604645
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            },
+            {
+              "name": "A year in industry",
+              "content": "A year in industry",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 12,
+            "paddingBottom": 24,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 24,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": []
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#051435",
+              "weight": 1,
+              "align": "OUTSIDE"
+            }
+          ],
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "variableName": null,
+              "variableId": null,
+              "color": "rgba(0, 0, 0, 0.25)",
+              "offset": {
+                "x": 0,
+                "y": 4
+              },
+              "radius": 4,
+              "spread": 0
+            }
+          ],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1082:5520",
+          "properties": {
+            "Property 1": "Expand"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 640,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1082:5591",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Paid placement",
+              "content": "Paid placement",
+              "textStyleName": "Text-Subheading",
+              "textStyleId": "S:07d6de840d0228e2ad2faf485990e3d685a258cc,",
+              "fontFamily": "Derailed",
+              "fontSize": 28,
+              "fontWeight": "Bold",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.4000000059604645
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            },
+            {
+              "name": "A full-time paid role with one of Newcastle's industry partners. You graduate with a year of real work on your record.",
+              "content": "A full-time paid role with one of Newcastle's industry partners. You graduate with a year of real work on your record.",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 12,
+            "paddingBottom": 24,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 24,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": []
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#051435",
+              "weight": 1,
+              "align": "OUTSIDE"
+            }
+          ],
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "variableName": null,
+              "variableId": null,
+              "color": "rgba(0, 0, 0, 0.25)",
+              "offset": {
+                "x": 0,
+                "y": 4
+              },
+              "radius": 4,
+              "spread": 0
+            }
+          ],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "Property 1=Default",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 309",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 314",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Paid placement",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "A year in industry",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Property 1=Variant3",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 309",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 314",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Paid placement",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "A year in industry",
+          "visibleWhen": {
+            "Property 1": "Variant3"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Property 1=Expand",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 309",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 315",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Paid placement",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "XCircle",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "A full-time paid role with one of Newcastle's industry partners. You graduate with a year of real work on your record.",
+          "visibleWhen": {
+            "Property 1": "Expand"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "problembased learning",
+      "description": "",
+      "componentSetId": "1811:2541",
+      "variantProperties": [
+        {
+          "name": "Property 1",
+          "values": [
+            "Default",
+            "hover"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Property 1": {
+            "propName": "property 1",
+            "type": "enum",
+            "values": [
+              "default",
+              "hover"
+            ],
+            "default": "default"
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1811:2540",
+          "properties": {
+            "Property 1": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 374,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 360,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#FFFFFF"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1811:2538",
+              "fallbackSvg": null,
+              "size": 80,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#051435"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Problem based learning",
+              "content": "Problem based learning",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Investigate and respond to organisational challenges with faculty facilitating learning.",
+              "content": "Investigate and respond to organisational challenges with faculty facilitating learning.",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 24,
+            "paddingBottom": 24,
+            "paddingLeft": 24,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 48,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 400",
+                  "Crosshair"
+                ],
+                "value": 48,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1811:2542",
+          "properties": {
+            "Property 1": "hover"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 374,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 360,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1817:2764",
+              "fallbackSvg": null,
+              "size": 120,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#051435"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Problem based learning",
+              "content": "Problem based learning",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Investigate and respond to organisational challenges with faculty facilitating learning.",
+              "content": "Investigate and respond to organisational challenges with faculty facilitating learning.",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 24,
+            "paddingBottom": 24,
+            "paddingLeft": 24,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 48,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 400",
+                  "Crosshair"
+                ],
+                "value": 48,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "Property 1=Default",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 400",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 399",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Problem based learning",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 398",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Investigate and respond to organisational challenges with faculty facilitating learning.",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Crosshair",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Property 1=hover",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 400",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 399",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Problem based learning",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 398",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Investigate and respond to organisational challenges with faculty facilitating learning.",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Crosshair",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "collaborative learning",
+      "description": "",
+      "componentSetId": "1811:2560",
+      "variantProperties": [
+        {
+          "name": "Property 1",
+          "values": [
+            "Default",
+            "hover"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Property 1": {
+            "propName": "property 1",
+            "type": "enum",
+            "values": [
+              "default",
+              "hover"
+            ],
+            "default": "default"
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1811:2561",
+          "properties": {
+            "Property 1": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 374,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 360,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#FFFFFF"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1811:2580",
+              "fallbackSvg": null,
+              "size": 65.00941467285156,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Collaborative learning",
+              "content": "Collaborative learning",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Work together in groups to research, plan, and solve problems in a social, peer-learning environment.",
+              "content": "Work together in groups to research, plan, and solve problems in a social, peer-learning environment.",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 24,
+            "paddingBottom": 24,
+            "paddingLeft": 24,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 48,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 400",
+                  "Crosshair"
+                ],
+                "value": 48,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1811:2569",
+          "properties": {
+            "Property 1": "hover"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 374,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 360,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1811:2583",
+              "fallbackSvg": null,
+              "size": 97.51412200927734,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Collaborative learning",
+              "content": "Collaborative learning",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Work together in groups to research, plan, and solve problems in a social, peer-learning environment.",
+              "content": "Work together in groups to research, plan, and solve problems in a social, peer-learning environment.",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 24,
+            "paddingBottom": 24,
+            "paddingLeft": 24,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 48,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 400",
+                  "Crosshair"
+                ],
+                "value": 48,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "Property 1=Default",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 400",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 399",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Collaborative learning",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 398",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Work together in groups to research, plan, and solve problems in a social, peer-learning environment.",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Crosshair",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "UsersFour",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Property 1=hover",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 400",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 399",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Collaborative learning",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 398",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Work together in groups to research, plan, and solve problems in a social, peer-learning environment.",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Crosshair",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "UsersFour",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "experiential leanirng",
+      "description": "",
+      "componentSetId": "1811:2594",
+      "variantProperties": [
+        {
+          "name": "Property 1",
+          "values": [
+            "Default",
+            "hover"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Property 1": {
+            "propName": "property 1",
+            "type": "enum",
+            "values": [
+              "default",
+              "hover"
+            ],
+            "default": "default"
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1811:2595",
+          "properties": {
+            "Property 1": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 374,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 360,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#FFFFFF"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1815:2634",
+              "fallbackSvg": null,
+              "size": 62.5019645690918,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Experiential learning",
+              "content": "Experiential learning",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Learn through structured experiences with labs, fieldwork, placements, simulations, studios, community projects.",
+              "content": "Learn through structured experiences with labs, fieldwork, placements, simulations, studios, community projects.",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 24,
+            "paddingBottom": 24,
+            "paddingLeft": 24,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 48,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 400",
+                  "Crosshair"
+                ],
+                "value": 48,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1811:2604",
+          "properties": {
+            "Property 1": "hover"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 374,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 360,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1815:2637",
+              "fallbackSvg": null,
+              "size": 93.75294494628906,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Experiential learning",
+              "content": "Experiential learning",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Learn through structured experiences with labs, fieldwork, placements, simulations, studios, community projects.",
+              "content": "Learn through structured experiences with labs, fieldwork, placements, simulations, studios, community projects.",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 24,
+            "paddingBottom": 24,
+            "paddingLeft": 24,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 48,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 400",
+                  "Crosshair"
+                ],
+                "value": 48,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "Property 1=Default",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 400",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 399",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Experiential learning",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 398",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Learn through structured experiences with labs, fieldwork, placements, simulations, studios, community projects.",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Crosshair",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "VectorThree",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Property 1=hover",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 400",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 399",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Experiential learning",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 398",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Learn through structured experiences with labs, fieldwork, placements, simulations, studios, community projects.",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Crosshair",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "VectorThree",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "reflective learning",
+      "description": "",
+      "componentSetId": "1815:2639",
+      "variantProperties": [
+        {
+          "name": "Property 1",
+          "values": [
+            "Default",
+            "hover"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Property 1": {
+            "propName": "property 1",
+            "type": "enum",
+            "values": [
+              "default",
+              "hover"
+            ],
+            "default": "default"
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1815:2640",
+          "properties": {
+            "Property 1": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 374,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 360,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#FFFFFF"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1816:2659",
+              "fallbackSvg": null,
+              "size": 69.99689483642578,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Reflective learning",
+              "content": "Reflective learning",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Build ‘learning to learn’ capabilities through structured debriefs: what worked, what didn't, what you'd do differently next time",
+              "content": "Build ‘learning to learn’ capabilities through structured debriefs: what worked, what didn't, what you'd do differently next time",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 24,
+            "paddingBottom": 24,
+            "paddingLeft": 24,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 48,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 400",
+                  "Crosshair"
+                ],
+                "value": 48,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1815:2649",
+          "properties": {
+            "Property 1": "hover"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 374,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 360,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1816:2662",
+              "fallbackSvg": null,
+              "size": 104.99534606933594,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Reflective learning",
+              "content": "Reflective learning",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Build ‘learning to learn’ capabilities through structured debriefs: what worked, what didn't, what you'd do differently next time",
+              "content": "Build ‘learning to learn’ capabilities through structured debriefs: what worked, what didn't, what you'd do differently next time",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "CENTER",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 24,
+            "paddingRight": 24,
+            "paddingBottom": 24,
+            "paddingLeft": 24,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 48,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 400",
+                  "Crosshair"
+                ],
+                "value": 48,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "Property 1=Default",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 400",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 399",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Reflective learning",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 398",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Build ‘learning to learn’ capabilities through structured debriefs: what worked, what didn't, what you'd do differently next time",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Crosshair",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "HeadCircuit",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Property 1=hover",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 400",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 399",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Reflective learning",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 398",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Build ‘learning to learn’ capabilities through structured debriefs: what worked, what didn't, what you'd do differently next time",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Crosshair",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "HeadCircuit",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "hover"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "coursecard1",
+      "description": "",
+      "componentSetId": "1972:4241",
+      "variantProperties": [
+        {
+          "name": "Tag#1972:0",
+          "values": [],
+          "default": true
+        },
+        {
+          "name": "State",
+          "values": [
+            "default",
+            "hover"
+          ],
+          "default": "default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Tag#1972:0": {
+            "propName": "tag#1972:0",
+            "type": "enum",
+            "values": []
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1972:4239",
+          "properties": {
+            "State": "default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 496,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 654,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "I1972:4207;1417:1606",
+              "fallbackSvg": null,
+              "size": 18.00058937072754,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Integrated masters",
+              "content": "Integrated masters",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Management, Entrepreneurship and Innovation",
+              "content": "Management, Entrepreneurship \nand Innovation",
+              "textStyleName": "Text-Subheading",
+              "textStyleId": "S:07d6de840d0228e2ad2faf485990e3d685a258cc,",
+              "fontFamily": "Derailed",
+              "fontSize": 28,
+              "fontWeight": "Bold",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.4000000059604645
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Combine business management behaviours and know-how with enterprising skills, entrepreneurial  thinking, and innovation management.",
+              "content": "Combine business management behaviours and know-how with enterprising skills, entrepreneurial  thinking, and innovation management. ",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Business School",
+              "content": "Business School",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "MSc Honours",
+              "content": "MSc Honours",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "4 years",
+              "content": "4 years",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [
+            {
+              "name": "Frame 386",
+              "componentName": "Property 1=Default",
+              "componentId": "1417:1612",
+              "instanceId": "1972:4207"
+            }
+          ],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 0,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 359",
+                  "Frame 360"
+                ],
+                "value": 0,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": {
+              "fills": [],
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "variableName": null,
+                  "variableId": null,
+                  "color": "rgba(0, 0, 0, 0.23999999463558197)",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "radius": 2,
+                  "spread": 0
+                }
+              ]
+            },
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1972:4242",
+          "properties": {
+            "State": "hover"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 496,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 662,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "I1972:4264;1417:1625",
+              "fallbackSvg": null,
+              "size": 18.00058937072754,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Integrated masters",
+              "content": "Integrated masters",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Management, Entrepreneurship and Innovation",
+              "content": "Management, Entrepreneurship \nand Innovation",
+              "textStyleName": "Text-Subheading",
+              "textStyleId": "S:07d6de840d0228e2ad2faf485990e3d685a258cc,",
+              "fontFamily": "Derailed",
+              "fontSize": 28,
+              "fontWeight": "Bold",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.4000000059604645
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Combine business management behaviours and know-how with enterprising skills, entrepreneurial thinking, and innovation management.",
+              "content": "Combine business management behaviours and know-how with enterprising skills, entrepreneurial thinking, and innovation management. ",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Business School",
+              "content": "Business School",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "MSc Honours",
+              "content": "MSc Honours",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "4 years",
+              "content": "4 years",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [
+            {
+              "name": "Frame 386",
+              "componentName": "Property 1=Hover",
+              "componentId": "1417:1622",
+              "instanceId": "1972:4264"
+            }
+          ],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 0,
+            "paddingRight": 4,
+            "paddingBottom": 0,
+            "paddingLeft": 4,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 0,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 359",
+                  "Frame 360"
+                ],
+                "value": 0,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "variableName": null,
+              "variableId": null,
+              "color": "rgba(0, 0, 0, 0.23999999463558197)",
+              "offset": {
+                "x": 0,
+                "y": 2
+              },
+              "radius": 2,
+              "spread": 0
+            }
+          ],
+          "states": {
+            "hover": {
+              "fills": [],
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "variableName": null,
+                  "variableId": null,
+                  "color": "rgba(0, 0, 0, 0.23999999463558197)",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "radius": 2,
+                  "spread": 0
+                }
+              ]
+            },
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "State=default",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 359",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "pexels-mikhail-nilov-9301821 1",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 405",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Integrated masters",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 360",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 406",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 361",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Management, Entrepreneurship and Innovation",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 372",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 371",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Combine business management behaviours and know-how with enterprising skills, entrepreneurial  thinking, and innovation management.",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 370",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 362",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Business School",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 366",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 364",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "MSc Honours",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 365",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 363",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "4 years",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 386",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Rectangle 4",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "ArrowRight",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "State=hover",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 359",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "pexels-mikhail-nilov-9301821 1",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 405",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Integrated masters",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 360",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 406",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 361",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Management, Entrepreneurship and Innovation",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 372",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 371",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Combine business management behaviours and know-how with enterprising skills, entrepreneurial thinking, and innovation management.",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 370",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 362",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Business School",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 366",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 364",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "MSc Honours",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 365",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 363",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "4 years",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 386",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Rectangle 4",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "ArrowRight",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "coursecard2",
+      "description": "",
+      "componentSetId": "1973:4555",
+      "variantProperties": [
+        {
+          "name": "Tag#1972:0",
+          "values": []
+        },
+        {
+          "name": "State",
+          "values": [
+            "default",
+            "hover"
+          ],
+          "default": "default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Tag#1972:0": {
+            "propName": "tag#1972:0",
+            "type": "enum",
+            "values": []
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1973:4556",
+          "properties": {
+            "State": "default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 496,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 654,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "I1973:4578;1417:1606",
+              "fallbackSvg": null,
+              "size": 18.00058937072754,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Integrated masters",
+              "content": "Integrated masters",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Artificial Intelligence",
+              "content": "Artificial Intelligence",
+              "textStyleName": "Text-Subheading",
+              "textStyleId": "S:07d6de840d0228e2ad2faf485990e3d685a258cc,",
+              "fontFamily": "Derailed",
+              "fontSize": 28,
+              "fontWeight": "Bold",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.4000000059604645
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "The programme will prepare you for careers at the forefront of AI innovation, combining rigorous  technical study with practical application to address complex real-world challenges.",
+              "content": "The programme will prepare you for careers at the forefront of AI innovation, combining rigorous  technical study with practical application to address complex real-world challenges.",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "School of Computing",
+              "content": "School of Computing",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "BSc Honours",
+              "content": "BSc Honours",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "3 years",
+              "content": "3 years",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [
+            {
+              "name": "Frame 386",
+              "componentName": "Property 1=Default",
+              "componentId": "1417:1612",
+              "instanceId": "1973:4578"
+            }
+          ],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 0,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 359",
+                  "Frame 360"
+                ],
+                "value": 0,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": {
+              "fills": [],
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "variableName": null,
+                  "variableId": null,
+                  "color": "rgba(0, 0, 0, 0.23999999463558197)",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "radius": 2,
+                  "spread": 0
+                }
+              ]
+            },
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1973:4579",
+          "properties": {
+            "State": "hover"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 496,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 662,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "I1973:4601;1417:1625",
+              "fallbackSvg": null,
+              "size": 18.00058937072754,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Integrated masters",
+              "content": "Integrated masters",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Artificial Intelligence",
+              "content": "Artificial Intelligence",
+              "textStyleName": "Text-Subheading",
+              "textStyleId": "S:07d6de840d0228e2ad2faf485990e3d685a258cc,",
+              "fontFamily": "Derailed",
+              "fontSize": 28,
+              "fontWeight": "Bold",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.4000000059604645
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "The programme will prepare you for careers at the forefront of AI innovation, combining rigorous technical study with practical application to address complex real-world challenges.",
+              "content": "The programme will prepare you for careers at the forefront of AI innovation, combining rigorous technical study with practical application to address complex real-world challenges.",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "School of Computing",
+              "content": "School of Computing",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "BSc Honours",
+              "content": "BSc Honours",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "3 years",
+              "content": "3 years",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [
+            {
+              "name": "Frame 386",
+              "componentName": "Property 1=Hover",
+              "componentId": "1417:1622",
+              "instanceId": "1973:4601"
+            }
+          ],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 0,
+            "paddingRight": 4,
+            "paddingBottom": 0,
+            "paddingLeft": 4,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 0,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 359",
+                  "Frame 360"
+                ],
+                "value": 0,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "variableName": null,
+              "variableId": null,
+              "color": "rgba(0, 0, 0, 0.23999999463558197)",
+              "offset": {
+                "x": 0,
+                "y": 2
+              },
+              "radius": 2,
+              "spread": 0
+            }
+          ],
+          "states": {
+            "hover": {
+              "fills": [],
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "variableName": null,
+                  "variableId": null,
+                  "color": "rgba(0, 0, 0, 0.23999999463558197)",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "radius": 2,
+                  "spread": 0
+                }
+              ]
+            },
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "State=default",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 359",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "pexels-mikhail-nilov-9301821 1",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 405",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Integrated masters",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 360",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 406",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 361",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Artificial Intelligence",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 372",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 371",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "The programme will prepare you for careers at the forefront of AI innovation, combining rigorous  technical study with practical application to address complex real-world challenges.",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 370",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 362",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "School of Computing",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 366",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 364",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "BSc Honours",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 365",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 363",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "3 years",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 386",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Rectangle 4",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "ArrowRight",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "State=hover",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 359",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "pexels-mikhail-nilov-9301821 1",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 405",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Integrated masters",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 360",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 406",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 361",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Artificial Intelligence",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 372",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 371",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "The programme will prepare you for careers at the forefront of AI innovation, combining rigorous technical study with practical application to address complex real-world challenges.",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 370",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 362",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "School of Computing",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 366",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 364",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "BSc Honours",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 365",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 363",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "3 years",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 386",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Rectangle 4",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "ArrowRight",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "coursecard3",
+      "description": "",
+      "componentSetId": "1973:4608",
+      "variantProperties": [
+        {
+          "name": "Tag#1972:0",
+          "values": []
+        },
+        {
+          "name": "State",
+          "values": [
+            "default",
+            "hover"
+          ],
+          "default": "default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Tag#1972:0": {
+            "propName": "tag#1972:0",
+            "type": "enum",
+            "values": []
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1973:4609",
+          "properties": {
+            "State": "default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 496,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 654,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "I1973:4631;1417:1606",
+              "fallbackSvg": null,
+              "size": 18.00058937072754,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Integrated masters",
+              "content": "Integrated masters",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "International Business Management",
+              "content": "International Business Management",
+              "textStyleName": "Text-Subheading",
+              "textStyleId": "S:07d6de840d0228e2ad2faf485990e3d685a258cc,",
+              "fontFamily": "Derailed",
+              "fontSize": 28,
+              "fontWeight": "Bold",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.4000000059604645
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Prepare for the challenging and ever-changing world of international business, with a global outlook and a  no-borders approach to leadership. ",
+              "content": "Prepare for the challenging and ever-changing world of international business, with a global outlook and a  no-borders approach to leadership. ",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Business School",
+              "content": "Business School",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "BSc Honours",
+              "content": "BSc Honours",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "3 years",
+              "content": "3 years",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [
+            {
+              "name": "Frame 386",
+              "componentName": "Property 1=Default",
+              "componentId": "1417:1612",
+              "instanceId": "1973:4631"
+            }
+          ],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 0,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 359",
+                  "Frame 360"
+                ],
+                "value": 0,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": {
+              "fills": [],
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "variableName": null,
+                  "variableId": null,
+                  "color": "rgba(0, 0, 0, 0.23999999463558197)",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "radius": 2,
+                  "spread": 0
+                }
+              ]
+            },
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1973:4632",
+          "properties": {
+            "State": "hover"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 496,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 662,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "I1973:4654;1417:1625",
+              "fallbackSvg": null,
+              "size": 18.00058937072754,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Integrated masters",
+              "content": "Integrated masters",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "International Business Management",
+              "content": "International Business Management",
+              "textStyleName": "Text-Subheading",
+              "textStyleId": "S:07d6de840d0228e2ad2faf485990e3d685a258cc,",
+              "fontFamily": "Derailed",
+              "fontSize": 28,
+              "fontWeight": "Bold",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 32
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.4000000059604645
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Prepare for the challenging and ever-changing world of international business, with a global outlook and a  no-borders approach to leadership. ",
+              "content": "Prepare for the challenging and ever-changing world of international business, with a global outlook and a  no-borders approach to leadership. ",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "Business School",
+              "content": "Business School",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "BSc Honours",
+              "content": "BSc Honours",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            },
+            {
+              "name": "3 years",
+              "content": "3 years",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "nestedComponents": [
+            {
+              "name": "Frame 386",
+              "componentName": "Property 1=Hover",
+              "componentId": "1417:1622",
+              "instanceId": "1973:4654"
+            }
+          ],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 0,
+            "paddingRight": 4,
+            "paddingBottom": 0,
+            "paddingLeft": 4,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 0,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 359",
+                  "Frame 360"
+                ],
+                "value": 0,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 4,
+            "isUniform": true,
+            "topLeft": 4,
+            "topRight": 4,
+            "bottomLeft": 4,
+            "bottomRight": 4
+          },
+          "strokes": [],
+          "effects": [
+            {
+              "type": "DROP_SHADOW",
+              "variableName": null,
+              "variableId": null,
+              "color": "rgba(0, 0, 0, 0.23999999463558197)",
+              "offset": {
+                "x": 0,
+                "y": 2
+              },
+              "radius": 2,
+              "spread": 0
+            }
+          ],
+          "states": {
+            "hover": {
+              "fills": [],
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "variableName": null,
+                  "variableId": null,
+                  "color": "rgba(0, 0, 0, 0.23999999463558197)",
+                  "offset": {
+                    "x": 0,
+                    "y": 2
+                  },
+                  "radius": 2,
+                  "spread": 0
+                }
+              ]
+            },
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "State=default",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 359",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "pexels-mikhail-nilov-9301821 1",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 405",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Integrated masters",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 360",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 406",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 361",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "International Business Management",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 372",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 371",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Prepare for the challenging and ever-changing world of international business, with a global outlook and a  no-borders approach to leadership. ",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 370",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 362",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Business School",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 366",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 364",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "BSc Honours",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 365",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 363",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "3 years",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 386",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Rectangle 4",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "ArrowRight",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "State=hover",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 359",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "pexels-mikhail-nilov-9301821 1",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 405",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Integrated masters",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 360",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 406",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 361",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "International Business Management",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 372",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 371",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Prepare for the challenging and ever-changing world of international business, with a global outlook and a  no-borders approach to leadership. ",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 370",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 362",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Business School",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 366",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 364",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "BSc Honours",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 365",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 363",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "3 years",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 386",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Rectangle 4",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "ArrowRight",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "hover"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "coursecard interaction state",
+      "description": "",
+      "componentSetId": "1417:1621",
+      "variantProperties": [
+        {
+          "name": "Property 1",
+          "values": [
+            "Default",
+            "Hover"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Property 1": {
+            "propName": "property 1",
+            "type": "enum",
+            "values": [
+              "default",
+              "hover"
+            ],
+            "default": "default"
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1417:1612",
+          "properties": {
+            "Property 1": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 32,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 32,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1417:1606",
+              "fallbackSvg": null,
+              "size": 18.00058937072754,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#3E3E3E"
+              }
+            }
+          ],
+          "textNodes": [],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "HORIZONTAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "CENTER",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 10,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Rectangle 4",
+                  "ArrowRight"
+                ],
+                "value": 10,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1417:1622",
+          "properties": {
+            "Property 1": "Hover"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 32,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "FIXED",
+              "value": 32,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1417:1625",
+              "fallbackSvg": null,
+              "size": 18.00058937072754,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#FBFBFB"
+              }
+            }
+          ],
+          "textNodes": [],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "HORIZONTAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "CENTER",
+            "paddingTop": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "paddingLeft": 0,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 10,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "FIXED"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Rectangle 4",
+                  "ArrowRight"
+                ],
+                "value": 10,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "Property 1=Default",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Rectangle 4",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "ArrowRight",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Property 1=Hover",
+          "visibleWhen": {
+            "Property 1": "Hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Rectangle 4",
+          "visibleWhen": {
+            "Property 1": "Hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "ArrowRight",
+          "visibleWhen": {
+            "Property 1": "Hover"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "Property 1": "Hover"
+          },
+          "requiredProps": []
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

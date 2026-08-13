@@ -1,0 +1,2450 @@
+/* ==========================================================================
+   Brand webfonts — same self-hosted files as the course page.
+   'Helvetica Neue' declarations shadow the macOS system font so every
+   platform renders identical files.
+   ========================================================================== */
+@font-face{
+  font-family:'Derailed';
+  src: url('../assets/fonts/derailed-bold.woff2') format('woff2'),
+       url('../assets/fonts/derailed-bold.woff') format('woff');
+  font-weight:700; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:'Helvetica Neue';
+  src: url('../assets/fonts/helveticaneue-light.woff2') format('woff2');
+  font-weight:300; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:'Helvetica Neue';
+  src: url('../assets/fonts/helveticaneue-roman.woff2') format('woff2');
+  font-weight:400; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:'Helvetica Neue';
+  src: url('../assets/fonts/helveticaneue-medium.woff2') format('woff2');
+  font-weight:500; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:'Helvetica Neue';
+  src: url('../assets/fonts/helveticaneue-bold.woff2') format('woff2');
+  font-weight:700; font-style:normal; font-display:swap;
+}
+
+/* ==========================================================================
+   Tokens — sourced from homepage-tokens.tokens.json / component-tokens.tokens.json
+   Names mirror the token file so values stay traceable back to Figma.
+   ========================================================================== */
+:root {
+  /* Colour */
+  --colour-background: #fbfbfb;      /* colour.colour-background */
+  --primary-cta: #fdc72f;            /* colour.primary-cta / accentline-yellow */
+  --color-text-body: #474747;        /* colour.color-text-body */
+  --text-body-colour: #3e3e3e;       /* colour.text-body-colour */
+  --colour-text-accentbkgnd: #2a2a2a; /* colour.colour-text-accentbkgnd */
+  --color-stroke-highlight: #bababa;  /* colour.colour-stroke-highlight (corrected to match token file) */
+  --text-disabled: #808080;          /* colour.text-disabled */
+  --section-visualbreaker: #f2f2f2;   /* colour.section-visualbreaker */
+  --tint-lightblue-2: #cee8f7;        /* colour.tint-lightblue-2 */
+  --accents-blue: #8ed9f8;            /* colour.accents - blue */
+  --primary-midblue-heading: #0173bc; /* colour.primary-midblue-heading */
+  --secondary-richblue-background: #013a67; /* colour.secondary-richblue-background */
+
+  /* Typography */
+  --font-heading: 'Derailed', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-body: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+
+  --text-heading-size: clamp(32px, 3.01vw, 52px);
+  --text-heading-line-height: 1.077;
+  --text-heading-letter-spacing: -1.24px;
+  --text-heading-weight: 700;
+
+  --text-heading2-size: clamp(30px, 2.78vw, 48px);
+  --text-heading2-line-height: 1.083;
+  --text-heading2-letter-spacing: -1.24px;
+
+  --text-subheading-size: clamp(22px, 1.62vw, 28px);
+  --text-subheading-line-height: 1.143;
+  --text-subheading-letter-spacing: -0.4px;
+
+  --text-body-size: clamp(17px, 1.16vw, 20px);
+  --text-body-line-height: 1.3;
+  --text-body-letter-spacing: -0.08px;
+  --text-body-weight: 400;
+
+  --text-body-bold-weight: 700;
+
+  --text-cta-size: clamp(17px, 1.16vw, 20px);
+  --text-cta-line-height: 1.2;
+  --text-cta-letter-spacing: -0.2px;
+  --text-cta-weight: 500;
+
+  /* Layout — fixed single-frame canvas per Figma (1728x1024, 80px side margins) */
+  --frame-width: min(1728px, 100%);
+  --section-padding: clamp(20px, 4.63vw, 80px);
+}
+
+/* ==========================================================================
+   Reset
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--colour-background);
+}
+
+img {
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+/* ==========================================================================
+   Page frame — fixed 1728px canvas, centered
+   ========================================================================== */
+.page-frame {
+  position: relative;
+  width: min(var(--frame-width), 100%);
+  margin-inline: auto;
+  overflow-x: clip;
+}
+
+/* ==========================================================================
+   Site header / primary nav
+   ========================================================================== */
+.site-header {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
+  width: min(var(--frame-width), 100%);
+  z-index: 10;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: #051435;
+  backdrop-filter: blur(2px);
+  padding-inline: var(--section-padding);
+  padding-block: 12px;
+}
+
+.nav__brand-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.nav__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.nav__prototype-badge {
+  display: flex;
+  align-items: flex-end;
+  align-self: stretch;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 12px;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.nav__logo {
+  position: relative;
+  display: block;
+  width: 132px;
+  isolation: isolate;
+}
+
+.nav__crest {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  width: 100%;
+  height: auto;
+  z-index: -1;
+}
+
+.nav__wordmark {
+  width: 100%;
+  height: auto;
+}
+
+.nav__campus {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 18px;
+  color: var(--colour-background);
+  white-space: nowrap;
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 4px;
+  border-radius: 12px;
+  list-style: none;
+}
+
+.nav__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px;
+  border-radius: 12px;
+}
+
+.nav__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 22px;
+  letter-spacing: -0.2px;
+  color: var(--colour-background);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav__chevron {
+  width: 11px;
+  height: 6px;
+}
+
+.nav__search {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: none;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 16px;
+  color: var(--colour-background);
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   Hero
+   ========================================================================== */
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  overflow: hidden;
+  width: 100%;
+  height: 732px;
+  padding-inline: var(--section-padding);
+  padding-block: var(--section-padding);
+  gap: 32px;
+}
+
+.hero__media {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  animation: hero-fade-up 0.6s ease-out both;
+}
+
+.hero__heading-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hero__heading {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-heading-size);
+  line-height: var(--text-heading-line-height);
+  letter-spacing: var(--text-heading-letter-spacing);
+  color: var(--colour-background);
+}
+
+.hero__heading-line {
+  display: block;
+  white-space: nowrap;
+}
+
+.hero__heading-line--accent {
+  color: var(--primary-cta);
+}
+
+.hero__subtext {
+  margin: 0;
+  width: min(640px, 100%);
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--colour-background);
+}
+
+/* ==========================================================================
+   CTA — every CTA on the site pairs a label with a sliding arrow icon.
+   Rule: CTA components never wrap.
+   ========================================================================== */
+.cta {
+  --cta-shift: 4px;
+  /* Figma export used #fdc82f here, one digit off the primary-cta token (#fdc72f). Kept as exported. */
+  --cta-background: #fdc82f;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-shrink: 0;
+  height: 48px;
+  padding-inline: 12px;
+  border: 1px solid var(--cta-background);
+  border-radius: 4px;
+  background: var(--cta-background);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cta__label {
+  font-family: var(--font-body);
+  font-weight: var(--text-cta-weight);
+  font-size: var(--text-cta-size);
+  line-height: var(--text-cta-line-height);
+  letter-spacing: var(--text-cta-letter-spacing);
+  color: var(--color-text-body);
+}
+
+.cta__icon {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.cta:hover .cta__icon,
+.cta:focus-visible .cta__icon {
+  transform: translateX(var(--cta-shift));
+}
+
+.cta:focus-visible {
+  outline: 2px solid var(--color-text-body);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Educated in India — intro text block
+   ========================================================================== */
+.educated {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: var(--section-padding);
+  background: var(--colour-background);
+}
+
+.educated__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(836px, 100%);
+}
+
+.educated__heading {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-heading2-size);
+  line-height: var(--text-heading2-line-height);
+  letter-spacing: var(--text-heading2-letter-spacing);
+  color: #051435;
+}
+
+.educated__lede {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+/* ==========================================================================
+   Courses — course card carousel, carousel controls, find-a-course strip
+   ========================================================================== */
+.courses {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  padding: var(--section-padding);
+  background: var(--section-visualbreaker);
+}
+
+.courses__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-block: 12px;
+  width: min(836px, 100%);
+}
+
+.courses__heading {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-heading2-size);
+  line-height: var(--text-heading2-line-height);
+  letter-spacing: var(--text-heading2-letter-spacing);
+  color: #051435;
+}
+
+.courses__lede {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.course-carousel {
+  width: 100%;
+  height: 666px;
+  overflow: hidden;
+}
+
+.course-carousel__track {
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.course-carousel__track::-webkit-scrollbar {
+  display: none;
+}
+
+.course-card {
+  flex: 0 0 auto;
+  width: min(496px, 100%);
+  height: 654px;
+  scroll-snap-align: start;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: height 0.2s ease-in-out, filter 0.2s ease-in-out;
+}
+
+.course-card:hover,
+.course-card:focus-within {
+  height: 662px;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.12));
+}
+
+.course-card__media {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 424px;
+  overflow: hidden;
+}
+
+.course-card__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease-in-out;
+}
+
+.course-card:hover .course-card__image,
+.course-card:focus-within .course-card__image {
+  transform: scale(1.2);
+}
+
+.course-card__image--flip {
+  transform: scaleY(-1);
+}
+
+.course-card__tag {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  padding-inline: 12px;
+  padding-block: 8px;
+  border-radius: 2px;
+  background: var(--accents-blue);
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.course-card__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  height: 230px;
+  padding-block: 12px;
+  padding-inline: 0;
+  transition: background-color 0.2s ease-in-out, padding-inline 0.2s ease-in-out;
+}
+
+.course-card:hover .course-card__body,
+.course-card:focus-within .course-card__body {
+  background: #fff;
+  padding-inline: 8px;
+  border-radius: 0 0 4px 4px;
+}
+
+.course-card__title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-subheading-size);
+  line-height: var(--text-subheading-line-height);
+  letter-spacing: var(--text-subheading-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.course-card__desc {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.course-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block-start: 8px;
+  padding-inline-end: 12px;
+  border-block-start: 1px solid var(--color-stroke-highlight);
+}
+
+.course-card__meta-list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.course-card__meta-list li + li {
+  padding-inline-start: 8px;
+  border-inline-start: 1px solid var(--color-stroke-highlight);
+}
+
+.course-card__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 20px;
+  background: var(--primary-cta);
+  color: var(--text-body-colour);
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.course-card__cta-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.course-card__cta:hover,
+.course-card__cta:focus-visible,
+.course-card:hover .course-card__cta,
+.course-card:focus-within .course-card__cta {
+  background: #051435;
+  color: #fbfbfb;
+}
+
+.courses__view-all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.courses__view-all-link {
+  --cta-shift: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.courses__view-all-icon {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  transition: transform 0.2s ease;
+}
+
+.courses__view-all-link:hover .courses__view-all-icon,
+.courses__view-all-link:focus-visible .courses__view-all-icon {
+  transform: translateX(var(--cta-shift));
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.carousel-controls__page {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 18px;
+  color: #051435;
+}
+
+.carousel-controls__page span:last-child {
+  font-weight: 400;
+  color: #575757;
+}
+
+.carousel-controls__buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.carousel-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 24px;
+  border: 1px solid var(--text-disabled);
+  background: none;
+  cursor: pointer;
+  transition: border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.carousel-btn--next {
+  border-color: var(--text-body-colour);
+}
+
+.carousel-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.carousel-btn:not(:disabled):hover,
+.carousel-btn:not(:disabled):focus-visible {
+  border-color: #051435;
+}
+
+.course-search {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 120px;
+  padding-inline: 40px;
+  padding-block: 24px;
+  background: var(--tint-lightblue-2);
+}
+
+.course-search__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: min(1422px, 100%);
+}
+
+.course-search__label {
+  margin: 0;
+  flex-shrink: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-bold-weight);
+  font-size: var(--text-body-size);
+  line-height: 24px;
+  color: var(--colour-text-accentbkgnd);
+  white-space: nowrap;
+}
+
+.course-search__filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.course-search__select-wrap,
+.course-search__input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 48px;
+  padding-inline: 17px;
+  border-radius: 2px;
+  border: 1px solid var(--color-stroke-highlight);
+  background: var(--colour-background);
+}
+
+.course-search__select-wrap {
+  width: min(200px, 100%);
+}
+
+.course-search__input-wrap {
+  width: min(537px, 100%);
+}
+
+.course-search__select,
+.course-search__input {
+  flex: 1;
+  border: none;
+  background: none;
+  padding: 0;
+  padding-inline-end: 24px;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--text-body-colour);
+  appearance: none;
+}
+
+.course-search__select {
+  opacity: 0.6;
+}
+
+.course-search__input::placeholder {
+  color: var(--text-body-colour);
+  opacity: 0.6;
+}
+
+.course-search__select-icon,
+.course-search__input-icon {
+  position: absolute;
+  inset-inline-end: 17px;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+}
+
+.course-search__cta {
+  --cta-shift: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 12px;
+  flex-shrink: 0;
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-weight: var(--text-cta-weight);
+  font-size: var(--text-cta-size);
+  line-height: var(--text-cta-line-height);
+  letter-spacing: var(--text-cta-letter-spacing);
+  color: var(--colour-text-accentbkgnd);
+  white-space: nowrap;
+}
+
+.course-search__cta-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  transition: transform 0.2s ease;
+}
+
+.course-search__cta:hover .course-search__cta-icon,
+.course-search__cta:focus-visible .course-search__cta-icon {
+  transform: translateX(var(--cta-shift));
+}
+
+/* ==========================================================================
+   Pedagogy — "Tackle real-world problems" learning-modes grid
+   ========================================================================== */
+.pedagogy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  padding: var(--section-padding);
+  background: var(--colour-background);
+}
+
+.pedagogy__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+}
+
+.pedagogy__heading {
+  margin: 0;
+  width: min(836px, 100%);
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-heading-size);
+  line-height: var(--text-heading-line-height);
+  letter-spacing: var(--text-heading-letter-spacing);
+  color: #051435;
+}
+
+.pedagogy__lede {
+  margin: 0;
+  width: min(836px, 100%);
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--colour-text-accentbkgnd);
+}
+
+.learning-modes {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.learning-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 48px;
+  width: min(374px, 100%);
+  height: 360px;
+  padding: 24px;
+  border-radius: 4px;
+  background: #ffffff;
+  overflow: hidden;
+  transition: background-color 0.2s ease;
+}
+
+.learning-card:hover {
+  background: var(--tint-lightblue-2);
+}
+
+.learning-card__text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.learning-card__title {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-cta-weight);
+  font-size: var(--text-cta-size);
+  line-height: 24px;
+  letter-spacing: var(--text-cta-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.learning-card__desc {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.learning-card__icon {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  height: 124px;
+  padding: 2px;
+}
+
+.learning-card__icon img {
+  transform-origin: bottom right;
+  transition: transform 0.3s ease-in-out;
+}
+
+.learning-card:hover .learning-card__icon img {
+  transform: scale(1.5);
+}
+
+/* ==========================================================================
+   Gateway / Carousel — global projects
+   ========================================================================== */
+.gateway {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  padding: var(--section-padding);
+  background: var(--section-visualbreaker);
+}
+
+.gateway__row {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
+}
+
+.gateway__intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-self: stretch;
+  width: min(640px, 100%);
+  padding-block: 12px;
+}
+
+.gateway__intro-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: min(600px, 100%);
+}
+
+.gateway__heading {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-heading-size);
+  line-height: var(--text-heading-line-height);
+  letter-spacing: var(--text-heading-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.gateway__lede {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.gateway__caption {
+  margin: 0;
+  width: min(496px, 100%);
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.gateway-carousel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: min(970px, 100%);
+}
+
+.gateway-carousel__track {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  width: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.gateway-carousel__track::-webkit-scrollbar {
+  display: none;
+}
+
+.gateway-card {
+  position: relative;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 12px;
+  width: min(364px, 100%);
+  height: 412px;
+  padding: 24px 12px;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  scroll-snap-align: start;
+}
+
+.gateway-card--1 {
+  background-image: linear-gradient(rgba(5, 20, 53, 0.4), rgba(5, 20, 53, 0.4)), url("Imagery/Homepage%20immagery/images-11%201.webp");
+}
+
+.gateway-card--2 {
+  background-image: linear-gradient(rgba(5, 20, 53, 0.32), rgba(5, 20, 53, 0.32)), url("Imagery/Homepage%20immagery/images-20%201.webp");
+}
+
+.gateway-card--3 {
+  background-image: linear-gradient(180deg, rgba(102, 102, 102, 0.4) 0%, rgba(5, 20, 53, 0.4) 25.96%, rgba(5, 20, 53, 0.4) 100%), url("Imagery/Homepage%20immagery/images-14%202.webp");
+}
+
+.gateway-card--4 {
+  background-image: linear-gradient(180deg, rgba(5, 20, 53, 0.4) 0%, rgba(5, 19, 49, 0.4) 6.73%, rgba(4, 17, 45, 0.4) 14.42%, rgba(4, 16, 42, 0.4) 21.63%, rgba(4, 14, 38, 0.4) 28.85%, rgba(3, 13, 34, 0.4) 35.58%, rgba(3, 12, 31, 0.4) 40.87%, rgba(3, 11, 29, 0.4) 44.71%, rgba(2, 9, 25, 0.4) 52.88%, rgba(0, 0, 0, 0.4) 100%), url("Imagery/Homepage%20immagery/images-18%201.webp");
+}
+
+.gateway-card--5 {
+  background-image: linear-gradient(rgba(5, 20, 53, 0.32), rgba(5, 20, 53, 0.32)), url("Imagery/Homepage%20immagery/1747878391422%201.webp");
+}
+
+.gateway-card__title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-subheading-size);
+  line-height: var(--text-subheading-line-height);
+  letter-spacing: var(--text-subheading-letter-spacing);
+  color: #fbfbfb;
+}
+
+.gateway-card__kicker {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: normal;
+  color: #fbfbfb;
+}
+
+/* ==========================================================================
+   Trust — industry partner logos
+   ========================================================================== */
+.trust {
+  width: 100%;
+  padding: 60px var(--section-padding);
+  background: var(--section-visualbreaker);
+}
+
+.trust__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  width: 100%;
+}
+
+.trust__label {
+  margin: 0;
+  flex-shrink: 0;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 19px;
+  color: var(--color-stroke-highlight);
+}
+
+.trust__logo {
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+/* ==========================================================================
+   Pathway — study abroad / paid placement accordion
+   ========================================================================== */
+.pathway {
+  width: 100%;
+  padding: var(--section-padding);
+  background: var(--tint-lightblue-2);
+}
+
+.pathway__row {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
+  height: 684px;
+}
+
+.pathway__media {
+  flex: none;
+  width: min(846px, 100%);
+  height: 100%;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.pathway__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.pathway__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1 0 0;
+  min-width: 0;
+  height: 100%;
+}
+
+.pathway__top {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pathway__heading {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-heading-size);
+  line-height: var(--text-heading-line-height);
+  letter-spacing: var(--text-heading-letter-spacing);
+  color: #051435;
+}
+
+.pathway__lede {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--colour-text-accentbkgnd);
+}
+
+.pathway-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pathway-card {
+  width: min(640px, 100%);
+  padding: 24px 12px;
+  background: #051435;
+  border: 1px solid #051435;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.pathway-card__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+}
+
+.pathway-card__title {
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-subheading-size);
+  line-height: var(--text-subheading-line-height);
+  letter-spacing: var(--text-subheading-letter-spacing);
+  color: #fbfbfb;
+  transition: color 0.2s ease;
+}
+
+.pathway-card__icon {
+  flex-shrink: 0;
+  display: flex;
+  color: #fbfbfb;
+  transition: color 0.2s ease;
+}
+
+.pathway-card__icon .icon-x {
+  display: none;
+}
+
+.pathway-card:not([data-expanded="true"]):hover .pathway-card__icon,
+.pathway-card:not([data-expanded="true"]):focus-within .pathway-card__icon {
+  color: var(--primary-midblue-heading);
+}
+
+.pathway-card__summary,
+.pathway-card__desc {
+  margin: 24px 0 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+}
+
+.pathway-card__summary {
+  color: #fbfbfb;
+}
+
+.pathway-card__desc {
+  display: none;
+  color: var(--text-body-colour);
+}
+
+.pathway-card[data-expanded="true"] {
+  background: none;
+}
+
+.pathway-card[data-expanded="true"] .pathway-card__title {
+  color: var(--colour-text-accentbkgnd);
+}
+
+.pathway-card[data-expanded="true"] .pathway-card__icon {
+  color: #000000;
+}
+
+.pathway-card[data-expanded="true"] .icon-plus {
+  display: none;
+}
+
+.pathway-card[data-expanded="true"] .icon-x {
+  display: block;
+}
+
+.pathway-card[data-expanded="true"] .pathway-card__summary {
+  display: none;
+}
+
+.pathway-card[data-expanded="true"] .pathway-card__desc {
+  display: block;
+  color: var(--colour-text-accentbkgnd);
+}
+
+.pathway__cta-row {
+  border-top: 1px solid var(--text-body-colour);
+  width: min(640px, 100%);
+}
+
+.pathway__cta {
+  --cta-shift: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding-block: 12px;
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-weight: var(--text-cta-weight);
+  font-size: var(--text-cta-size);
+  line-height: var(--text-cta-line-height);
+  letter-spacing: var(--text-cta-letter-spacing);
+  color: var(--text-body-colour);
+  white-space: nowrap;
+}
+
+.pathway__cta-icon {
+  display: flex;
+  width: 18px;
+  height: 15px;
+  transition: transform 0.2s ease;
+}
+
+.pathway__cta:hover .pathway__cta-icon,
+.pathway__cta:focus-visible .pathway__cta-icon {
+  transform: translateX(var(--cta-shift));
+}
+
+/* ==========================================================================
+   Entrepreneurship module — full-bleed image + overlay card
+   Layout and image crop match Figma pixel values exactly (no reflow).
+   ========================================================================== */
+.entrepreneurship {
+  position: relative;
+  width: 100%;
+  height: 792px;
+  background: var(--section-visualbreaker);
+}
+
+.entrepreneurship__media {
+  position: absolute;
+  left: 0;
+  top: 80px;
+  width: min(1728px, 100%);
+  height: 632px;
+  overflow: hidden;
+}
+
+.entrepreneurship__image {
+  position: absolute;
+  left: 0;
+  top: -495px;
+  width: min(1728px, 100%);
+  height: 1152px;
+  object-fit: cover;
+}
+
+.entrepreneurship__card {
+  position: absolute;
+  left: 80px;
+  top: 184px;
+  width: min(688px, 100%);
+  height: 528px;
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background: #051435;
+  opacity: 0.8;
+}
+
+.entrepreneurship__heading {
+  margin: 0;
+  width: min(640px, 100%);
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-heading-size);
+  line-height: var(--text-heading-line-height);
+  letter-spacing: var(--text-heading-letter-spacing);
+  color: #fbfbfb;
+}
+
+.entrepreneurship__body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(640px, 100%);
+  margin-top: auto;
+}
+
+.entrepreneurship__kicker,
+.entrepreneurship__desc {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: #fbfbfb;
+}
+
+.entrepreneurship__cta-row {
+  border-top: 1px solid #fbfbfb;
+  width: min(640px, 100%);
+}
+
+.entrepreneurship__cta {
+  --cta-shift: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding-block: 12px;
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-weight: var(--text-cta-weight);
+  font-size: var(--text-cta-size);
+  line-height: var(--text-cta-line-height);
+  letter-spacing: var(--text-cta-letter-spacing);
+  color: #fbfbfb;
+  white-space: nowrap;
+}
+
+.entrepreneurship__cta-icon {
+  display: flex;
+  width: 18px;
+  height: 15px;
+  transition: transform 0.2s ease;
+}
+
+.entrepreneurship__cta:hover .entrepreneurship__cta-icon,
+.entrepreneurship__cta:focus-visible .entrepreneurship__cta-icon {
+  transform: translateX(var(--cta-shift));
+}
+
+/* ==========================================================================
+   Ranking — "5 QS Stars for employability" callout
+   ========================================================================== */
+.ranking {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 100%;
+  padding: var(--section-padding);
+  background: #051435;
+  text-align: center;
+}
+
+.ranking__body {
+  margin: 0;
+  width: min(800px, 100%);
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: #fbfbfb;
+}
+
+.ranking__heading {
+  margin: 0;
+  width: min(800px, 100%);
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-subheading-size);
+  line-height: var(--text-subheading-line-height);
+  letter-spacing: var(--text-subheading-letter-spacing);
+  color: #fbfbfb;
+}
+
+/* ==========================================================================
+   Ambition — "Where aspirations become opportunities" word cloud
+   ========================================================================== */
+.ambition {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
+  padding: var(--section-padding);
+  background: var(--tint-lightblue-2);
+}
+
+.ambition__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: min(640px, 100%);
+  flex-shrink: 0;
+}
+
+.ambition__heading {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-heading-size);
+  line-height: var(--text-heading-line-height);
+  letter-spacing: var(--text-heading-letter-spacing);
+  color: #051435;
+}
+
+.ambition__desc {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--colour-text-accentbkgnd);
+}
+
+.ambition__graphic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(853px, 100%);
+  height: 285px;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.ambition__graphic-image {
+  width: min(559px, 100%);
+  height: 222px;
+}
+
+/* ==========================================================================
+   Careers — "See where a Newcastle degree could take you"
+   ========================================================================== */
+.careers {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding-block: var(--section-padding);
+  background: var(--section-visualbreaker);
+}
+
+.careers__media {
+  flex-shrink: 1;
+  min-width: 0;
+  position: relative;
+  height: 502px;
+  overflow: hidden;
+}
+
+.careers__media--1 {
+  width: min(960px, 100%);
+}
+
+.careers__media--2 {
+  width: min(768px, 100%);
+}
+
+.careers__media--2::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(1, 45, 80, 0.2);
+}
+
+.careers__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.careers__card {
+  position: absolute;
+  left: 900px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(688px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  background: var(--tint-lightblue-2);
+}
+
+.careers__card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.careers__heading {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-subheading-size);
+  line-height: var(--text-subheading-line-height);
+  letter-spacing: var(--text-subheading-letter-spacing);
+  color: #051435;
+}
+
+.careers__desc {
+  margin: 0;
+  width: min(640px, 100%);
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--colour-text-accentbkgnd);
+}
+
+.careers__cta {
+  --cta-shift: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 12px;
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-weight: var(--text-cta-weight);
+  font-size: var(--text-cta-size);
+  line-height: var(--text-cta-line-height);
+  letter-spacing: var(--text-cta-letter-spacing);
+  color: var(--colour-text-accentbkgnd);
+}
+
+.careers__cta-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 15px;
+  transition: transform 0.2s ease;
+}
+
+.careers__cta:hover .careers__cta-icon,
+.careers__cta:focus-visible .careers__cta-icon {
+  transform: translateX(var(--cta-shift));
+}
+
+/* ==========================================================================
+   India Campus — "A Newcastle legacy, built in India"
+   ========================================================================== */
+.india-campus {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+  padding: var(--section-padding);
+  background: var(--section-visualbreaker);
+}
+
+.india-campus__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  text-align: center;
+}
+
+.india-campus__heading {
+  margin: 0;
+  width: min(640px, 100%);
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-heading-size);
+  line-height: var(--text-heading-line-height);
+  letter-spacing: var(--text-heading-letter-spacing);
+  color: #051435;
+}
+
+.india-campus__location,
+.india-campus__desc {
+  margin: 0;
+  width: min(642px, 100%);
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.india-campus__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1568 / 670;
+  overflow: hidden;
+}
+
+.india-campus__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.india-campus__card {
+  position: absolute;
+  left: 50%;
+  top: 82.24%;
+  transform: translate(-50%, -50%);
+  width: min(688px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+  background: var(--secondary-richblue-background);
+}
+
+.india-campus__card-desc {
+  margin: 0;
+  width: min(640px, 100%);
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--colour-background);
+  opacity: 0.8;
+}
+
+.india-campus__cta {
+  --cta-shift: 4px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding-block: 12px;
+  border-top: 1px solid var(--colour-background);
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-weight: var(--text-cta-weight);
+  font-size: var(--text-cta-size);
+  line-height: var(--text-cta-line-height);
+  letter-spacing: var(--text-cta-letter-spacing);
+  color: var(--colour-background);
+}
+
+.india-campus__cta-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 15px;
+  transition: transform 0.2s ease;
+}
+
+.india-campus__cta:hover .india-campus__cta-icon,
+.india-campus__cta:focus-visible .india-campus__cta-icon {
+  transform: translateX(var(--cta-shift));
+}
+
+/* ==========================================================================
+   Alumni UK — "The network you graduate into"
+   ========================================================================== */
+.alumni-uk {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  height: 686px;
+  padding: var(--section-padding);
+  overflow: hidden;
+}
+
+.alumni-uk__media {
+  position: absolute;
+  top: 0;
+  overflow: hidden;
+}
+
+.alumni-uk__media--1 {
+  left: -140px;
+  width: min(1080px, 100%);
+  height: 720px;
+}
+
+.alumni-uk__media--2 {
+  left: 812px;
+  width: min(1027px, 100%);
+  height: 692px;
+}
+
+.alumni-uk__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.alumni-uk__card {
+  position: relative;
+  z-index: 1;
+  width: min(564px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+  background: var(--tint-lightblue-2);
+  opacity: 0.9;
+}
+
+.alumni-uk__card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.alumni-uk__heading {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-subheading-size);
+  line-height: var(--text-subheading-line-height);
+  letter-spacing: var(--text-subheading-letter-spacing);
+  color: #051435;
+}
+
+.alumni-uk__desc {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--colour-text-accentbkgnd);
+  opacity: 0.8;
+}
+
+.alumni-uk__cta {
+  --cta-shift: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding-block: 12px;
+  border-top: 1px solid var(--text-body-colour);
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-weight: var(--text-cta-weight);
+  font-size: var(--text-cta-size);
+  line-height: var(--text-cta-line-height);
+  letter-spacing: var(--text-cta-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.alumni-uk__cta-icon {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  transition: transform 0.2s ease;
+}
+
+.alumni-uk__cta:hover .alumni-uk__cta-icon,
+.alumni-uk__cta:focus-visible .alumni-uk__cta-icon {
+  transform: translateX(var(--cta-shift));
+}
+
+/* ==========================================================================
+   Stats — "A globally recognised university"
+   ========================================================================== */
+.stats {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
+  padding: 40px var(--section-padding);
+  background: var(--colour-background);
+}
+
+.stats__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 0 1 auto;
+  width: min(640px, 100%);
+}
+
+.stats__heading {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-subheading-size);
+  line-height: var(--text-subheading-line-height);
+  letter-spacing: var(--text-subheading-letter-spacing);
+  color: #051435;
+}
+
+.stats__desc {
+  margin: 0;
+  width: min(640px, 100%);
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.stats__list {
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+  justify-content: space-between;
+  padding-inline: 22px;
+  margin: 0;
+  list-style: none;
+  color: var(--text-body-colour);
+}
+
+.stats__item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 112px;
+  padding-inline: 12px;
+  border-left: 1px solid var(--color-stroke-highlight);
+}
+
+.stats__item-title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-subheading-size);
+  line-height: var(--text-subheading-line-height);
+  letter-spacing: var(--text-subheading-letter-spacing);
+}
+
+.stats__item-desc {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+}
+
+/* ==========================================================================
+   NCL Global — Newcastle UK / Singapore / Malaysia cards
+   ========================================================================== */
+.ncl-global {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding-top: 40px;
+  padding-bottom: var(--section-padding);
+  background: var(--colour-background);
+}
+
+.ncl-global__card {
+  flex-shrink: 0;
+  width: min(564px, 100%);
+  height: 662px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 40px;
+}
+
+.ncl-global__card--uk {
+  background: var(--secondary-richblue-background);
+  justify-content: center;
+}
+
+.ncl-global__card--singapore {
+  background: var(--tint-lightblue-2);
+}
+
+.ncl-global__card--malaysia {
+  background: var(--tint-lightblue-2);
+  border-left: 1px solid var(--color-stroke-highlight);
+}
+
+.ncl-global__media {
+  width: 100%;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.ncl-global__card--uk .ncl-global__media {
+  height: 232px;
+}
+
+.ncl-global__card--singapore .ncl-global__media {
+  height: 404px;
+}
+
+.ncl-global__card--malaysia .ncl-global__media {
+  height: 326px;
+}
+
+.ncl-global__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ncl-global__body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ncl-global__heading {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: var(--text-heading-weight);
+  font-size: var(--text-subheading-size);
+  line-height: var(--text-subheading-line-height);
+  letter-spacing: var(--text-subheading-letter-spacing);
+  color: #fbfbfb;
+}
+
+.ncl-global__heading--dark {
+  color: #051435;
+}
+
+.ncl-global__card--malaysia .ncl-global__heading--dark {
+  color: var(--text-body-colour);
+}
+
+.ncl-global__desc {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line-height);
+  letter-spacing: var(--text-body-letter-spacing);
+  color: #fbfbfb;
+  opacity: 0.8;
+}
+
+.ncl-global__desc--accent {
+  color: var(--colour-text-accentbkgnd);
+}
+
+.ncl-global__desc--muted {
+  color: var(--text-body-colour);
+}
+
+.ncl-global__cta-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.ncl-global__cta {
+  --cta-shift: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 12px;
+  border-top: 1px solid #fbfbfb;
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-weight: var(--text-cta-weight);
+  font-size: var(--text-cta-size);
+  line-height: var(--text-cta-line-height);
+  letter-spacing: var(--text-cta-letter-spacing);
+  color: #fbfbfb;
+}
+
+.ncl-global__cta--dark {
+  border-top-color: var(--text-body-colour);
+  color: var(--text-body-colour);
+}
+
+.ncl-global__cta-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 15px;
+  transition: transform 0.2s ease;
+}
+
+.ncl-global__cta:hover .ncl-global__cta-icon,
+.ncl-global__cta:focus-visible .ncl-global__cta-icon {
+  transform: translateX(var(--cta-shift));
+}
+
+/* ==========================================================================
+   Site footer
+   ========================================================================== */
+.site-footer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  padding: 60px 120px;
+  background: #051435;
+}
+
+.site-footer__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  width: min(1087px, 100%);
+}
+
+.site-footer__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.site-footer__campus {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 18px;
+  color: var(--colour-background);
+  white-space: nowrap;
+}
+
+.site-footer__disclaimer {
+  margin: 0;
+  padding: 4px;
+  font-family: var(--font-body);
+  font-weight: var(--text-body-weight);
+  font-size: 16px;
+  line-height: normal;
+  color: #f5f5f5;
+  opacity: 0.6;
+}
+
+.site-footer__cta {
+  --cta-shift: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-shrink: 0;
+  height: 48px;
+  padding: 12px;
+  border: 1px solid var(--primary-cta);
+  border-radius: 4px;
+  background: var(--primary-cta);
+  text-decoration: none;
+  white-space: nowrap;
+  font-family: var(--font-body);
+  font-weight: var(--text-cta-weight);
+  font-size: var(--text-cta-size);
+  line-height: var(--text-cta-line-height);
+  letter-spacing: var(--text-cta-letter-spacing);
+  color: var(--text-body-colour);
+}
+
+.site-footer__cta-icon {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.site-footer__cta:hover .site-footer__cta-icon,
+.site-footer__cta:focus-visible .site-footer__cta-icon {
+  transform: translateX(var(--cta-shift));
+}
+
+/* ==========================================================================
+   Motion
+   ========================================================================== */
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scroll-linked fade-reveal — applied via .reveal + IntersectionObserver in script.js */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--reveal-delay, 0s);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-group > :nth-child(2) {
+  --reveal-delay: 0.08s;
+}
+
+.reveal-group > :nth-child(3) {
+  --reveal-delay: 0.16s;
+}
+
+.reveal-group > :nth-child(4) {
+  --reveal-delay: 0.24s;
+}
+
+.reveal-group > :nth-child(5) {
+  --reveal-delay: 0.32s;
+}
+
+/* Overlay cards carry their own base opacity/centering transform — combine
+   rather than let the generic .reveal end-state clobber them. */
+.entrepreneurship__card.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+.entrepreneurship__card.reveal.is-visible {
+  opacity: 0.8;
+  transform: translateY(0);
+}
+
+.careers__card.reveal {
+  opacity: 0;
+  transform: translateY(-50%) translateY(28px);
+}
+
+.careers__card.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(-50%);
+}
+
+.india-campus__card.reveal {
+  opacity: 0;
+  transform: translate(-50%, -50%) translateY(28px);
+}
+
+.india-campus__card.reveal.is-visible {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+}
+
+.alumni-uk__card.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+.alumni-uk__card.reveal.is-visible {
+  opacity: 0.9;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__content {
+    animation: none;
+  }
+  .cta__icon {
+    transition: none;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ==========================================================================
+   Responsive layer — added 14 Aug. The mock is a fixed 1728 canvas; below it
+   the frame is fluid (min(1728px,100%)), type scales via the clamp() tokens,
+   and the flow-flex rows below reflow. The absolutely-positioned layered
+   sections (entrepreneurship, careers, india-campus, alumni-uk) shrink
+   within their fixed heights for now and get a proper pass next iteration.
+   ========================================================================== */
+@media (max-width: 1440px) {
+  .careers__card {
+    left: auto;
+    right: 24px;
+  }
+}
+
+@media (max-width: 1280px) {
+  .ambition {
+    flex-direction: column;
+  }
+  .ambition__intro { width: 100%; }
+  .ambition__graphic {
+    width: 100%;
+    height: auto;
+  }
+  .ambition__graphic-image { height: auto; }
+  .pathway__row {
+    flex-direction: column;
+    height: auto;
+  }
+  .pathway__row > * {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1100px) {
+  .hero__heading-line {
+    white-space: normal;
+  }
+  .hero {
+    height: auto;
+    min-height: 560px;
+    padding-bottom: 48px;
+  }
+  .nav {
+    flex-wrap: wrap;
+    row-gap: 4px;
+    padding-block: 10px;
+  }
+  .nav__links {
+    order: 3;
+    flex: 1 1 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav__links::-webkit-scrollbar { display: none; }
+  .gateway__row {
+    flex-direction: column;
+  }
+  .gateway__row > * {
+    width: 100%;
+  }
+  .trust__row {
+    flex-wrap: wrap;
+    row-gap: 24px;
+    justify-content: center;
+  }
+  .learning-modes {
+    flex-wrap: wrap;
+  }
+  .learning-card {
+    flex: 1 1 42%;
+    width: auto;
+  }
+  .stats {
+    flex-direction: column;
+  }
+  .stats__list {
+    flex-wrap: wrap;
+    height: auto;
+    row-gap: 28px;
+    padding-inline: 0;
+    justify-content: flex-start;
+    column-gap: 8px;
+  }
+  .stats__item {
+    flex: 1 1 40%;
+    min-width: 0;
+    height: auto;
+  }
+  .ncl-global {
+    flex-direction: column;
+    height: auto;
+  }
+  .ncl-global > * {
+    width: 100%;
+  }
+  .course-search__inner {
+    flex-wrap: wrap;
+    height: auto;
+    row-gap: 16px;
+    padding-block: 16px;
+  }
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+  }
+  .careers {
+    flex-direction: column;
+  }
+  .careers__media--1 { width: 100%; height: 380px; }
+  .careers__media--2 { display: none; }
+  .careers__card {
+    position: static;
+    transform: none;
+    width: auto;
+    margin: 24px var(--section-padding) 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .entrepreneurship { height: auto; padding-bottom: 40px; }
+  .entrepreneurship__media {
+    position: static;
+    height: 340px;
+    margin-top: 40px;
+  }
+  .entrepreneurship__image {
+    position: static;
+    height: 100%;
+    width: 100%;
+  }
+  .entrepreneurship__card {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 24px 20px 0;
+  }
+  .entrepreneurship__heading { width: auto; }
+}
+
+@media (max-width: 640px) {
+  .learning-card {
+    flex: 1 1 100%;
+  }
+  .course-search__filters {
+    flex-wrap: wrap;
+  }
+  .course-search__input-wrap {
+    flex: 1 1 100%;
+  }
+  .nav__actions .nav__search span {
+    display: none;
+  }
+}
+
+@media (max-width: 1600px) {
+  .ncl-global__card {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-footer__cta {
+    white-space: normal;
+    text-align: left;
+  }
+}

@@ -110,6 +110,11 @@ A deliberate divergence from the mock, requested with a free hand ("don't mind A
 
 Harsh wants the "Prototype" tag kept. The logo asset is restored to the original supplied file (tag beside "India campus", rendering in top nav and footer). The 14 Aug morning erasure is reversed; a tag-free copy is preserved in `design-refs/logo-no-prototype.png` for whenever the site formally drops prototype status.
 
+### Update, 14 Aug (night): TBH disclaimer restored; homepage joins the repo
+
+- Course-page footer now carries the TBH Education disclaimer verbatim (per Harsh), followed by the UGC regulatory line; the "Prototype" logo tag and this disclaimer are the two intentional prototype markers.
+- The homepage (`index.html` + `home-assets/`) moved into the repo root from Ajith's "home page" folder. First pass done: fluid frame replacing the fixed 1728px canvas, clamp() type tokens, responsive layer (nav wrap, hero unclamped, two-column rows stacking, careers/entrepreneurship flattening at small widths), and the shared self-hosted fonts wired via @font-face. Pre-existing bug found and fixed: the stats strip (Russell Group, QS rankings…) was pushed off-canvas at every width by an unconstrained flex column. Layered sections (entrepreneurship, careers, india-campus, alumni-uk) render acceptably but deserve a designed mobile pass next iteration.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").
