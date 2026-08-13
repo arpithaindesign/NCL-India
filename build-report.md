@@ -34,7 +34,7 @@ Measured against PDF word/pixel coordinates at the 1728 frame; all now within ±
 1. Masthead: "Class XII" (boards pending)
 2. Immersions, Paid placement card: "in different markets"
 3. Accreditations: "Only 1% of business schools worldwide hold all three accreditations."
-4. Accreditor cards ×3: "Description pending accreditor wording"
+4. ~~Accreditor cards ×3~~ RESOLVED 14 Aug: descriptions supplied by Ajith and rendered plain (name labels dropped; the logos carry the names)
 5. Career support: whole block in `.pending-block` (heading, body, CTA)
 6. Course benefits: "Paid research and a one-year industry placement…", "Small-group teaching, client projects…", "Personalised academic and career advising from day one"
 7. Entry requirements: all four grade values (ABB, 32 points, A2, A)

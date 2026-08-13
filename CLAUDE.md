@@ -47,7 +47,7 @@ Open the page via `file:///Users/ajithsmacmini4/Projects_Mini/NCL%20Build/course
 
 ## Known open items
 
-- Accreditor card wording and related-courses photography are the only remaining placeholders.
+- Related-courses photography is the only remaining placeholder.
 - Open conflicts needing a human decision are listed at the end of `build-report.md` (footer copy, employer-strip claim, the "Prototype" tag baked into the logo asset, nav band height).
 - Pending facts: eligibility boards, grade values, fee confirmation, the 1% Triple Crown claim, careers-service wording — all rendered with `.pending` markers.
 - Closing headline Option 2 ("Start the conversation") is kept as a SWAP-CANDIDATE HTML comment in the closing section.
