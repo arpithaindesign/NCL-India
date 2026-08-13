@@ -59,7 +59,7 @@
   /* fluid masthead geometry: PDF values at 1728, proportional below */
   --card-left:   clamp(24px, 10.42vw, 180px);   /* 180 @ 1728 */
   --card-pad-x:  clamp(24px, 2.78vw, 48px);     /* 48  @ 1728 */
-  --nav-gap:     clamp(20px, 2.43vw, 42px);     /* 42  @ 1728 */
+  --nav-gap:     clamp(20px, 2.31vw, 40px);     /* 40  @ 1728, nav-bar export */
   --inpage-gap:  clamp(20px, 2.5vw, 48px);      /* 48  @ 1728 */
 
   /* layout — 1728 frame, 80 side margins on wide bands, 800 prose column */
@@ -178,34 +178,36 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-
   color:var(--c-text-light);
   position:relative;z-index:30;
 }
+/* geometry from Arpitha's nav-bar export (exact 3x of 1728 x 64) — design
+   authority over the PDF's 80px band */
 .topnav-inner{
   max-width:var(--frame);margin:0 auto;
   display:flex;align-items:center;
-  height:80px;
+  height:64px;
   padding:0 clamp(20px, 5.61vw, 97px) 0 clamp(20px, 4.63vw, 80px);   /* 80 side margin */
   gap:24px;
 }
 .brand{display:flex;align-items:center;text-decoration:none;flex:0 0 auto;}
-.brand-logo{height:clamp(38px,3.18vw,55px);width:auto;}  /* 55 @ 1728, lockup box x80 per PDF */
+.brand-logo{height:clamp(40px,3.24vw,56px);width:auto;}  /* 56 @ 1728 per export */
 .topnav-links{
   display:flex;align-items:center;gap:var(--nav-gap);
-  margin-left:clamp(16px, 13.31vw, 230px);   /* Home lands at x524 @ 1728 per PDF */
+  margin-left:clamp(16px, 17.13vw, 296px);   /* Home lands at x593 @ 1728 per export */
   margin-right:auto;
   list-style:none;
 }
 .topnav-links a{
-  font:var(--t-cta);letter-spacing:-0.2px;
+  font:500 clamp(15px, 1.04vw, 18px)/1.2 var(--f-body);letter-spacing:-0.2px;  /* 18 per export */
   text-decoration:none;color:var(--c-text-light);
   display:flex;align-items:center;gap:7px;white-space:nowrap;
 }
 .caret{width:11px;height:7px;flex:0 0 auto;}
-.topnav-right{display:flex;align-items:center;gap:clamp(20px, 3.7vw, 64px);}
+.topnav-right{display:flex;align-items:center;gap:clamp(18px, 2.26vw, 39px);}
 .topnav-search{
   font:var(--t-kicker);font-weight:400;
   display:flex;align-items:center;gap:8px;
   color:var(--c-text-light);text-decoration:none;white-space:nowrap;
 }
-.topnav-contact{font:var(--t-cta);letter-spacing:-0.2px;text-decoration:none;white-space:nowrap;}
+.topnav-contact{font:500 clamp(15px, 1.04vw, 18px)/1.2 var(--f-body);letter-spacing:-0.2px;text-decoration:none;white-space:nowrap;}
 .nav-toggle{display:none;}
 
 /* --- masthead hero photo + title card --- */
@@ -262,24 +264,26 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-
 }
 .inpage-inner{
   max-width:var(--frame);margin:0 auto;
-  display:flex;align-items:center;
+  display:flex;align-items:stretch;
   padding:0 clamp(20px, 7.35vw, 127px) 0 calc(var(--card-left) + 26px);
   min-height:clamp(78px, 5.79vw, 100px);gap:16px;
 }
+.inpage-inner .btn-cta{align-self:center;}
 .inpage-links{
-  display:flex;align-items:center;gap:var(--inpage-gap);
+  display:flex;align-items:stretch;gap:var(--inpage-gap);
   list-style:none;
   flex:1 1 auto;
   overflow-x:auto;
   scrollbar-width:none;
 }
 .inpage-links::-webkit-scrollbar{display:none;}
+.inpage-links li{display:flex;}
 .inpage-links a{
   font:400 var(--fs-body)/1.25 var(--f-body);letter-spacing:-0.08px;
   color:rgba(251,251,251,.88);
   text-decoration:none;white-space:nowrap;
-  padding:10px 0 12px;
-  border-bottom:4px solid transparent;
+  display:inline-flex;align-items:center;
+  border-bottom:4px solid transparent;   /* underline sits flush to the band bottom, per the tab-bar export */
 }
 .inpage-links a.active{
   font-weight:700;
@@ -644,18 +648,18 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-
 /* ============================================================
    SECTION 14 — FOOTER
    ============================================================ */
+/* geometry from Arpitha's footer export (exact 3x of 1728 x 310) */
 .footer{background:var(--c-navy);color:var(--c-text-light);}
 .footer-inner{
   max-width:var(--frame);margin:0 auto;
-  padding:clamp(36px,3vw,52px) clamp(32px,7.35vw,127px) clamp(40px,3.76vw,65px) clamp(32px,7.18vw,124px);
+  padding:clamp(36px,3.47vw,60px) clamp(32px,6.89vw,119px) clamp(40px,3.82vw,66px) clamp(32px,6.94vw,120px);
   display:flex;align-items:flex-start;justify-content:space-between;gap:32px;
 }
-.footer .brand-logo{height:clamp(44px,3.7vw,64px);}
+.footer .brand-logo{height:clamp(56px,5.44vw,94px);}
 .footer .regline{
   font:var(--t-kicker);color:rgba(251,251,251,.85);
   margin-top:16px;max-width:580px;
 }
-.footer .btn-cta{margin-top:8px;}
 
 /* ============================================================
    RESPONSIVE — masthead + hero
@@ -676,7 +680,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-
   .topnav-right{gap:16px;}
   .topnav.open .topnav-links{
     display:flex;flex-direction:column;align-items:flex-start;gap:0;
-    position:absolute;top:80px;left:0;right:0;
+    position:absolute;top:64px;left:0;right:0;
     background:var(--c-navy);
     padding:8px 32px 20px;
     z-index:40;
@@ -693,7 +697,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-
   .fact{flex:1 1 45%;padding:0 18px;min-height:0;}
   .fact:nth-child(odd){border-left:0;padding-left:0;}
   .inpage-inner{height:auto;padding:0 20px;}
-  .inpage-links{gap:26px;padding:18px 0;}
+  .inpage-links{gap:26px;}
+  .inpage-links a{padding:18px 0;}
   .inpage-inner .btn-cta{display:none;}
   .inpage .btn-cta.mobile{
     display:inline-flex;margin:0 20px 18px;
@@ -724,8 +729,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-
   .footer-inner{flex-direction:column;padding:36px 32px 44px;}
 }
 @media (max-width:640px){
-  .topnav-inner{padding:0 20px;height:66px;}
-  .topnav.open .topnav-links{top:66px;}
+  .topnav-inner{padding:0 20px;}
   .brand-word .uni{font-size:15px;}
   .masthead-photo .img-ph{height:240px;}
   .title-card{padding:22px 20px 26px;}

@@ -71,12 +71,29 @@ Assets from the Drive folder (`icons and logo`, `imagery`, `components`, owner a
 
 **Accordion interaction**: the design note asks for hover-expand reverting on mouseleave; the build handoff requires click/tap because hover never fires on touch. Both are wired. Hover drives it on hover-capable pointers, click pins a row open (so clicking an already-hovered row does not collapse it), and keyboard focus opens. The cards reserve the tallest expanded height, so expanding never shifts the page.
 
-### Conflicts that need your decision
-1. **Footer copy.** The `Footer.png` design export carries a prototype disclaimer: "TBH Education prepared this site to illustrate proposed messaging and structure… TBH Education, August 2026." with the CTA "Register for 2028 admissions updates". The locked copy has the UGC regulatory line and "Register your interest". **The locked copy is what is in the build.** These look like two different things (a pitch-prototype disclaimer vs the real regulatory footer) rather than a revision, so confirm which belongs on this page.
-2. **Employer strip claim.** With real logos supplied, the strip label is now the PDF's "A few of the businesses that have hired our graduates", marked `.pending`: the India campus has no graduates yet (first intake 2028), so this claim needs approval or a rewrite.
-3. **"Prototype" tag.** The supplied logo lockup has "Prototype" set beside "India campus" and it renders in both the nav and the footer. Intentional for the prototype, but it ships if nobody removes it.
-4. **Nav band height.** `Nav Bar.png` exports at a 64px band; the PDF and the build use 80px. Left at the PDF value per the note to check before changing heights.
-5. The design's tab-bar export spells the CTA "Regsiter your interest". Kept as "Register your interest" per the locked copy.
+### Update, 14 Aug: authority order confirmed, prototype markers removed
+
+Ajith confirmed: Arpitha's design instructions and exports outrank the PDF; the review-copy doc stays the copy authority; the page is no longer a prototype.
+
+**Applied from the design exports** (the two exact-3x exports, Nav Bar and Footer):
+- Top nav band 80 → 64px, logo 56px, links start x593 with 40px gaps at 18px, per the nav-bar export
+- Footer band → 310px: logo 94px at x120, CTA right edge x1609 top-aligned with the logo
+- Active tab underline now runs flush to the bottom edge of the tab band (tab-bar export); the tab-bar and mod exports are arbitrary-zoom crops, so they informed style only, not sizes
+- "Prototype" erased from the logo asset (nav + footer); original kept at `design-refs/logo-original-with-prototype.png`
+
+**Copy re-checked against the doc (14 Aug)**: unchanged from the build; no edits to apply. One open comment from Harsh on the Career support block: "Adapt language to suit India", anchored to the "largest and best of any UK university" sentence. The block is already wholly `.pending-block`; the comment needs a copy decision from UMM before it can land.
+
+**Prototype-artifact sweep** (page itself is clean; these are the remaining unfinished-looking items that would ship as-is):
+- "Body text pending from design" on the Business Management related card
+- "Description pending accreditor wording" on the three accreditor cards
+- Three related-course photos still gray placeholders (no imagery supplied)
+- All `.pending` dotted underlines and the career-support dotted outline are review markers; before go-live they need their facts confirmed and the marker styling retired
+- The `Footer.png` design export still carries the TBH Education prototype disclaimer and "Register for 2028 admissions updates" CTA; the build uses the locked copy (UGC line, "Register your interest"), but the design file should be updated so nobody reapplies it
+- The tab-bar export spells its CTA "Regsiter your interest"; the build keeps "Register your interest" per the locked copy
+
+### Remaining conflicts needing decision
+1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
+2. **Career support wording.** Harsh's open comment above.
 
 ## Not verified / open
 - Derailed webfont: no font files supplied — `@font-face` hook still commented, Helvetica Neue bold interim stands
