@@ -111,7 +111,7 @@ A deliberate divergence from the mock, requested with a free hand ("don't mind A
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").
 
 ## Not verified / open
-- Derailed webfont: no font files supplied — `@font-face` hook still commented, Helvetica Neue bold interim stands
+- Derailed webfont: RESOLVED 14 Aug — Derailed Bold and Helvetica Neue 300/400/500/700 supplied by Ajith, converted to woff2 where needed, self-hosted in `assets/fonts/`, wired via `@font-face`
 - Accreditor card descriptions: logos supplied, wording still pending from the accreditors
 - Related-courses photography: no images supplied, three placeholders remain
 - Fee values, grade values, eligibility boards, 1% claim, careers-service claims: rendered but pending confirmation as marked

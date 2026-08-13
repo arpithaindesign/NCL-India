@@ -26,7 +26,7 @@ The original handoff prompt with full interaction/placeholder rules is in `claud
 - **Fluid geometry pinned to the 1728 frame**: every size is its PDF value at 1728, scaling down via `clamp()` (e.g. `clamp(20px, 7.35vw, 127px)` where 127 = 7.35% of 1728). Content aligns to a centred 1728px `.frame`; backgrounds run full-bleed. On screens wider than 1728 nothing may hug the viewport edge.
 - Key column system: `.wrap` = 80px side margins at the frame; `.prose` = 800px text column starting at x464; the two-column sections (`#entry`, `#fees`) use explicit fr-ratios plus asymmetric padding so the table edges land at the PDF's x-coordinates (1284 and 1430 respectively).
 - `.pending` (dotted underline) = wording final, fact awaiting confirmation. `.pending-block` = whole held block. `.img-ph` = gray photo placeholder labelled by subject. No fabricated logos, statistics, module descriptions, or accreditor wording.
-- Headings fall back to Helvetica Neue bold until the Derailed webfont arrives; the commented `@font-face` hook in the head stays. If Derailed files (woff2/woff/otf) appear in the folder, wire the hook.
+- Webfonts are wired and local: Derailed Bold (headings) and Helvetica Neue 300/400/500/700 (everything else) load from `assets/fonts/` via `@font-face`. The 'Helvetica Neue' declarations deliberately shadow the macOS system font so all platforms render identical files. Only the used weights are shipped; the full supplied families are NOT in the repo.
 - Minimal vanilla JS only: accordion click/tap toggles, in-page nav smooth scroll, related-strip arrow scrolling. No frameworks, no CDN dependencies.
 - No section symbol anywhere. No em dashes in copy or UI labels.
 - All CTAs are non-functional (`href="#"`) except in-page nav anchors (`#overview #modules #immersions #careers #entry #fees #admissions` — each must always resolve).
@@ -47,7 +47,7 @@ Open the page via `file:///Users/ajithsmacmini4/Projects_Mini/NCL%20Build/course
 
 ## Known open items
 
-- Derailed font files are still pending; accreditor card wording and related-courses photography are the only remaining placeholders.
+- Accreditor card wording and related-courses photography are the only remaining placeholders.
 - Open conflicts needing a human decision are listed at the end of `build-report.md` (footer copy, employer-strip claim, the "Prototype" tag baked into the logo asset, nav band height).
 - Pending facts: eligibility boards, grade values, fee confirmation, the 1% Triple Crown claim, careers-service wording — all rendered with `.pending` markers.
 - Closing headline Option 2 ("Start the conversation") is kept as a SWAP-CANDIDATE HTML comment in the closing section.

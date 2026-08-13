@@ -36,10 +36,9 @@
   /* gradient/imageoverlay — for photos with overlaid text only */
   --g-imageoverlay: linear-gradient(180deg, rgba(5,20,53,.9) 12%, rgba(5,20,53,.6) 55%, rgba(5,20,53,.2) 98%);
 
-  /* type — Derailed is the brand display face; webfont pending from design.
-     Interim fallback is Helvetica Neue bold: the handoff listed Arial Narrow,
-     but the PDF's headings are not condensed, so Narrow misrepresents the design.
-     Restore 'Arial Narrow' to the stack only if design asks for it. */
+  /* type — Derailed (brand display face) and Helvetica Neue now load from
+     assets/fonts/ via the @font-face block below; the stacks keep system
+     fallbacks for the flash before swap. */
   --f-head: 'Derailed','Helvetica Neue',Helvetica,Arial,sans-serif;
   --f-body: 'Helvetica Neue',Helvetica,Arial,sans-serif;
   /* fluid sizes: token value at the 1728 frame, scaling down proportionally */
@@ -71,13 +70,36 @@
   --wrap-pad: clamp(32px, 4.63vw, 80px);        /* 80 @ 1728 */
 }
 
-/* @font-face hook — drop in when Arpitha supplies the Derailed files
+/* Brand webfonts — supplied 14 Aug (Derailed 10-05-2019 + Helvetica Neue 5
+   packs). Only the weights the page uses are shipped. The 'Helvetica Neue'
+   declarations deliberately shadow the macOS system font so every platform
+   renders the same files. */
 @font-face{
   font-family:'Derailed';
-  src: url('derailed-bold.woff2') format('woff2');
+  src: url('assets/fonts/derailed-bold.woff2') format('woff2'),
+       url('assets/fonts/derailed-bold.woff') format('woff');
   font-weight:700; font-style:normal; font-display:swap;
 }
-*/
+@font-face{
+  font-family:'Helvetica Neue';
+  src: url('assets/fonts/helveticaneue-light.woff2') format('woff2');
+  font-weight:300; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:'Helvetica Neue';
+  src: url('assets/fonts/helveticaneue-roman.woff2') format('woff2');
+  font-weight:400; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:'Helvetica Neue';
+  src: url('assets/fonts/helveticaneue-medium.woff2') format('woff2');
+  font-weight:500; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:'Helvetica Neue';
+  src: url('assets/fonts/helveticaneue-bold.woff2') format('woff2');
+  font-weight:700; font-style:normal; font-display:swap;
+}
 
 *{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
