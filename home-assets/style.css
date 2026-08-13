@@ -2458,6 +2458,7 @@ a {
     scroll-snap-type: none;
   }
   .course-card {
+    flex: 0 0 auto;
     max-width: none;
     width: 100%;
   }
