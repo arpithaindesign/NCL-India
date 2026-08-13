@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BSc Honours in International Business Management — Newcastle University India</title>
+<style>
+/* ============================================================
+   DESIGN TOKENS — coursepage_design-tokens_tokens.json
+   color/* namespace (course-page set), alpha ff stripped
+   ============================================================ */
+:root{
+  /* colour */
+  --c-navy:            #051435;  /* color/primary-darkblue */
+  --c-richblue:        #013a67;  /* color/secondary-richblue-background */
+  --c-midblue:         #0173bc;  /* color/primary-midblue-heading */
+  --c-brightblue:      #27b7eb;  /* color/tertiary-brightblue-background */
+  --c-accent-blue:     #8ed9f8;  /* color/accents - blue */
+  --c-teal:            #00857e;  /* color/accent-primary-teal */
+  --c-lightteal:       #00dbd1;  /* color/accent-secondary-lightteal */
+  --c-cta:             #fdc72f;  /* color/primary-cta */
+  --c-line-yellow:     #fdc72f;  /* color/accentline-yellow */
+  --c-line-red:        #da1934;  /* color/accentline-red */
+  --c-line-teal:       #00857e;  /* color/accentline-teal */
+  --c-text-accentbg:   #2a2a2a;  /* color/colour-text-accentbkgnd */
+  --c-text-body:       #3e3e3e;  /* color/text-body-colour */
+  --c-tint-blue-1:     #bfd4e5;  /* color/tint-lightblue-1 */
+  --c-tint-blue-2:     #cee8f7;  /* color/tint-lightblue-2 */
+  --c-text-light:      #fbfbfb;  /* color/text-colour */
+  --c-text-disabled:   #808080;  /* color/text-disabled */
+  --c-stroke:          #bababa;  /* color/colour-stroke-highlight */
+  --c-breaker:         #f2f2f2;  /* color/section-visualbreaker */
+  --c-page:            #f9f9f9;  /* color/colour-pagebackground */
+  --c-bg-primary:      #f3f3f3;  /* color/background-primary */
+  --c-white:           #ffffff;  /* color/surface-white */
+  /* gradient/imageoverlay — for photos with overlaid text only */
+  --g-imageoverlay: linear-gradient(180deg, rgba(5,20,53,.9) 12%, rgba(5,20,53,.6) 55%, rgba(5,20,53,.2) 98%);
+
+  /* type — Derailed is the brand display face; webfont pending from design.
+     Interim fallback is Helvetica Neue bold: the handoff listed Arial Narrow,
+     but the PDF's headings are not condensed, so Narrow misrepresents the design.
+     Restore 'Arial Narrow' to the stack only if design asks for it. */
+  --f-head: 'Derailed','Helvetica Neue',Helvetica,Arial,sans-serif;
+  --f-body: 'Helvetica Neue',Helvetica,Arial,sans-serif;
+  /* fluid sizes: token value at the 1728 frame, scaling down proportionally */
+  --fs-heading:    clamp(32px, 3.01vw, 52px);    /* 52 @ 1728 */
+  --fs-heading2:   clamp(30px, 2.78vw, 48px);    /* 48 @ 1728 */
+  --fs-subheading: clamp(22px, 1.62vw, 28px);    /* 28 @ 1728 */
+  --fs-body:       clamp(17px, 1.16vw, 20px);    /* 20 @ 1728 */
+  --fs-kicker:     clamp(14px, 0.93vw, 16px);    /* 16 @ 1728 */
+  --t-heading:    700 var(--fs-heading)/1.077 var(--f-head);   /* 52/56, ls -1.24 */
+  --t-heading2:   700 var(--fs-heading2)/1.083 var(--f-head);  /* 48/52, ls -1.24 */
+  --t-subheading: 700 var(--fs-subheading)/1.143 var(--f-head);/* 28/32, ls -0.4  */
+  --t-body:       400 var(--fs-body)/1.3 var(--f-body);        /* 20/26, ls -0.08 */
+  --t-body-bold:  700 var(--fs-body)/1.2 var(--f-body);
+  --t-cta:        500 var(--fs-body)/1.2 var(--f-body);        /* 20/24, ls -0.2  */
+  --t-kicker:     300 var(--fs-kicker)/1.2 var(--f-body);
+  --t-kicker-bold:500 var(--fs-kicker)/1.125 var(--f-body);
+  /* fluid masthead geometry: PDF values at 1728, proportional below */
+  --card-left:   clamp(24px, 10.42vw, 180px);   /* 180 @ 1728 */
+  --card-pad-x:  clamp(24px, 2.78vw, 48px);     /* 48  @ 1728 */
+  --nav-gap:     clamp(20px, 2.43vw, 42px);     /* 42  @ 1728 */
+  --inpage-gap:  clamp(20px, 2.5vw, 48px);      /* 48  @ 1728 */
+
+  /* layout — 1728 frame, 80 side margins on wide bands, 800 prose column */
+  --frame: 1728px;
+  --margin-side: 120px;
+  --pad: 40px;
+  --container: 1488px;   /* frame minus side margins */
+  --column: 800px;       /* centred prose column measured off the PDF */
+  --wrap-pad: clamp(32px, 4.63vw, 80px);        /* 80 @ 1728 */
+}
+
+/* @font-face hook — drop in when Arpitha supplies the Derailed files
+@font-face{
+  font-family:'Derailed';
+  src: url('derailed-bold.woff2') format('woff2');
+  font-weight:700; font-style:normal; font-display:swap;
+}
+*/
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font: var(--t-body);
+  letter-spacing:-0.08px;
+  color: var(--c-text-body);
+  background: var(--c-white);
+  -webkit-font-smoothing: antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;}
+
+h1,h2,h3{font-family:var(--f-head);font-weight:700;}
+
+.container{max-width:var(--container);margin:0 auto;padding:0 var(--margin-side);}
+@media (max-width:1100px){ .container{padding:0 32px;} }
+@media (max-width:640px){ .container{padding:0 20px;} }
+
+/* wide band content: 80px side margins at the 1728 frame */
+.wrap{max-width:var(--frame);margin:0 auto;padding:0 var(--wrap-pad);}
+/* centred prose column: 800px text at the 1728 frame */
+.prose{max-width:848px;margin:0 auto;padding:0 24px;}
+
+/* section h2 (28px) and bold block heads (20px) per the PDF hierarchy */
+.sec-h{font:var(--t-subheading);letter-spacing:-0.4px;color:var(--c-text-body);}
+.block-h{font:var(--t-body-bold);color:var(--c-text-body);}
+
+/* inline CTA link: bold text + arrow, hairline above */
+.cta-rule{border:0;border-top:1px solid #d2d2d2;margin:26px 0 0;}
+.cta-line{
+  font:var(--t-body-bold);color:var(--c-text-body);
+  text-decoration:none;
+  display:inline-flex;align-items:center;gap:12px;
+  margin-top:24px;
+}
+.cta-line .arrow{width:18px;height:14px;flex:0 0 auto;}
+
+/* buttons */
+.btn-cta{
+  font:var(--t-cta);letter-spacing:-0.2px;
+  background:var(--c-cta);color:var(--c-navy);
+  text-decoration:none;
+  padding:clamp(11px,0.75vw,13px) clamp(14px,0.93vw,16px);border-radius:8px;
+  display:inline-flex;align-items:center;gap:12px;
+  white-space:nowrap;
+  flex:0 0 auto;
+}
+.btn-cta .arrow{width:18px;height:14px;}
+.btn-cta.mobile{display:none;}
+.btn-blue{
+  font:var(--t-cta);letter-spacing:-0.2px;
+  background:var(--c-accent-blue);color:var(--c-navy);
+  text-decoration:none;
+  padding:clamp(11px,0.75vw,13px) clamp(14px,0.93vw,16px);border-radius:8px;
+  display:inline-flex;align-items:center;gap:12px;
+  white-space:nowrap;
+}
+.btn-blue .arrow{width:18px;height:14px;}
+
+/* pending — copy final in wording, fact awaiting confirmation */
+.pending{
+  border-bottom:1px dotted var(--c-stroke);
+  padding-bottom:1px;
+}
+.pending-block{
+  outline:1px dotted var(--c-stroke);
+  outline-offset:8px;
+}
+
+/* image placeholder — photos not supplied */
+.img-ph{
+  background:#d6d6d6;
+  color:#6b6b6b;
+  display:flex;align-items:center;justify-content:center;
+  font:var(--t-kicker);letter-spacing:.4px;text-transform:uppercase;
+  text-align:center;
+}
+
+/* focus visibility */
+.frame{position:relative;max-width:var(--frame);margin:0 auto;height:100%;}
+
+a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-offset:2px;}
+.dark a:focus-visible,.dark button:focus-visible{outline-color:var(--c-cta);}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{transition:none!important;animation:none!important;}
+}
+
+/* ============================================================
+   SECTION 1 — MASTHEAD
+   ============================================================ */
+
+/* --- top navigation --- */
+.topnav{
+  background:var(--c-navy);
+  color:var(--c-text-light);
+  position:relative;z-index:30;
+}
+.topnav-inner{
+  max-width:var(--frame);margin:0 auto;
+  display:flex;align-items:center;
+  height:80px;
+  padding:0 clamp(20px, 5.61vw, 97px) 0 clamp(20px, 3.24vw, 56px);
+  gap:24px;
+}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.brand-crest{
+  width:42px;height:42px;flex:0 0 auto;
+  background:#d6d6d6;color:#6b6b6b;
+  display:flex;align-items:center;justify-content:center;
+  font:500 8px/1 var(--f-body);text-transform:uppercase;letter-spacing:.5px;
+}
+.brand-word{display:flex;flex-direction:column;line-height:1.1;}
+.brand-word .uni{font:700 17px/1.15 var(--f-body);}
+.brand-word .campus{font:var(--t-kicker);font-size:13px;margin-top:3px;}
+.topnav-links{
+  display:flex;align-items:center;gap:var(--nav-gap);
+  margin-left:clamp(16px, 12.85vw, 222px);   /* Home lands at x524 @ 1728 per PDF */
+  margin-right:auto;
+  list-style:none;
+}
+.topnav-links a{
+  font:var(--t-cta);letter-spacing:-0.2px;
+  text-decoration:none;color:var(--c-text-light);
+  display:flex;align-items:center;gap:7px;white-space:nowrap;
+}
+.caret{width:11px;height:7px;flex:0 0 auto;}
+.topnav-right{display:flex;align-items:center;gap:clamp(20px, 3.7vw, 64px);}
+.topnav-search{
+  font:var(--t-kicker);font-weight:400;
+  display:flex;align-items:center;gap:8px;
+  color:var(--c-text-light);text-decoration:none;white-space:nowrap;
+}
+.topnav-contact{font:var(--t-cta);letter-spacing:-0.2px;text-decoration:none;white-space:nowrap;}
+.nav-toggle{display:none;}
+
+/* --- masthead hero photo + title card --- */
+.masthead{position:relative;background:var(--c-navy);}
+.masthead-photo{
+  position:relative;
+  height:clamp(320px, 32.35vw, 559px);  /* 559 @ 1728 */
+  background:#d6d6d6;
+}
+.masthead-photo .img-ph{position:absolute;inset:0;align-items:flex-start;padding-top:clamp(60px,7vw,120px);}
+.title-card{
+  position:absolute;
+  left:var(--card-left);bottom:0;
+  width:min(1022px, 75vw);             /* 1022 @ 1728 */
+  background:var(--c-navy);
+  color:var(--c-text-light);
+  padding:clamp(16px,1.27vw,22px) var(--card-pad-x) clamp(18px,1.5vw,26px);
+  z-index:2;
+}
+.title-lockup{
+  border-left:clamp(6px,0.46vw,8px) solid var(--c-line-red);
+  padding-left:clamp(14px,1.39vw,24px);
+  margin-left:calc(-1 * clamp(16px,1.85vw,32px));  /* bar at x196, text at x228 @ 1728 */
+}
+.title-kicker{font:400 var(--fs-body)/1.25 var(--f-body);letter-spacing:-0.08px;color:var(--c-text-light);}
+.title-card h1{
+  font:var(--t-heading);letter-spacing:clamp(-1.24px,-0.072vw,-0.7px);
+  color:var(--c-text-light);
+  margin-top:2px;
+}
+.fact-strip{
+  display:flex;flex-wrap:wrap;row-gap:20px;
+  margin-top:clamp(24px, 2.2vw, 38px);
+  margin-left:-11px;                   /* strip starts at x217 @ 1728 per PDF */
+  list-style:none;
+}
+.fact{
+  padding:0 clamp(10px, 0.75vw, 13px);
+  border-left:1px solid rgba(251,251,251,.28);
+  display:flex;flex-direction:column;justify-content:center;
+  min-height:80px;
+}
+.fact:first-child{border-left:0;padding-left:0;}
+.fact .label{font:var(--t-kicker);color:rgba(251,251,251,.62);white-space:nowrap;}
+.fact .value{font:400 var(--fs-body)/1.25 var(--f-body);letter-spacing:-0.08px;margin-top:5px;white-space:nowrap;}
+.fact .sub{font:var(--t-kicker);color:rgba(251,251,251,.62);margin-top:4px;max-width:192px;}
+
+/* --- in-page navigation --- */
+.inpage{
+  background:var(--c-navy);
+  color:var(--c-text-light);
+}
+.inpage-inner{
+  max-width:var(--frame);margin:0 auto;
+  display:flex;align-items:center;
+  padding:0 clamp(20px, 7.35vw, 127px) 0 calc(var(--card-left) + 26px);
+  min-height:clamp(78px, 5.79vw, 100px);gap:16px;
+}
+.inpage-links{
+  display:flex;align-items:center;gap:var(--inpage-gap);
+  list-style:none;
+  flex:1 1 auto;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+.inpage-links::-webkit-scrollbar{display:none;}
+.inpage-links a{
+  font:400 var(--fs-body)/1.25 var(--f-body);letter-spacing:-0.08px;
+  color:rgba(251,251,251,.88);
+  text-decoration:none;white-space:nowrap;
+  padding:10px 0 12px;
+  border-bottom:3px solid transparent;
+}
+.inpage-links a.active{
+  font-weight:700;
+  color:var(--c-text-light);
+  border-bottom-color:var(--c-text-light);
+}
+
+/* ============================================================
+   SECTION 2 — HERO (Overview)
+   ============================================================ */
+.hero{background:var(--c-page);}
+.hero-head{
+  max-width:848px;margin:0 auto;
+  padding:78px 24px 60px;
+}
+.hero h2{
+  font:var(--t-heading);letter-spacing:clamp(-1.24px,-0.072vw,-0.7px);
+  color:var(--c-text-body);
+}
+.hero-body{background:var(--c-white);}
+.hero-body-inner{
+  max-width:848px;margin:0 auto;
+  padding:36px 24px 96px;
+}
+.hero-body p{max-width:100%;}
+.hero-body p + p{margin-top:26px;}
+.hero-rule{border:0;border-top:1px solid var(--c-stroke);}
+
+/* tablet / small laptop: in-page nav wraps to two rows so the CTA
+   never collides with the links */
+@media (max-width:1100px) and (min-width:961px){
+  :root{--card-left:clamp(24px, 6vw, 180px);}
+  .title-card{width:calc(100% - 2*var(--card-left));}
+}
+@media (max-width:1300px) and (min-width:961px){
+  .inpage-inner{flex-wrap:wrap;padding-top:6px;padding-bottom:20px;}
+  .inpage-links{flex:1 1 100%;order:1;padding:14px 0 4px;}
+  .inpage .btn-cta{order:2;margin-top:8px;}
+}
+
+/* ============================================================
+   SECTION 3 — SKILLS YOU'LL BUILD
+   ============================================================ */
+.skills{background:var(--c-white);}
+.skills .prose{padding-top:clamp(44px,4.4vw,76px);padding-bottom:clamp(28px,2.55vw,44px);}
+.skills p{margin-top:10px;}
+
+/* ============================================================
+   SECTION 4 — WHAT YOU'LL STUDY / WHAT YOU'LL FOCUS ON
+   ============================================================ */
+.studyfocus{background:var(--c-white);}
+.cards2{
+  max-width:var(--frame);margin:0 auto;
+  padding:0 var(--wrap-pad) clamp(28px,2.14vw,37px);
+  display:grid;grid-template-columns:800fr 728fr;
+  gap:clamp(24px,2.31vw,40px);
+  align-items:start;
+}
+.card-study,.card-focus{
+  padding:clamp(24px,2.31vw,40px);
+}
+.card-study{background:var(--c-tint-blue-2);color:var(--c-text-accentbg);}
+.card-focus{background:var(--c-richblue);color:var(--c-text-light);}
+.card-study .sec-h{color:var(--c-text-accentbg);}
+.card-focus .sec-h{color:var(--c-text-light);}
+.card-study > p,.card-focus > p{margin-top:12px;}
+.card-focus .qlist{margin-top:clamp(40px,8vw,138px);}
+
+/* accordion — click/tap toggles */
+.accordion{list-style:none;margin-top:clamp(24px,2.2vw,38px);}
+.accordion li{border-top:1px solid var(--c-text-accentbg);}
+.accordion li:last-child{border-bottom:1px solid var(--c-text-accentbg);}
+.acc-btn{
+  width:100%;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  background:none;border:0;cursor:pointer;
+  font:400 var(--fs-body)/1.25 var(--f-body);letter-spacing:-0.08px;
+  color:var(--c-text-accentbg);text-align:left;
+  padding:clamp(14px,1.16vw,20px) 0;
+}
+.acc-icon{width:22px;height:22px;flex:0 0 auto;transition:transform .2s ease;}
+.acc-btn[aria-expanded="true"] .acc-icon{transform:rotate(45deg);}
+.acc-panel{display:none;padding:0 0 clamp(14px,1.16vw,20px);}
+.acc-panel.open{display:block;}
+.acc-panel p{font:var(--t-kicker);font-size:var(--fs-body);font-weight:300;}
+
+/* focus card question list */
+.qlist{list-style:none;}
+.qlist li{
+  border-top:1px solid var(--c-stroke);
+  padding:clamp(10px,0.87vw,15px) 0;
+  font:400 var(--fs-body)/1.3 var(--f-body);letter-spacing:-0.08px;
+}
+.qlist li:last-child{border-bottom:1px solid var(--c-stroke);}
+
+/* ============================================================
+   SECTION 5 — PRACTICE-LED LEARNING
+   ============================================================ */
+.practice{background:var(--c-white);}
+.practice .prose{padding-top:clamp(22px,2.14vw,37px);padding-bottom:clamp(60px,6.6vw,114px);}
+.practice p{margin-top:10px;}
+
+/* ============================================================
+   SECTION 6 — IMMERSIONS
+   ============================================================ */
+.immersions{background:var(--c-white);}
+.imm-head{
+  max-width:var(--frame);margin:0 auto;
+  padding:0 var(--wrap-pad) 0 clamp(32px,18.63vw,322px);   /* header block starts x322 @ 1728 */
+}
+.imm-cols{
+  display:grid;grid-template-columns:390fr 74fr 534fr;
+  max-width:998px;                     /* header block ends x1320 @ 1728 per PDF */
+  padding-top:clamp(32px,3.4vw,59px);
+}
+.imm-cols .imm-intro{grid-column:1;}
+.imm-cols .imm-why{grid-column:3;}
+.imm-head h2{margin-bottom:clamp(20px,2vw,34px);}
+.whylist{list-style:none;margin-top:14px;}
+.whylist li{
+  border-bottom:1px solid var(--c-stroke);
+  padding:8px 0;
+  font:400 var(--fs-body)/1.3 var(--f-body);
+}
+.imm-cards{
+  max-width:var(--frame);margin:0 auto;
+  padding:clamp(40px,5.9vw,102px) var(--wrap-pad) 0;
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:clamp(16px,1.39vw,24px);
+}
+.imm-card{
+  background:var(--c-tint-blue-2);color:var(--c-text-accentbg);
+  padding:clamp(8px,0.58vw,10px) 0 0 clamp(10px,0.7vw,12px);
+  display:flex;flex-direction:column;
+}
+.imm-card.navy{background:var(--c-richblue);color:var(--c-text-light);}
+.imm-card h3{font:var(--t-subheading);letter-spacing:-0.4px;padding-right:clamp(10px,0.7vw,12px);}
+.imm-card p{margin:10px 0 14px;padding-right:clamp(10px,0.7vw,12px);flex:1 1 auto;}
+.imm-card .img-ph{height:clamp(300px,28.3vw,489px);margin-left:clamp(20px,2.08vw,36px);}
+.immersions::after{content:"";display:block;height:clamp(64px,9.9vw,171px);}
+
+/* ============================================================
+   SECTION 7 — INDUSTRY NETWORK AND ACCREDITATIONS
+   ============================================================ */
+.network{background:var(--c-white);}
+.network .prose{padding-top:0;padding-bottom:clamp(18px,1.5vw,26px);}
+.network p{margin-top:10px;}
+.accred{background:var(--c-breaker);}
+.accred-inner{
+  max-width:var(--frame);margin:0 auto;
+  padding:clamp(28px,2.66vw,46px) var(--wrap-pad) clamp(24px,2.14vw,37px);
+  display:grid;grid-template-columns:560fr 97fr 911fr;
+}
+.accred-left{grid-column:1;}
+.accred-left p{margin-top:12px;}
+.accred-cards{
+  grid-column:3;
+  border-left:1px solid var(--c-stroke);
+  padding-left:clamp(16px,1.62vw,28px);
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:clamp(16px,2.31vw,40px);
+}
+.accred-card .img-ph{width:120px;height:40px;}
+.accred-card .name{font:var(--t-body-bold);margin-top:14px;}
+.accred-card .desc{font:var(--t-kicker);margin-top:8px;max-width:240px;}
+
+/* ============================================================
+   SECTION 8 — CAREER DIRECTIONS AND SUPPORT
+   ============================================================ */
+.careers{background:var(--c-tint-blue-2);}
+.careers .prose{padding-top:clamp(24px,2.14vw,37px);}
+.careers .sec-h{color:var(--c-text-accentbg);}
+.careers .prose p{margin-top:12px;color:var(--c-text-accentbg);}
+.roles{
+  max-width:var(--frame);margin:0 auto;
+  padding:clamp(28px,3.2vw,55px) clamp(32px,9.26vw,160px) 0;
+  display:grid;grid-template-columns:repeat(6,1fr);
+  column-gap:0;row-gap:28px;
+  list-style:none;
+  text-align:center;
+}
+.role .icon{width:44px;height:44px;margin:0 auto;color:var(--c-richblue);}
+.role .name{font:var(--t-body-bold);color:var(--c-richblue);margin-top:12px;}
+.role .domain{font:400 var(--fs-body)/1.25 var(--f-body);color:var(--c-text-accentbg);margin-top:4px;}
+@media (min-width:1580px){ .role .name,.role .domain{white-space:nowrap;} }
+.employers{
+  max-width:var(--frame);margin:0 auto;
+  padding:clamp(28px,2.9vw,50px) var(--wrap-pad) clamp(38px,3.8vw,66px);
+}
+.employers .strip-label{
+  font:var(--t-kicker);color:var(--c-text-accentbg);
+  text-align:center;margin-bottom:18px;
+}
+.logo-strip{
+  display:grid;grid-template-columns:repeat(8,1fr);
+  border:1px solid var(--c-stroke);
+}
+.logo-strip .tile{
+  height:60px;
+  background:#d6d6d6;
+  border-left:1px solid var(--c-stroke);
+}
+.logo-strip .tile:first-child{border-left:0;}
+.support{background:var(--c-white);}
+.support .prose{padding-top:clamp(16px,1.4vw,24px);padding-bottom:clamp(56px,5.3vw,92px);}
+.support .pending-block{display:block;}
+.support p{margin-top:12px;}
+
+/* ============================================================
+   SECTION 9 — COURSE BENEFITS
+   ============================================================ */
+.benefits{background:var(--c-breaker);}
+.benefits .prose{padding-top:clamp(44px,4.45vw,77px);}
+.benefits .prose p{margin-top:12px;}
+.bgrid{
+  max-width:1344px;margin:0 auto;
+  padding:clamp(20px,1.5vw,26px) 24px clamp(48px,4.63vw,80px);
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:clamp(14px,0.93vw,16px);
+}
+.bcard{
+  background:var(--c-page);
+  border:1px solid #cccccc;border-radius:6px;
+  padding:13px;
+}
+.bcard .bicon{
+  width:80px;height:80px;border-radius:50%;
+  background:var(--c-tint-blue-2);color:var(--c-richblue);
+  display:flex;align-items:center;justify-content:center;
+}
+.bcard .bicon svg{width:38px;height:38px;}
+.bcard p{
+  font:var(--t-body-bold);line-height:1.3;color:var(--c-richblue);
+  margin-top:12px;padding-bottom:2px;
+}
+
+/* ============================================================
+   SECTION 10 — WHO THIS COURSE IS FOR
+   ============================================================ */
+.whofor{background:var(--c-white);}
+.twocol{
+  max-width:var(--frame);margin:0 auto;
+  display:grid;grid-template-columns:530fr 130fr 400fr;
+  padding:clamp(44px,4.45vw,77px) clamp(32px,25.7vw,444px) clamp(52px,5.3vw,92px) clamp(32px,12.96vw,224px);
+}
+.twocol .colL{grid-column:1;}
+.twocol .colR{grid-column:3;}
+.twocol .colL p{margin-top:12px;}
+.reqtable{list-style:none;}
+.reqtable .kick{font:var(--t-kicker);padding-bottom:10px;}
+.reqrow{
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  border-top:1px solid var(--c-stroke);
+  padding:8px 0;
+  font:400 var(--fs-body)/1.3 var(--f-body);
+}
+.reqrow .val{font:var(--t-body-bold);}
+.reqtable .last{border-bottom:1px solid var(--c-stroke);}
+
+/* ============================================================
+   SECTION 11 — UNDERSTAND THE INVESTMENT
+   ============================================================ */
+.fees{background:var(--c-richblue);color:var(--c-text-light);}
+.fees .twocol{
+  grid-template-columns:530fr 130fr 546fr;
+  padding-right:clamp(32px,17.25vw,298px);
+  padding-bottom:clamp(52px,5.3vw,91px);
+}
+.fees .reqtable > .kick{padding-bottom:22px;}
+.fees .sec-h{color:var(--c-text-light);}
+.fees .colL p{color:var(--c-text-light);}
+.fees .reqrow{border-color:var(--c-stroke);}
+.fees .kick{color:rgba(251,251,251,.75);}
+.fees .fund{margin-top:clamp(28px,2.7vw,47px);}
+.fees .fund-links{
+  display:flex;flex-wrap:wrap;
+  margin-top:14px;
+  list-style:none;
+}
+.fees .fund-links li{
+  border-left:1px solid rgba(251,251,251,.5);
+  padding:2px 14px;
+  font:var(--t-kicker);
+}
+.fees .fund-links li:first-child{padding-left:14px;}
+.fees .fund-links a{text-decoration:none;}
+.fees .btn-blue{margin-top:clamp(24px,2.3vw,40px);}
+
+/* ============================================================
+   SECTION 12 — CLOSING BLOCK
+   ============================================================ */
+.closing{background:var(--c-tint-blue-2);}
+.closing .frame{display:grid;grid-template-columns:517fr 1211fr;min-height:clamp(420px,35.3vw,610px);}
+.closing-left{
+  padding:clamp(60px,14.5vw,251px) clamp(24px,2.31vw,40px) clamp(40px,6.3vw,109px) clamp(28px,6.02vw,104px);
+}
+.closing-left p{margin-top:14px;max-width:420px;}
+.closing-left .btn-blue{margin-top:26px;}
+.closing-photo{position:relative;background:#d6d6d6;}
+.closing-photo > .img-ph{position:absolute;inset:0;align-items:flex-start;padding-top:48px;}
+.advisor-card{
+  position:absolute;
+  left:clamp(24px,19.1vw,231px);right:clamp(16px,1.85vw,32px);top:clamp(48px,13.3vw,230px);
+  max-width:669px;
+  background:rgba(206,232,247,.92);
+  color:var(--c-text-accentbg);
+  padding:clamp(24px,2vw,34px) clamp(18px,1.5vw,26px);
+}
+.advisor-card h3{font:var(--t-subheading);letter-spacing:-0.4px;}
+.advisor-card p{margin-top:12px;max-width:520px;}
+.advisor-card .cta-rule{border-color:var(--c-stroke);margin-top:22px;}
+.advisor-card .cta-line{margin-top:18px;color:var(--c-text-accentbg);}
+
+/* ============================================================
+   SECTION 13 — RELATED COURSES
+   ============================================================ */
+.related{background:var(--c-breaker);}
+.related .wrap{padding-top:clamp(52px,5.15vw,89px);}
+.rel-strip{
+  display:flex;gap:clamp(40px,7.75vw,134px);
+  overflow-x:auto;
+  scrollbar-width:none;
+  max-width:var(--frame);margin:0 auto;
+  padding:clamp(32px,4.1vw,71px) var(--wrap-pad) 0;
+}
+.rel-strip::-webkit-scrollbar{display:none;}
+.rel-card{flex:0 0 clamp(300px,30.1vw,520px);}
+.rel-card .img-ph{height:clamp(240px,24.3vw,420px);}
+.rel-card h3{font:var(--t-subheading);letter-spacing:-0.4px;color:var(--c-text-accentbg);margin-top:14px;}
+.rel-card .body{margin-top:10px;min-height:calc(3 * 1.3em);}
+.rel-card .meta{
+  display:flex;align-items:center;gap:10px;
+  border-top:1px solid var(--c-stroke);
+  margin-top:16px;padding-top:10px;
+  font:var(--t-kicker);color:var(--c-text-accentbg);
+}
+.rel-card .meta .sep{color:var(--c-stroke);}
+.rel-card .meta .go{
+  margin-left:auto;
+  width:26px;height:26px;border-radius:50%;
+  background:var(--c-cta);color:var(--c-navy);
+  display:flex;align-items:center;justify-content:center;
+  text-decoration:none;flex:0 0 auto;
+}
+.rel-card .meta .go svg{width:12px;height:10px;}
+.rel-nav{
+  display:flex;align-items:center;justify-content:center;gap:14px;
+  padding:clamp(28px,2.9vw,50px) 0 clamp(52px,5.15vw,89px);
+  font:var(--t-kicker);color:var(--c-text-accentbg);
+}
+.rel-nav .count b{font-weight:700;}
+.rel-nav button{
+  width:34px;height:34px;border-radius:50%;
+  border:1px solid var(--c-text-accentbg);background:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--c-text-accentbg);
+}
+.rel-nav button svg{width:14px;height:11px;}
+
+/* ============================================================
+   SECTION 14 — FOOTER
+   ============================================================ */
+.footer{background:var(--c-navy);color:var(--c-text-light);}
+.footer-inner{
+  max-width:var(--frame);margin:0 auto;
+  padding:clamp(36px,3vw,52px) clamp(32px,7.35vw,127px) clamp(40px,3.76vw,65px) clamp(32px,7.18vw,124px);
+  display:flex;align-items:flex-start;justify-content:space-between;gap:32px;
+}
+.footer .brand-crest{width:42px;height:42px;}
+.footer .regline{
+  font:var(--t-kicker);color:rgba(251,251,251,.85);
+  margin-top:16px;max-width:580px;
+}
+.footer .btn-cta{margin-top:8px;}
+
+/* ============================================================
+   RESPONSIVE — masthead + hero
+   ============================================================ */
+@media (max-width:1240px){
+  .topnav-inner{padding:0 32px;gap:24px;}
+  .topnav-links{gap:28px;margin-left:clamp(16px,6vw,120px);}
+  .inpage-inner{padding:0 32px;}
+}
+@media (max-width:960px){
+  .topnav-links,.topnav-search{display:none;}
+  .nav-toggle{
+    display:flex;flex-direction:column;gap:5px;
+    margin-left:auto;
+    background:none;border:0;cursor:pointer;padding:8px;
+  }
+  .nav-toggle span{width:24px;height:2px;background:var(--c-text-light);display:block;}
+  .topnav-right{gap:16px;}
+  .topnav.open .topnav-links{
+    display:flex;flex-direction:column;align-items:flex-start;gap:0;
+    position:absolute;top:80px;left:0;right:0;
+    background:var(--c-navy);
+    padding:8px 32px 20px;
+    z-index:40;
+  }
+  .topnav.open .topnav-links a{padding:14px 0;font-size:18px;}
+  .masthead-photo{height:auto;background:var(--c-navy);}
+  .masthead-photo .img-ph{position:static;height:340px;}
+  .title-card{
+    position:static;width:auto;max-width:none;
+    padding:26px 32px 30px;
+  }
+  .title-lockup{margin-left:0;}
+  .fact-strip{flex-wrap:wrap;margin-top:26px;margin-left:0;row-gap:18px;}
+  .fact{flex:1 1 45%;padding:0 18px;min-height:0;}
+  .fact:nth-child(odd){border-left:0;padding-left:0;}
+  .inpage-inner{height:auto;padding:0 20px;}
+  .inpage-links{gap:26px;padding:18px 0;}
+  .inpage-inner .btn-cta{display:none;}
+  .inpage .btn-cta.mobile{
+    display:inline-flex;margin:0 20px 18px;
+  }
+  .hero-head{padding:48px 20px 36px;}
+  .hero-body-inner{padding:26px 20px 60px;}
+  /* sections stack */
+  .cards2{grid-template-columns:1fr;gap:24px;}
+  .card-focus .qlist{margin-top:32px;}
+  .imm-head{padding-left:32px;}
+  .imm-cols{grid-template-columns:1fr;gap:28px;}
+  .imm-cols .imm-why{grid-column:1;}
+  .imm-cards{grid-template-columns:1fr;}
+  .imm-card .img-ph{height:280px;}
+  .accred-inner{grid-template-columns:1fr;row-gap:28px;}
+  .accred-cards{grid-column:1;border-left:0;padding-left:0;grid-template-columns:1fr;gap:24px;}
+  .roles{grid-template-columns:repeat(3,1fr);row-gap:28px;}
+  .logo-strip{grid-template-columns:repeat(4,1fr);}
+  .logo-strip .tile:nth-child(5){border-left:0;}
+  .logo-strip .tile:nth-child(n+5){border-top:1px solid var(--c-stroke);}
+  .bgrid{grid-template-columns:1fr 1fr;}
+  .twocol{grid-template-columns:1fr;padding:44px 32px 56px;row-gap:32px;}
+  .twocol .colR{grid-column:1;}
+  .closing .frame{grid-template-columns:1fr;min-height:0;}
+  .closing-left{padding:44px 32px 8px;}
+  .closing-photo{margin-top:32px;min-height:420px;}
+  .advisor-card{left:20px;right:20px;top:60px;width:auto;}
+  .footer-inner{flex-direction:column;padding:36px 32px 44px;}
+}
+@media (max-width:640px){
+  .topnav-inner{padding:0 20px;height:66px;}
+  .topnav.open .topnav-links{top:66px;}
+  .brand-word .uni{font-size:15px;}
+  .masthead-photo .img-ph{height:240px;}
+  .title-card{padding:22px 20px 26px;}
+  .fact{flex:1 1 100%;padding:0;border-left:0;}
+  .topnav-contact{display:none;}
+  .wrap,.imm-head{padding-left:20px;padding-right:20px;}
+  .cards2{padding-left:20px;padding-right:20px;}
+  .card-study,.card-focus{padding:24px 20px;}
+  .imm-cards{padding-left:20px;padding-right:20px;}
+  .roles{grid-template-columns:repeat(2,1fr);}
+  .logo-strip{grid-template-columns:repeat(2,1fr);}
+  .logo-strip .tile{border-top:1px solid var(--c-stroke);}
+  .logo-strip .tile:nth-child(-n+2){border-top:0;}
+  .logo-strip .tile:nth-child(odd){border-left:0;}
+  .bgrid{grid-template-columns:1fr;padding-left:20px;padding-right:20px;}
+  .twocol{padding:40px 20px 48px;}
+  .closing-left{padding:40px 20px 8px;}
+  .advisor-card{position:static;margin:24px 16px;width:auto;}
+  .closing-photo{min-height:0;}
+  .closing-photo > .img-ph{position:static;height:240px;padding-top:0;align-items:center;}
+  .footer-inner{padding:32px 20px 40px;}
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     SECTION 1 — MASTHEAD
+     ============================================================ -->
+<header class="topnav dark" id="topnav">
+  <div class="topnav-inner">
+    <a class="brand" href="#">
+      <span class="brand-crest">Logo</span>
+      <span class="brand-word">
+        <span class="uni">Newcastle University</span>
+        <span class="campus">India campus</span>
+      </span>
+    </a>
+    <ul class="topnav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About Us
+        <svg class="caret" viewBox="0 0 11 7" fill="none" aria-hidden="true"><path d="M1 1l4.5 4.5L10 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a></li>
+      <li><a href="#">Programmes
+        <svg class="caret" viewBox="0 0 11 7" fill="none" aria-hidden="true"><path d="M1 1l4.5 4.5L10 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a></li>
+      <li><a href="#">Admissions
+        <svg class="caret" viewBox="0 0 11 7" fill="none" aria-hidden="true"><path d="M1 1l4.5 4.5L10 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a></li>
+    </ul>
+    <div class="topnav-right">
+      <a class="topnav-search" href="#">Search
+        <svg width="17" height="17" viewBox="0 0 17 17" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5.4" stroke="currentColor" stroke-width="1.6"/><path d="M11.2 11.2L16 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+      <a class="topnav-contact" href="#">Contact us</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('topnav').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="masthead" id="overview">
+  <div class="masthead-photo">
+    <div class="img-ph">Photo — business meeting, top-down</div>
+    <div class="frame">
+    <div class="title-card dark">
+      <div class="title-lockup">
+        <p class="title-kicker">BSc Honours in</p>
+        <h1>International Business Management</h1>
+      </div>
+      <ul class="fact-strip">
+        <li class="fact">
+          <span class="label">Format</span>
+          <span class="value">Full-time</span>
+        </li>
+        <li class="fact">
+          <span class="label">Eligibility</span>
+          <span class="value"><span class="pending">Class XII</span></span>
+        </li>
+        <li class="fact">
+          <span class="label">Campus</span>
+          <span class="value">Hyderabad, India</span>
+        </li>
+        <li class="fact">
+          <span class="label">Duration</span>
+          <span class="value">3 years, or 4</span>
+          <span class="sub">with an optional placement or study year</span>
+        </li>
+        <li class="fact">
+          <span class="label">Award</span>
+          <span class="sub" style="margin-top:0;">School of Business</span>
+          <span class="value" style="margin-top:2px;">Newcastle University UK</span>
+        </li>
+      </ul>
+    </div>
+    </div>
+  </div>
+  <nav class="inpage dark" aria-label="Course sections">
+    <div class="inpage-inner">
+      <ul class="inpage-links">
+        <li><a href="#overview" class="active">Overview</a></li>
+        <li><a href="#modules">Course modules</a></li>
+        <li><a href="#immersions">Immersions</a></li>
+        <li><a href="#careers">Careers</a></li>
+        <li><a href="#entry">Entry requirements</a></li>
+        <li><a href="#fees">Fees and funding</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+      </ul>
+      <a class="btn-cta" href="#">Register your interest
+        <svg class="arrow" viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <a class="btn-cta mobile" href="#">Register your interest
+      <svg class="arrow" viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </nav>
+</section>
+
+<!-- ============================================================
+     SECTION 2 — HERO
+     ============================================================ -->
+<section class="hero">
+  <div class="hero-head">
+    <h2>A business degree built for your global career, from India</h2>
+  </div>
+  <div class="hero-body">
+    <div class="hero-body-inner">
+      <p>This degree prepares you for the world of international business: the skills to operate across borders, and the judgement to lead there.</p>
+      <p>You graduate fluent in global business.</p>
+    </div>
+    <hr class="hero-rule">
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 3 — SKILLS YOU'LL BUILD
+     ============================================================ -->
+<section class="skills">
+  <div class="prose">
+    <h2 class="block-h">Skills you'll build</h2>
+    <p>The International Business Management degree is shaped by how global business is practised, so you learn to think and work across markets from day one. You take on structured client projects: diagnosing business problems, researching markets, building recommendations, and presenting your thinking. This is how you develop business judgement, critical thinking, commercial awareness, and cross-cultural skills, for a strong start to your career.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 4 — WHAT YOU'LL STUDY / WHAT YOU'LL FOCUS ON
+     ============================================================ -->
+<section class="studyfocus" id="modules">
+  <div class="cards2">
+    <div class="card-study">
+      <h2 class="sec-h">What you'll study</h2>
+      <p>Key theories and practical frameworks anchor the degree: how organisations operate across borders, what is changing and why, and how strategy can respond.</p>
+      <ul class="accordion">
+        <li>
+          <button class="acc-btn" aria-expanded="false" aria-controls="acc-p1" id="acc-b1">Globalisation and global markets
+            <svg class="acc-icon" viewBox="0 0 22 22" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="10.2" stroke="currentColor" stroke-width="1.4"/><path d="M11 6.4v9.2M6.4 11h9.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </button>
+          <div class="acc-panel" id="acc-p1" role="region" aria-labelledby="acc-b1"><p>Module description — from design</p></div>
+        </li>
+        <li>
+          <button class="acc-btn" aria-expanded="false" aria-controls="acc-p2" id="acc-b2">Multinational corporations (MNCs)
+            <svg class="acc-icon" viewBox="0 0 22 22" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="10.2" stroke="currentColor" stroke-width="1.4"/><path d="M11 6.4v9.2M6.4 11h9.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </button>
+          <div class="acc-panel" id="acc-p2" role="region" aria-labelledby="acc-b2"><p>Module description — from design</p></div>
+        </li>
+        <li>
+          <button class="acc-btn" aria-expanded="false" aria-controls="acc-p3" id="acc-b3">International entry strategies
+            <svg class="acc-icon" viewBox="0 0 22 22" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="10.2" stroke="currentColor" stroke-width="1.4"/><path d="M11 6.4v9.2M6.4 11h9.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </button>
+          <div class="acc-panel" id="acc-p3" role="region" aria-labelledby="acc-b3"><p>Module description — from design</p></div>
+        </li>
+        <li>
+          <button class="acc-btn" aria-expanded="false" aria-controls="acc-p4" id="acc-b4">International Finance
+            <svg class="acc-icon" viewBox="0 0 22 22" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="10.2" stroke="currentColor" stroke-width="1.4"/><path d="M11 6.4v9.2M6.4 11h9.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </button>
+          <div class="acc-panel" id="acc-p4" role="region" aria-labelledby="acc-b4"><p>Module description — from design</p></div>
+        </li>
+        <li>
+          <button class="acc-btn" aria-expanded="false" aria-controls="acc-p5" id="acc-b5">International HRM
+            <svg class="acc-icon" viewBox="0 0 22 22" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="10.2" stroke="currentColor" stroke-width="1.4"/><path d="M11 6.4v9.2M6.4 11h9.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </button>
+          <div class="acc-panel" id="acc-p5" role="region" aria-labelledby="acc-b5"><p>Module description — from design</p></div>
+        </li>
+        <li>
+          <button class="acc-btn" aria-expanded="false" aria-controls="acc-p6" id="acc-b6">Corporate social responsibility
+            <svg class="acc-icon" viewBox="0 0 22 22" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="10.2" stroke="currentColor" stroke-width="1.4"/><path d="M11 6.4v9.2M6.4 11h9.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </button>
+          <div class="acc-panel" id="acc-p6" role="region" aria-labelledby="acc-b6"><p>Module description — from design</p></div>
+        </li>
+      </ul>
+    </div>
+    <div class="card-focus dark">
+      <h2 class="sec-h">What you'll focus on</h2>
+      <p>How do global businesses make the right calls when volatility is the norm? Questions of that scale run through the course. By your final year, you'll be able to answer:</p>
+      <ul class="qlist">
+        <li>How global trade, investment, and finance are developed and regulated</li>
+        <li>The changing role of governments (the state) in the global economy</li>
+        <li>How business and society influence each other as companies expand internationally</li>
+        <li>Different ways to understand global business, including varieties of capitalism and competing perspectives on globalisation</li>
+        <li>How to formulate and implement global strategy</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 5 — PRACTICE-LED LEARNING
+     ============================================================ -->
+<section class="practice">
+  <div class="prose">
+    <h2 class="block-h">Practice-led learning</h2>
+    <p>Teaching moves from core concepts to applied practice: lectures, seminars, workshops, and simulations. Assessment follows the same principle, combining assignments, case studies, group projects, exams, and a final-year dissertation or research project.</p>
+    <hr class="cta-rule">
+    <a class="cta-line" href="#">Explore course modules and assessments
+      <svg class="arrow" viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 6 — IMMERSIONS
+     ============================================================ -->
+<section class="immersions" id="immersions">
+  <div class="imm-head">
+    <h2 class="sec-h">Expand your degree with international study and work experience</h2>
+    <div class="imm-cols">
+      <div class="imm-intro">
+        <p>Customise your degree path with a work placement year, or study at 250+ partner universities, or travel for short-term global projects to experience cross-cultural links and how businesses work across the world.</p>
+      </div>
+      <div class="imm-why">
+        <h3 class="block-h">Why should you do it?</h3>
+        <ul class="whylist">
+          <li>Develop industry-specific skills and knowledge</li>
+          <li>Build commercial acumen and workplace awareness</li>
+          <li>Network with potential graduate employers</li>
+          <li>Earn a salary, and return to your final year with real experience behind you</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="imm-cards">
+    <div class="imm-card">
+      <h3>International study</h3>
+      <p>Study at any of our 250+ partner universities in 39 countries for a year.</p>
+      <div class="img-ph">Photo — students on exchange</div>
+    </div>
+    <div class="imm-card navy dark">
+      <h3>Paid placement</h3>
+      <p>Spend 9 to 12 months working full-time in a company aligned with your career goals, and see how businesses build, scale, and run <span class="pending">in different markets</span>.</p>
+      <div class="img-ph">Photo — student on placement</div>
+    </div>
+    <div class="imm-card">
+      <h3>Short-term global projects</h3>
+      <p>From multinationals to startups, learn how business decisions are made, and how companies operate on the ground.</p>
+      <div class="img-ph">Photo — project teamwork</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 7 — INDUSTRY NETWORK AND ACCREDITATIONS
+     ============================================================ -->
+<section class="network">
+  <div class="prose">
+    <h2 class="sec-h">Benefit from our industry network</h2>
+    <p>The university's industry relationships translate into partner projects and placement opportunities. These give you real contexts to test your cross-cultural and business judgement, grow your professional confidence, and explore career paths.</p>
+  </div>
+</section>
+<section class="accred">
+  <div class="accred-inner">
+    <div class="accred-left">
+      <h3 class="block-h">'Triple Crown' accredited</h3>
+      <p><span class="pending">Only 1% of business schools worldwide hold all three accreditations.</span> Each is an independent check on teaching, programme design, and industry relevance.</p>
+    </div>
+    <div class="accred-cards">
+      <div class="accred-card">
+        <div class="img-ph">Logo</div>
+        <p class="name">AACSB</p>
+        <p class="desc"><span class="pending">Description pending accreditor wording</span></p>
+      </div>
+      <div class="accred-card">
+        <div class="img-ph">Logo</div>
+        <p class="name">AMBA</p>
+        <p class="desc"><span class="pending">Description pending accreditor wording</span></p>
+      </div>
+      <div class="accred-card">
+        <div class="img-ph">Logo</div>
+        <p class="name">EQUIS</p>
+        <p class="desc"><span class="pending">Description pending accreditor wording</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 8 — CAREER DIRECTIONS AND SUPPORT
+     ============================================================ -->
+<section class="careers" id="careers">
+  <div class="prose">
+    <h2 class="sec-h">Career directions this course supports</h2>
+    <p>The strategic, analytical and global business judgement you build on this course supports a wide range of roles, and entrepreneurial ambitions of your own.</p>
+  </div>
+  <ul class="roles">
+    <li class="role">
+      <svg class="icon" viewBox="0 0 44 44" fill="none" aria-hidden="true"><circle cx="22" cy="22" r="15" stroke="currentColor" stroke-width="1.6"/><ellipse cx="22" cy="22" rx="7" ry="15" stroke="currentColor" stroke-width="1.6"/><path d="M7 22h30M9.5 14.5h25M9.5 29.5h25" stroke="currentColor" stroke-width="1.6"/></svg>
+      <p class="name">Growth analyst</p>
+      <p class="domain">International business</p>
+    </li>
+    <li class="role">
+      <svg class="icon" viewBox="0 0 44 44" fill="none" aria-hidden="true"><path d="M8 8v28h28" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M13 28l7-7 5 4 9-10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="21" r="1.6" fill="currentColor"/><circle cx="25" cy="25" r="1.6" fill="currentColor"/></svg>
+      <p class="name">Brand/Category analyst</p>
+      <p class="domain">Strategic marketing</p>
+    </li>
+    <li class="role">
+      <svg class="icon" viewBox="0 0 44 44" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="5" stroke="currentColor" stroke-width="1.6"/><circle cx="29" cy="16" r="5" stroke="currentColor" stroke-width="1.6"/><path d="M7 34c1.5-6 5-9 9-9s7.5 3 9 9M22.5 26.5c2-1 4-1.5 6.5-1.5 4 0 7 3 8 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <p class="name">Management consultant</p>
+      <p class="domain">Consulting and advisory</p>
+    </li>
+    <li class="role">
+      <svg class="icon" viewBox="0 0 44 44" fill="none" aria-hidden="true"><circle cx="22" cy="22" r="14" stroke="currentColor" stroke-width="1.6"/><path d="M22 8v14h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <p class="name">Finance analyst</p>
+      <p class="domain">Corporate finance</p>
+    </li>
+    <li class="role">
+      <svg class="icon" viewBox="0 0 44 44" fill="none" aria-hidden="true"><circle cx="22" cy="22" r="5" stroke="currentColor" stroke-width="1.6"/><path d="M22 7v6M22 31v6M7 22h6M31 22h6M11.4 11.4l4.2 4.2M28.4 28.4l4.2 4.2M32.6 11.4l-4.2 4.2M15.6 28.4l-4.2 4.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <p class="name">Logistics analyst</p>
+      <p class="domain">Trade/Supply chain</p>
+    </li>
+    <li class="role">
+      <svg class="icon" viewBox="0 0 44 44" fill="none" aria-hidden="true"><path d="M26 8c6 1 10 5 11 11-5 1-9 0-12-3s-4-6-3-11h4zM25 19L12 32" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 24l-5 2 4 1 1 4 2-5M30 27v7M27 30h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <p class="name">Entrepreneur</p>
+      <p class="domain">Venture/Personal business</p>
+    </li>
+  </ul>
+  <div class="employers">
+    <p class="strip-label">Employer logos — pending approval</p>
+    <div class="logo-strip" aria-hidden="true">
+      <div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div>
+      <div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div>
+    </div>
+  </div>
+</section>
+<section class="support">
+  <div class="prose">
+    <div class="pending-block">
+      <h2 class="block-h">Career support</h2>
+      <p>Newcastle's Careers Service is one of the largest and best of any UK university, with strong employer links. Through the ncl+ initiative, every student has access to an extensive range of opportunities.</p>
+      <hr class="cta-rule">
+      <a class="cta-line" href="#">Learn about career services
+        <svg class="arrow" viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 9 — COURSE BENEFITS
+     ============================================================ -->
+<section class="benefits">
+  <div class="prose">
+    <h2 class="sec-h">Course benefits</h2>
+    <p>Shape a pathway that fits your goals, with support that stays personal.</p>
+  </div>
+  <div class="bgrid">
+    <div class="bcard">
+      <div class="bicon"><svg viewBox="0 0 38 38" fill="none" aria-hidden="true"><path d="M6 9l9-3 8 3 9-3v23l-9 3-8-3-9 3V9zM15 6v23M23 9v23" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+      <p>Customisable degree path, with student exchange and paid placement</p>
+    </div>
+    <div class="bcard">
+      <div class="bicon"><svg viewBox="0 0 38 38" fill="none" aria-hidden="true"><path d="M19 9c-2.5-2.5-6-3.5-11-3v24c5-.5 8.5.5 11 3 2.5-2.5 6-3.5 11-3V6c-5-.5-8.5.5-11 3zM19 9v24" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+      <p><span class="pending">Paid research and a one-year industry placement to add to your skill set</span></p>
+    </div>
+    <div class="bcard">
+      <div class="bicon"><svg viewBox="0 0 38 38" fill="none" aria-hidden="true"><circle cx="13" cy="13" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="25" cy="13" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M5 30c1-5 4-8 8-8s7 3 8 8M21.5 23.5c1-.9 2.2-1.5 3.5-1.5 4 0 7 3 8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+      <p><span class="pending">Small-group teaching, client projects, and collaborative work</span></p>
+    </div>
+    <div class="bcard">
+      <div class="bicon"><svg viewBox="0 0 38 38" fill="none" aria-hidden="true"><path d="M19 6a7 7 0 017 7c0 3-2 5-3.5 6.5-.8.8-1.5 2-1.5 3.5h-4c0-1.5-.7-2.7-1.5-3.5C14 18 12 16 12 13a7 7 0 017-7zM16 27h6M17 31h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <p>Entrepreneurial and venture guidance if you want to build your own business</p>
+    </div>
+    <div class="bcard">
+      <div class="bicon"><svg viewBox="0 0 38 38" fill="none" aria-hidden="true"><circle cx="19" cy="13" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M9 32c1-6 5-9 10-9s9 3 10 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M28 8l2-2M30 13h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+      <p><span class="pending">Personalised academic and career advising from day one</span></p>
+    </div>
+    <div class="bcard">
+      <div class="bicon"><svg viewBox="0 0 38 38" fill="none" aria-hidden="true"><path d="M6 15l13-6 13 6-13 6-13-6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 18v7c2.5 2 4.5 3 7 3s4.5-1 7-3v-7M32 15v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <p>You'll graduate into a global alumni community</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 10 — WHO THIS COURSE IS FOR
+     ============================================================ -->
+<section class="whofor" id="entry">
+  <div class="twocol">
+    <div class="colL">
+      <h2 class="sec-h">Who this course is for</h2>
+      <p>This course is for students aiming at international business careers, as analysts, consultants, or aspiring entrepreneurs. The minimum qualifications you'll need:</p>
+    </div>
+    <div class="colR">
+      <ul class="reqtable">
+        <li class="kick">Requirements</li>
+        <li class="reqrow"><span>A Level</span><span class="val"><span class="pending">ABB</span></span></li>
+        <li class="reqrow"><span>IB</span><span class="val"><span class="pending">32 points</span></span></li>
+        <li class="reqrow"><span>ICSE/CBSE</span><span class="val"><span class="pending">A2</span></span></li>
+        <li class="reqrow last"><span>State</span><span class="val"><span class="pending">A</span></span></li>
+      </ul>
+      <a class="cta-line" href="#">Check full entry requirements
+        <svg class="arrow" viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 11 — UNDERSTAND THE INVESTMENT
+     ============================================================ -->
+<section class="fees dark" id="fees">
+  <div class="twocol">
+    <div class="colL">
+      <h2 class="sec-h">Understand the investment</h2>
+      <p>See the tuition fees, scholarships and funding options for your Newcastle degree in India.</p>
+    </div>
+    <div class="colR">
+      <ul class="reqtable">
+        <li class="kick">Fees for your Newcastle degree in India</li>
+        <li class="reqrow" style="border-top:0;padding-top:0;"><span class="kick" style="padding:0;">Student type</span><span class="kick" style="padding:0;">Indicative tuition fee</span></li>
+        <li class="reqrow"><span>Indian student</span><span class="val">INR 15 lakh/year</span></li>
+        <li class="reqrow last"><span>International student</span><span class="val">INR 25 lakh/year</span></li>
+      </ul>
+      <div class="fund">
+        <p class="kick" style="font:var(--t-kicker);">Funding your degree</p>
+        <ul class="fund-links">
+          <li><a href="#">Scholarships available</a></li>
+          <li><a href="#">Funding options</a></li>
+          <li><a href="#">Payment options</a></li>
+        </ul>
+      </div>
+      <a class="btn-blue" href="#">View fees and funding
+        <svg class="arrow" viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 12 — CLOSING BLOCK
+     ============================================================ -->
+<!-- SWAP-CANDIDATE headline Option 2: "Start the conversation" -->
+<section class="closing" id="admissions">
+  <div class="frame">
+    <div class="closing-left">
+      <h2 class="sec-h">Your global career can start here</h2>
+      <p>If the course fits your plans, register your interest and the admissions team will guide you from there. <span class="pending">Admissions for the founding cohort open ahead of the September 2028 intake.</span></p>
+      <a class="btn-blue" href="#">Register your interest
+        <svg class="arrow" viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="closing-photo">
+      <div class="img-ph">Photo — smiling advisor with tablet</div>
+      <div class="advisor-card">
+        <h3>Talk to a course advisor</h3>
+        <p>Our advisors can walk you through the modules, enrolment, and the campus.</p>
+        <hr class="cta-rule">
+        <a class="cta-line" href="#">Speak to an advisor
+          <svg class="arrow" viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 13 — RELATED COURSES
+     ============================================================ -->
+<section class="related">
+  <div class="wrap">
+    <h2 class="sec-h">You may also be interested in</h2>
+  </div>
+  <div class="rel-strip" id="relstrip">
+    <div class="rel-card">
+      <div class="img-ph">Photo — accounting desk work</div>
+      <h3>Accounting and Finance</h3>
+      <p class="body">Learn about the academic theory that underpins professional accounting and finance practice, and get equipped with real-world, problem-solving skills.</p>
+      <div class="meta"><span>Newcastle Business School</span><span class="sep">|</span><span>BSc Honours</span><span class="sep">|</span><span>3 years</span>
+        <a class="go" href="#" aria-label="Accounting and Finance course page"><svg viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+    <div class="rel-card">
+      <div class="img-ph">Photo — market chart and pen</div>
+      <h3>Management, Entrepreneurship and Innovation</h3>
+      <p class="body">Combine business management behaviours and know-how with enterprising skills, entrepreneurial thinking, and innovation management.</p>
+      <div class="meta"><span>Newcastle Business School</span><span class="sep">|</span><span>BSc Honours</span><span class="sep">|</span><span>3 years</span>
+        <a class="go" href="#" aria-label="Management, Entrepreneurship and Innovation course page"><svg viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+    <div class="rel-card">
+      <div class="img-ph">Photo — student writing notes</div>
+      <h3>Business Management</h3>
+      <p class="body"><span class="pending">Body text pending from design</span></p>
+      <div class="meta"><span>Newcastle Business School</span><span class="sep">|</span><span>BSc Honours</span><span class="sep">|</span><span>3 years</span>
+        <a class="go" href="#" aria-label="Business Management course page"><svg viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="rel-nav">
+    <span class="count"><b>01</b> / 03</span>
+    <button type="button" id="relprev" aria-label="Previous courses">
+      <svg viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M17 7H2M7 1.5L1.5 7 7 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button type="button" id="relnext" aria-label="Next courses">
+      <svg viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 14 — FOOTER
+     ============================================================ -->
+<footer class="footer dark">
+  <div class="footer-inner">
+    <div>
+      <span class="brand-crest">Logo</span>
+      <p class="regline">Newcastle University India operates under the University Grants Commission framework governing campuses of foreign universities in India. Degrees are awarded by Newcastle University, United Kingdom.</p>
+    </div>
+    <a class="btn-cta" href="#">Register your interest
+      <svg class="arrow" viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 7h15M11 1.5L16.5 7 11 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</footer>
+
+<script>
+// In-page nav smooth scroll (native via CSS scroll-behavior; close mobile menu on tap)
+document.querySelectorAll('.inpage-links a').forEach(function(a){
+  a.addEventListener('click', function(){
+    document.getElementById('topnav').classList.remove('open');
+  });
+});
+// Accordions — click/tap toggles
+document.querySelectorAll('.acc-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!open));
+    document.getElementById(btn.getAttribute('aria-controls')).classList.toggle('open', !open);
+  });
+});
+// Related courses strip — scroll one card per tap
+(function(){
+  var strip = document.getElementById('relstrip');
+  var step = function(){ var c = strip.querySelector('.rel-card'); return c ? c.getBoundingClientRect().width + 40 : 400; };
+  document.getElementById('relnext').addEventListener('click', function(){ strip.scrollBy({left: step(), behavior:'smooth'}); });
+  document.getElementById('relprev').addEventListener('click', function(){ strip.scrollBy({left: -step(), behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>

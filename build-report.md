@@ -1,0 +1,65 @@
+# Course Page Build Report — course-page-ibm.html
+13 August 2026 · Claude Code session · BSc (Hons) International Business Management, Newcastle University India
+
+## Sources used
+- Layout: `Coursepage_overview_v1.0.pdf` (rasterised and pixel-measured region by region)
+- Styling: `coursepage_design-tokens.tokens.json` (`color/*` namespace, already mapped in `:root`)
+- Copy: the locked review copy was not in the folder as `course-page-build-handoff.md`; I pulled it from the Drive doc **course-page-ibm-review-copy** (updated 13 Aug 2026, 04:07) and reproduced its FINAL COPY verbatim. Flag if a newer copy doc exists.
+
+## Sections built (PDF order)
+1. Masthead + hero — pre-existing; alignment corrected (see below)
+2. Skills you'll build — white, 800px prose column, bold block head per PDF hierarchy
+3. What you'll study / What you'll focus on (`#modules`) — tint card with 6 accordion rows (click/tap, plus icons, placeholder "Module description — from design"); rich-blue card with volatility lead and the five question bullets from the PDF verbatim
+4. Practice-led learning — with "Explore course modules and assessments" CTA
+5. Immersions (`#immersions`) — intro + "Why should you do it?" bullets, three cards (photo placeholders inset left 48 / flush right+bottom, as in the PDF); middle card rich blue, retitled **Paid placement** per locked copy
+6. Industry network + accreditations — prose, then breaker band: 'Triple Crown' accredited left, three accreditor cards (AACSB, AMBA, EQUIS) with logo placeholders
+7. Career directions and support (`#careers`) — tint band, six role/domain columns with line icons, employer strip as gray tiles, career support block wholly in `.pending-block`
+8. Course benefits — six cards on breaker band, 3x2 grid
+9. Who this course is for (`#entry`) — persona sentence + requirements table
+10. Understand the investment (`#fees`) — rich-blue band, fee table ("Indicative tuition fee", INR 15 lakh/year, INR 25 lakh/year per the build handoff), funding links, accent-blue CTA
+11. Closing block (`#admissions`) — "Your global career can start here" (Option 2 kept as SWAP-CANDIDATE HTML comment), advisor card over photo
+12. Related courses — 3-card strip, third card clipped at frame edge as in the PDF, 01/03 pagination
+13. Footer — logo placeholder, regulatory line verbatim, yellow "Register your interest" CTA
+
+## Masthead/hero alignment fixes (the review you asked for)
+Measured against PDF word/pixel coordinates at the 1728 frame; all now within ±4px:
+- Title card: red bar moved to x196 (was 228), heading text to x228 (was 256), kicker upsized 16→20px to match the PDF, card top now 379 (pad/gap retuned)
+- Fact strip: starts x217 per PDF, column gutters 13px (were 22), row height 80
+- In-page nav: band height 100 (was 120), link gap 48 (was 44), links start x206, CTA right edge pinned
+- Top nav: link group starts at x524 per PDF (was auto-centred ~598), Contact us right edge x1631, Search–Contact gap 64
+- Hero + all prose columns: text column now starts x464 (800px column, was 24px too narrow)
+- Full-bleed hero rule recoloured to the stroke token #bababa
+
+## Every `.pending` item rendered
+1. Masthead: "Class XII" (boards pending)
+2. Immersions, Paid placement card: "in different markets"
+3. Accreditations: "Only 1% of business schools worldwide hold all three accreditations."
+4. Accreditor cards ×3: "Description pending accreditor wording"
+5. Career support: whole block in `.pending-block` (heading, body, CTA)
+6. Course benefits: "Paid research and a one-year industry placement…", "Small-group teaching, client projects…", "Personalised academic and career advising from day one"
+7. Entry requirements: all four grade values (ABB, 32 points, A2, A)
+8. Closing: "Admissions for the founding cohort open ahead of the September 2028 intake."
+9. Related courses, Business Management card: "Body text pending from design"
+
+## Judgment calls
+- **Fee values**: the Drive copy doc's export mangled the figures ("INR 125 lakh" / "INR 1425 lakh"); the build handoff pins them as INR 15 lakh/year and INR 25 lakh/year, which also matches the PDF table — used those.
+- **Persona sentence**: the copy doc reads "aspiring entrepreneursfounders" (an export artifact); rendered as "aspiring entrepreneurs". Confirm whether "founders" was the intended survivor.
+- **"Know about immersions" CTA** (in the PDF) is absent from the locked copy and the handoff's immersions spec — dropped.
+- **Closing CTA colour**: PDF's closing button is accent blue ("How to apply"); kept accent blue for "Register your interest" there, yellow retained in nav/footer per PDF. Swap to yellow if the sitewide CTA identity should win.
+- **Skills heading size**: rendered at the PDF's 20px bold block-head level (its 28px heading in that block was absorbed into our approved hero).
+- **In-page nav CTA inset**: PDF's "Apply now" ends at x1548 (180 inset); our longer "Register your interest" can't fit there without clipping links, so it sits at the footer CTA's inset (127). Links remain exactly per PDF.
+- **Related-courses arrows**: prev/next buttons scroll the strip one card (3 lines of vanilla JS beyond the sanctioned accordion/scroll code); the strip also scrolls natively.
+- **Fact-strip Duration column**: locked copy's sub-line wraps to two lines (PDF's shorter superseded line was one), making the card ~6px taller than the PDF at 1728.
+
+## Verification (all clean at final pass)
+- Widths 2560/1728/1440/1280/1024/768/390: no horizontal overflow; screenshots in `screenshots/`
+- 49 position checks vs PDF coordinates at 1728: all within ±4px
+- Fact strip holds one row at ≥1024; in-page CTA never collides with links; links never clipped
+- 2560: all content centred to the 1728 frame (title card, hero column, footer CTA checked)
+- All 7 in-page anchors resolve and scroll; accordions toggle by click and keyboard (aria-expanded wired); focus-visible outlines on both light and dark surfaces
+- Copy compared against the locked doc, not the PDF (PDF carries superseded copy)
+
+## Not verified / open
+- Derailed webfont: no font files in the folder — `@font-face` hook still commented, Helvetica Neue bold interim stands
+- Accreditor logos, employer logos, all photography: placeholders by design
+- Fee values, grade values, eligibility boards, 1% claim, careers-service claims: rendered but pending confirmation as marked
