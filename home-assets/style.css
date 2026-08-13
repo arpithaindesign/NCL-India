@@ -432,7 +432,7 @@ a {
   gap: 24px;
   width: 100%;
   padding: var(--section-padding);
-  background: var(--section-visualbreaker);
+  background: var(--colour-background);
 }
 
 .courses__intro {
