@@ -2125,7 +2125,7 @@ a {
   justify-content: space-between;
   gap: 24px;
   width: 100%;
-  padding: 60px 120px;
+  padding: 60px clamp(20px, 6.94vw, 120px);
   background: #051435;
 }
 
@@ -2155,11 +2155,11 @@ a {
 
 .site-footer__disclaimer {
   margin: 0;
-  padding: 4px;
+  max-width: 640px;
   font-family: var(--font-body);
   font-weight: var(--text-body-weight);
-  font-size: 16px;
-  line-height: normal;
+  font-size: 14px;
+  line-height: 1.5;
   color: #f5f5f5;
   opacity: 0.6;
 }
@@ -2474,6 +2474,8 @@ a {
   .site-footer__cta {
     white-space: normal;
     text-align: left;
+    height: auto;
+    min-height: 48px;
   }
 }
 

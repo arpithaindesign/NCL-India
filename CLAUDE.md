@@ -88,5 +88,5 @@ Homepage:
 - The stats strip (Russell Group, QS…) was invisible until a flex bug was fixed — its content has likely never been proofed.
 - The MEI course-card image (`course-mei.jpeg`) is 670x300 and upscales ~1.4x in the card; ask for a higher-res source.
 - "11" in "View all 11 courses" is hard-coded; the other course cards (MEI, AI) still link to `#`. The IBM card and the nav brand link relatively (`course-page-ibm.html`, `index.html`), which keeps the two pages portable as a pair.
-- Layered sections (entrepreneurship, careers, india-campus, alumni-uk) shrink within fixed heights at small widths; they deserve a designed mobile pass.
+- Layered sections (entrepreneurship, careers, india-campus, alumni-uk) shrink within fixed heights at small widths; they deserve a designed mobile pass. Known symptoms of the same problem: `business-open-day-delegates.jpg` (alumni-uk) never lazy-loads at ≤768, and the careers-section `Newcastle-University-Image-Gallery-6.jpg 1.webp` (`careers__media--2`) collapses to 0x0 at ≤1024.
 - Dead code: the course-carousel scroll-snap scaffolding and `carousel-controls` rules are unused since the cards row stopped scrolling.
