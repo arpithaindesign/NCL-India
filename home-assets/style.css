@@ -467,8 +467,7 @@ a {
 
 .course-carousel {
   width: 100%;
-  height: 666px;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .course-carousel__track {
@@ -487,9 +486,10 @@ a {
 }
 
 .course-card {
-  flex: 0 0 auto;
-  width: min(496px, 100%);
-  height: 654px;
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 496px;
+  height: auto;
   scroll-snap-align: start;
   border-radius: 4px;
   overflow: hidden;
@@ -507,7 +507,7 @@ a {
   display: block;
   position: relative;
   width: 100%;
-  height: 424px;
+  height: clamp(300px, 24.5vw, 424px);
   overflow: hidden;
 }
 
@@ -552,7 +552,7 @@ a {
   flex-direction: column;
   justify-content: space-between;
   gap: 12px;
-  height: 230px;
+  min-height: 230px;
   padding-block: 12px;
   padding-inline: 0;
   transition: background-color 0.2s ease-in-out, padding-inline 0.2s ease-in-out;
@@ -2448,5 +2448,17 @@ a {
   .site-footer__cta {
     white-space: normal;
     text-align: left;
+  }
+}
+
+@media (max-width: 1100px) {
+  .course-carousel__track {
+    flex-direction: column;
+    overflow-x: visible;
+    scroll-snap-type: none;
+  }
+  .course-card {
+    max-width: none;
+    width: 100%;
   }
 }
