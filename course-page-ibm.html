@@ -297,7 +297,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-
 .hero{background:var(--c-page);}
 .hero-head{
   max-width:848px;margin:0 auto;
-  padding:78px 24px 60px;
+  padding:clamp(48px,4.51vw,78px) 24px clamp(24px,2.08vw,36px);
 }
 .hero h2{
   font:var(--t-heading);letter-spacing:clamp(-1.24px,-0.072vw,-0.7px);
@@ -306,11 +306,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-
 .hero-body{background:var(--c-white);}
 .hero-body-inner{
   max-width:848px;margin:0 auto;
-  padding:36px 24px 96px;
+  padding:clamp(16px,1.16vw,20px) 24px clamp(40px,3.7vw,64px);
 }
 .hero-body p{max-width:100%;}
-.hero-body p + p{margin-top:26px;}
-.hero-rule{border:0;border-top:1px solid var(--c-stroke);}
 
 /* tablet / small laptop: in-page nav wraps to two rows so the CTA
    never collides with the links */
@@ -328,8 +326,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-
    SECTION 3 — SKILLS YOU'LL BUILD
    ============================================================ */
 .skills{background:var(--c-white);}
-.skills .prose{padding-top:clamp(44px,4.4vw,76px);padding-bottom:clamp(28px,2.55vw,44px);}
-.skills p{margin-top:10px;}
+.skills .prose{padding-top:clamp(20px,1.62vw,28px);padding-bottom:clamp(28px,2.55vw,44px);}
+.skills p{margin-top:14px;}
 
 /* ============================================================
    SECTION 4 — WHAT YOU'LL STUDY / WHAT YOU'LL FOCUS ON
@@ -703,8 +701,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-
   .inpage .btn-cta.mobile{
     display:inline-flex;margin:0 20px 18px;
   }
-  .hero-head{padding:48px 20px 36px;}
-  .hero-body-inner{padding:26px 20px 60px;}
+  .hero-head{padding:48px 20px 24px;}
+  .hero-body-inner{padding:16px 20px 44px;}
   /* sections stack */
   .cards2{grid-template-columns:1fr;gap:24px;}
   .card-focus .qlist{margin-top:32px;}
@@ -848,10 +846,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-
   </div>
   <div class="hero-body">
     <div class="hero-body-inner">
-      <p>This degree prepares you for the world of international business: the skills to operate across borders, and the judgement to lead there.</p>
-      <p>You graduate fluent in global business.</p>
+      <p>This degree prepares you for the world of international business: the skills to operate across borders, and the judgement to lead there. You graduate fluent in global business.</p>
     </div>
-    <hr class="hero-rule">
   </div>
 </section>
 
@@ -860,7 +856,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-midblue);outline-
      ============================================================ -->
 <section class="skills">
   <div class="prose">
-    <h2 class="block-h">Skills you'll build</h2>
+    <h2 class="sec-h">Skills you'll build</h2>
     <p>The International Business Management degree is shaped by how global business is practised, so you learn to think and work across markets from day one. You take on structured client projects: diagnosing business problems, researching markets, building recommendations, and presenting your thinking. This is how you develop business judgement, critical thinking, commercial awareness, and cross-cultural skills, for a strong start to your career.</p>
   </div>
 </section>
