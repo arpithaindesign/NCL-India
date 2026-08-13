@@ -1986,8 +1986,9 @@ a {
 }
 
 .ncl-global__card {
-  flex-shrink: 0;
-  width: min(564px, 100%);
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 564px;
   height: 662px;
   display: flex;
   flex-direction: column;
@@ -2403,6 +2404,11 @@ a {
   .ncl-global > * {
     width: 100%;
   }
+  .ncl-global__card {
+    flex: 0 0 auto;
+    max-width: none;
+    height: auto;
+  }
   .course-search__inner {
     flex-wrap: wrap;
     height: auto;
@@ -2460,13 +2466,6 @@ a {
   }
   .nav__actions .nav__search span {
     display: none;
-  }
-}
-
-@media (max-width: 1600px) {
-  .ncl-global__card {
-    flex: 1 1 0;
-    min-width: 0;
   }
 }
 
