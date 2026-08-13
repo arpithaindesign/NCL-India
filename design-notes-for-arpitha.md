@@ -17,4 +17,4 @@ From the UMM build session, 14 August 2026. These are the points we deliberately
 
 6. **Tab bar export typo.** The tab-bar component export spells the CTA "Regsiter your interest". Build uses "Register your interest" per the copy doc.
 
-7. **Logo asset.** "Prototype" was set into the logo lockup next to "India campus". We erased it from the build's copy of the asset (original preserved in `design-refs/logo-original-with-prototype.png`); the Drive source still contains it.
+7. **Logo asset.** "Prototype" is set into the logo lockup next to "India campus" and now ships intentionally — Harsh wants the tag kept (14 Aug). A tag-free version is parked in `design-refs/logo-no-prototype.png` for the day the site formally drops prototype status.
