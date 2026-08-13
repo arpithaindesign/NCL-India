@@ -87,6 +87,6 @@ Homepage:
 - Cross-page conflicts awaiting a call: nav says "Courses" (course page says "Programmes"); CTA identity is split three ways ("Get updates for 2028 admissions" hero / "Register for 2028 admissions updates" footer / "Register your interest" course page); homepage footer lacks the UGC regulatory line.
 - The stats strip (Russell Group, QS…) was invisible until a flex bug was fixed — its content has likely never been proofed.
 - The MEI course-card image (`course-mei.jpeg`) is 670x300 and upscales ~1.4x in the card; ask for a higher-res source.
-- The IBM course card links to `#` instead of `course-page-ibm.html`; "11" in "View all 11 courses" is hard-coded.
+- "11" in "View all 11 courses" is hard-coded; the other course cards (MEI, AI) still link to `#`. The IBM card and the nav brand link relatively (`course-page-ibm.html`, `index.html`), which keeps the two pages portable as a pair.
 - Layered sections (entrepreneurship, careers, india-campus, alumni-uk) shrink within fixed heights at small widths; they deserve a designed mobile pass.
 - Dead code: the course-carousel scroll-snap scaffolding and `carousel-controls` rules are unused since the cards row stopped scrolling.
