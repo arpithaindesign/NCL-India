@@ -1,0 +1,3 @@
+# Prototype site: keep out of search indexes (pairs with robots.txt)
+Header set X-Robots-Tag "noindex, nofollow"
+DirectoryIndex index.html index.php

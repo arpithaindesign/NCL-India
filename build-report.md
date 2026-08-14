@@ -175,6 +175,10 @@ Verified: tab stickiness and cursor states asserted, homepage click-through navi
 
 Ajith spotted the focus card collapsing at mid widths: the study card was fixed at 800px, so in the 1281-1728 band every lost pixel came out of the focus card alone (at ~1490 it was down to ~520px). Both cards now flex at their 1728 design ratio (flex-grow 800 vs 728, basis 0), so they shrink together - ratio holds at ~1.087 across the whole band, the 1728 rendering is visually unchanged (796/732 vs the design's 800/728), and the 1280 stack is untouched. Verified across the band and with the full sweeps.
 
+### Update, 14 Aug: deployed live to ncl.urbanmarketingmethods.com
+
+Both pages are live on Hostinger (subdomain `ncl.urbanmarketingmethods.com`, account u467957993, docroot `.../public_html/ncl` - it previously held a 13-Aug deploy of this same project, so replacing it was the intent). The archive carries the complete site state: `index.html`, `course-detail.html`, `course-page-ibm.html` (kept live even though the homepage no longer links to it), `assets/`, `home-assets/` (style.css, script.js, Imagery), plus `robots.txt` (Disallow all) and `.htaccess` (X-Robots-Tag noindex + DirectoryIndex) recreated to preserve the prototype's no-indexing - both now versioned at the repo root since each deploy wipes public_html. Deploy loop per the hostinger-deploy skill: archive > deployStaticWebsite > clearWebsiteCacheV1 > byte-verify. Verified live: all four URLs byte-identical to source; in-browser at 1728 both pages show zero broken images after a lazy-load scroll pass, Derailed loads, no overflow; homepage course card click-through navigates to the live course-detail page.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").
