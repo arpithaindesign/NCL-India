@@ -8,7 +8,7 @@ The Newcastle University India course page for BSc (Hons) International Business
 
 History, every judgment call, and the current open items live in `build-report.md` (append-style log, newest updates at the bottom). Designer-facing feedback awaiting Arpitha's ruling is in `design-notes-for-arpitha.md`. The original build instructions are in `claude-code-build-handoff.md` (historical; superseded where the files above say so).
 
-The repo pushes to `https://github.com/ajithshub/ncl-india-course-page` (private, `main`). Commit and push after each verified change set.
+The repo pushes to `https://github.com/ajithshub/ncl-india-course-page` (private, `main`). Commit and push after each verified change set. The site is live at `urbanmarketingmethods.com/ncl` (Hostinger, account u467957993) - there is deliberately NO subdomain vhost, so a deploy must ship the main domain's FULL public_html (agency-site root files re-snapshotted fresh + `ncl/`); an ncl-only archive deployed to the domain would delete the agency site. Procedure and history in `build-report.md`.
 
 ## Authorities, in precedence order (confirmed by Ajith, 14 Aug 2026)
 

@@ -183,6 +183,14 @@ Both pages are live on Hostinger (subdomain `ncl.urbanmarketingmethods.com`, acc
 
 Ajith caught the fees intro sitting flush against the navy band edge at mid widths: below 1440 the columns go flex 1 1 0 and fill the band, which had no inline padding of its own (at 1728 the centred fixed columns masked it). The band now carries padding-inline: 40px - unreachable by the centred columns at 1728, so the design frame is unchanged; the stacked <=1100 state keeps its 24px. Verified insets at 1728/1440/1400/1200/1100/768, no overflow anywhere; redeployed live.
 
+### Update, 14 Aug: moved off the subdomain - site lives at urbanmarketingmethods.com/ncl
+
+Ajith didn't want the subdomain. The subdomain's docroot was already `public_html/ncl` of the main domain (which is why both URLs served the same files), so the build never moved - only the vhost went away. Sequence: byte-verified /ncl was serving the latest build; snapshotted the agency-site root files (index.html 39726B, robots.txt 14B, mockups/owis-lp-mockup-1.html 34375B - the complete root per the files API); deleted the ncl subdomain via the API (files survived deletion); fixed course-detail's nav brand from href="/" (which would have landed on the agency site) to index.html; redeployed as a FULL-ROOT archive of urbanmarketingmethods.com (agency files + ncl/). All six URLs byte-verified; noindex correctly scoped to /ncl only (agency root carries no noindex); live click-through confirms card and brand navigation stay inside /ncl.
+
+**Operational note for every future deploy**: with no ncl-scoped vhost, deploying the NCL site means deploying the main domain's ENTIRE public_html - agency site included. Re-snapshot the agency root files first (they may have changed), stage them + ncl/, and deploy to urbanmarketingmethods.com. Deploying an ncl-only archive to the main domain would DELETE the agency site.
+
+Leftover for Ajith: two stale DNS records (ncl A + AAAA) remain in the urbanmarketingmethods.com zone - the API's delete endpoint wouldn't accept a record filter, and unfiltered deletion was not safe to attempt. Harmless (the dead subdomain 403s), removable in hPanel > Domains > DNS zone.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").
