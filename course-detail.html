@@ -936,11 +936,14 @@
       max-width: 100%;
     }
 
+    /* Card row — replicated from course-page-ibm.html (Ajith's iterated
+       treatment, 14 Aug): equal thirds, all three cards in the same tint,
+       one shared inner margin, photos full-bleed to the card edges, and the
+       description flex-grows so the photos align along the bottom. */
     .immersions__cards {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: flex-start;
-      justify-content: space-between;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: clamp(16px, 1.39vw, 24px);
       width: 100%;
       padding-bottom: 12px;
     }
@@ -948,28 +951,18 @@
     .immersion-card {
       display: flex;
       flex-direction: column;
-      flex-shrink: 0;
-      width: 508px;
-      max-width: 100%;
-      height: 608px;
+      background: var(--tint-lightblue-2);
       border-radius: 4px;
       overflow: hidden;
-    }
-
-    .immersion-card--light {
-      background: var(--tint-lightblue-2);
-    }
-
-    .immersion-card--dark {
-      background: var(--secondary-richblue-background);
     }
 
     .immersion-card__text {
       display: flex;
       flex-direction: column;
-      flex-shrink: 0;
-      gap: 10px;
-      padding: 12px;
+      flex: 1 1 auto;
+      gap: 12px;
+      padding: clamp(20px, 1.62vw, 28px);
+      padding-bottom: clamp(18px, 1.39vw, 24px);
     }
 
     .immersion-card__title {
@@ -982,10 +975,6 @@
       color: var(--text-body-colour);
     }
 
-    .immersion-card--dark .immersion-card__title {
-      color: var(--colour-background);
-    }
-
     .immersion-card__desc {
       margin: 0;
       font-family: var(--font-body);
@@ -996,20 +985,25 @@
       color: var(--text-body-colour);
     }
 
-    .immersion-card--dark .immersion-card__desc {
-      color: var(--colour-background);
-    }
-
     .immersion-card__media {
-      flex: 1 1 auto;
-      min-height: 0;
-      padding-left: 12px;
+      height: clamp(300px, 26.6vw, 460px);
+      overflow: hidden;
     }
 
     .immersion-card__image {
       width: 100%;
       height: 100%;
       object-fit: cover;
+    }
+
+    /* crop focus: keep the subject in frame (card 1), lose the branded
+       laptop (card 3) — crops tuned on the IBM page, same source images */
+    .immersion-card:nth-child(1) .immersion-card__image {
+      object-position: 72% 35%;
+    }
+
+    .immersion-card:nth-child(3) .immersion-card__image {
+      object-position: 2% center;
     }
 
     /* ==========================================================================
@@ -2253,11 +2247,6 @@
         width: 100%;
       }
 
-      .immersions__cards {
-        justify-content: center;
-        gap: 24px;
-      }
-
       .career-icons {
         flex-wrap: wrap;
         justify-content: center;
@@ -2371,6 +2360,14 @@
         flex-wrap: wrap;
         border-left: 0;
         padding-left: 0;
+      }
+
+      .immersions__cards {
+        grid-template-columns: 1fr;
+      }
+
+      .immersion-card__media {
+        height: 280px;
       }
     }
 
@@ -2681,33 +2678,33 @@
         </div>
 
         <div class="immersions__cards reveal-group">
-          <div class="immersion-card immersion-card--light reveal">
+          <div class="immersion-card reveal">
             <div class="immersion-card__text">
               <h3 class="immersion-card__title">International study</h3>
-              <p class="immersion-card__desc">Study at any of our 250+ partner universities in 39 countries for a year</p>
+              <p class="immersion-card__desc">Study at any of our 250+ partner universities in 39 countries for a year.</p>
             </div>
             <div class="immersion-card__media">
-              <img class="immersion-card__image" src="home-assets/Imagery/Homepage%20immagery/immersion-international-study.jpg" alt="A student holding a folder, talking with a peer on a staircase" loading="lazy">
+              <img class="immersion-card__image" src="assets/img/student-mobility.webp" alt="A student holding a folder, talking with a peer on a staircase" loading="lazy">
             </div>
           </div>
 
-          <div class="immersion-card immersion-card--dark reveal">
+          <div class="immersion-card reveal">
             <div class="immersion-card__text">
-              <h3 class="immersion-card__title">Work placement</h3>
-              <p class="immersion-card__desc">Spend 9 to 12 months working full-time in a company aligned with your career goals, and see how businesses build, scale, and run.</p>
+              <h3 class="immersion-card__title">Paid placement</h3>
+              <p class="immersion-card__desc">Spend 9 to 12 months working full-time in a company aligned with your career goals, and see how businesses build, scale, and run <span class="pending">in different markets</span>.</p>
             </div>
             <div class="immersion-card__media">
-              <img class="immersion-card__image" src="home-assets/Imagery/Homepage%20immagery/immersion-work-placement.jpg" alt="A student holding folders in an office" loading="lazy">
+              <img class="immersion-card__image" src="assets/img/work-placement.webp" alt="A student holding folders in an office" loading="lazy">
             </div>
           </div>
 
-          <div class="immersion-card immersion-card--light reveal">
+          <div class="immersion-card reveal">
             <div class="immersion-card__text">
               <h3 class="immersion-card__title">Short-term global projects</h3>
               <p class="immersion-card__desc">From multinationals to startups, learn how business decisions are made, and how companies operate on the ground.</p>
             </div>
             <div class="immersion-card__media">
-              <img class="immersion-card__image" src="home-assets/Imagery/Homepage%20immagery/immersion-short-term-global-projects.png" alt="Three colleagues reviewing work together on a laptop" loading="lazy">
+              <img class="immersion-card__image" src="assets/img/global-projects.webp" alt="Three colleagues reviewing work together on a laptop" loading="lazy">
             </div>
           </div>
         </div>

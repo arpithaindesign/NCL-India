@@ -156,6 +156,10 @@ Drift found (page text is Arpitha's Figma copy; the doc outranks design-export t
 - Employer logo strip: the 8 cells (196px each) never actually fit the career card's padded width at 1728; pre-responsive they silently overhung the padding box, and the responsive wrap guard turned that into a 7+1 wrap. Cells are now shrinkable (one row at ~176px each at 1728, matching the design intent) and the strip wraps at 196px full size below 1440.
 Verified: section order asserted in-page, zero horizontal overflow 360-1928, standard seven-width checks green, screenshots refreshed.
 
+### Update, 14 Aug: immersion-card row replicated from the IBM page
+
+Ajith compared both renderings and asked for the IBM treatment (his earlier iterated design) on course-detail. The card row is rebuilt in her class vocabulary with IBM geometry: equal-thirds grid (repeat(3,1fr), clamp gap), all three cards in the shared light tint (navy middle card dropped), one shared clamp(20px,1.62vw,28px) inner margin, description flex-grows so the full-bleed photos align along the card bottoms, shot height clamp(300px,26.6vw,460px), single column with 280px shots at <=900. Images swapped to the IBM-tuned assets (student-mobility / work-placement / global-projects .webp) with their crops: card 1 at 72% 35%, card 3 pinned 2% left to keep the Apple-branded laptop out of frame. Card copy came along with the treatment (ahead of the deferred full copy pass): "Paid placement" title, "run [in different markets]" with the .pending span, "for a year." full stop. The fixed 508x608 card, the --light/--dark modifiers, and the 12px offset-photo inset are gone. Verified: zero overflow 360-1928, seven-width checks green, screenshots refreshed.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").
