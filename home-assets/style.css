@@ -858,7 +858,8 @@ a {
 
 .pedagogy__heading {
   margin: 0;
-  width: min(836px, 100%);
+  width: min(1130px, 100%);
+  text-wrap: balance;
   font-family: var(--font-heading);
   font-weight: var(--text-heading-weight);
   font-size: var(--text-heading-size);
@@ -915,7 +916,7 @@ a {
 .learning-card__title {
   margin: 0;
   font-family: var(--font-body);
-  font-weight: var(--text-cta-weight);
+  font-weight: 700;
   font-size: var(--text-cta-size);
   line-height: 24px;
   letter-spacing: var(--text-cta-letter-spacing);
