@@ -1562,25 +1562,22 @@
        Fees and funding — pixel-matched to Figma "course beneifts"
        (node 1870:4882, file iXRv5ksmkA8LzVfu50NKQk)
        ========================================================================== */
+    /* Band runs the full frame width (Ajith's mock, 14 Aug — overrides the
+       Figma inset band); content aligns to the 1364 grid via the padding. */
     .fees-wrap {
       display: flex;
       flex-direction: column;
       align-items: flex-start;
       width: 100%;
-      padding-inline: var(--section-padding);
     }
 
     .fees {
       display: flex;
       gap: 40px;
       align-items: flex-start;
-      justify-content: center;
       width: 100%;
       padding-block: var(--section-padding);
-      /* the columns go fluid below 1440 and would otherwise sit flush
-         against the navy band edge; at 1728 the centred columns never
-         reach this padding, so the design frame is unchanged */
-      padding-inline: 40px;
+      padding-inline: max(40px, calc((100% - 1364px) / 2));
       background: var(--secondary-richblue-background);
     }
 

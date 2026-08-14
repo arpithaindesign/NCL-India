@@ -197,6 +197,10 @@ Leftover for Ajith: two stale DNS records (ncl A + AAAA) remain in the urbanmark
 - **CTA identities per Ajith**: homepage hero CTA changed from "Get updates for 2028 admissions" to "Register for 2028 admissions updates" (now matches homepage footer); course-detail footer CTA changed from "Register your interest" to "Register for 2028 admissions updates"; the course-detail sticky-bar CTA stays "Register your interest". CLAUDE.md's cross-page CTA conflict note updated.
 Verified: zero overflow 360-1928, seven-width checks green, closing rendered against the mock at 1728/1024/390. Redeployed live (full-root procedure).
 
+### Update, 14 Aug: fees band goes full-bleed
+
+Per Ajith's mock, the "Understand the investment" navy band now spans the full frame width (the Figma design inset it by the 80px wrap padding - overridden on his call). Content aligns to the 1364 grid via padding-inline: max(40px, calc((100% - 1364px)/2)): heading inset 182px at 1728, 40px through the fluid band, 24px stacked. Verified at 1728/1440/1200/768, zero overflow 360-1928, seven-width checks green, redeployed live.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").
