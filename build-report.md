@@ -213,6 +213,10 @@ Arpitha reviewed the 12-flag reconciliation list; Ajith's ruling: apply only fla
 
 Ajith's screenshot caught the seam: when the fees band moved onto the 1364 grid, the who-for section above kept its centred-columns layout, so its left edge sat ~42px right of the fees heading (and ~46px at his 1512 MacBook width). who-for now uses the same padding formula (max(40px, calc((100% - 1364px)/2)), 24px stacked) with flex-start columns - headings and right columns are pixel-identical to the fees band at 1728/1512/1440/1280/1150 and stacked widths. Verified, deployed.
 
+### Update, 14 Aug: pathway section columns go proportional 60:40
+
+Ajith asked about the pathway ("Expand your world...") column ratio: the image column was fixed 846px (55/45 at 1728) and starved the text column at in-between widths - same pattern as the course-page study/focus cards. Now proportional at his chosen 60:40 (flex-grow 60/40, basis 0): measured exactly 60.0% image share at 1728/1512/1400/1290; stacks below 1280 unchanged (with the flex: 0 0 auto column-context guard). The heading's hard <br> (tuned for the old wider text column) stranded "and" on its own line and was removed - the heading wraps naturally now. Homepage sweep green except the two documented pre-existing image symptoms at small widths (verified identical before/after via stash test). Redeployed live.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").

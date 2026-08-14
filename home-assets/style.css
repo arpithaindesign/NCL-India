@@ -1150,9 +1150,11 @@ a {
   height: 684px;
 }
 
+/* The two columns share the row 60:40 (Ajith, 14 Aug — replaces the fixed
+   846px image column, which starved the text column at in-between widths). */
 .pathway__media {
-  flex: none;
-  width: min(846px, 100%);
+  flex: 60 1 0;
+  min-width: 0;
   height: 100%;
   border-radius: 4px;
   overflow: hidden;
@@ -1169,7 +1171,7 @@ a {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  flex: 1 0 0;
+  flex: 40 1 0;
   min-width: 0;
   height: 100%;
 }
@@ -2351,6 +2353,8 @@ a {
   }
   .pathway__row > * {
     width: 100%;
+    /* flex-basis 0 in a column context collapses children to zero height */
+    flex: 0 0 auto;
   }
 }
 
