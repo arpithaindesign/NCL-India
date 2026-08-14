@@ -1,3 +1,10 @@
 # Prototype site: keep out of search indexes (pairs with robots.txt)
 Header set X-Robots-Tag "noindex, nofollow"
 DirectoryIndex index.html index.php
+
+# Under active iteration: browsers must revalidate HTML/CSS/JS on every load
+# (Hostinger's default is max-age=604800, which left stale CSS in browsers
+# for up to a week; the etag makes revalidation a cheap 304).
+<FilesMatch "\.(html|css|js)$">
+  Header set Cache-Control "no-cache"
+</FilesMatch>
