@@ -129,6 +129,16 @@ Ajith's call: iterate on `course-detail.html` (Arpitha's page) rather than `cour
 
 Also ported into her page: the `.pending` dotted-underline convention, `scroll-margin-top: 120px` on anchored ids (the sticky tab bar is 96px tall and previously covered jumped-to headings), and reduced-motion cover for the card-hover scale. Verified at 1728 and 2560: no broken images (lazy-loaded ones checked after a scroll pass), all anchors resolve and land clear of the tab bar, no console errors, frame centred. Still open on this page: fixed 1728 canvas (no responsive layer), tab-bar CTA overlapping the Admissions tab, existing-section copy not yet reconciled against the doc (e.g. "INR 12,00,000 lakh/year" reads doubly denominated — should be "12 lakh" or "12,00,000"), and related-courses photography.
 
+### Update, 14 Aug: course-detail fee copy, tab bar, and responsiveness
+
+Three fixes on the new base page, all verified with the seven-width sweep (no horizontal overflow, no broken images after a lazy-load scroll pass, Derailed loads, anchors clear the sticky bar):
+
+- **Fees**: "INR 12,00,000 lakh/year" / "INR 14,00,000 lakh/year" corrected to the IBM page's "INR 12 lakh/year" / "INR 14 lakh/year".
+- **Tab bar**: the Figma 1364px row cannot hold seven tabs plus "Register your interest" (~1420px needed), so the CTA covered the Admissions tab — same root cause as the IBM page's in-page-nav divergence. The row now sizes to fit-content (centred, all component spacing intact); the tab list scrolls horizontally where it cannot fit, and the bar stacks below 900 (scroll-margin raised there so anchors still clear it).
+- **Responsive layer**: tokens re-synced from style.css (the page had the pre-fluid copies — fixed px type, fixed 1728 frame), then a breakpoint layer at 1440/1280/1100/900/640 mirroring the homepage system: two-column sections (who-for, fees, closing) go fluid then stack, module and immersion cards stack, benefits grid steps 3-2-1, career icons and both logo strips wrap, related cards stack (with the mandatory flex: 0 0 auto), nav collapses to the scrolling-links pattern, footer stacks. Recurring trap fixed in six places (hero inner, accreditations intro/bar, career-pathways intro, immersions intro, fees blocks): content-sized flex wrappers make children's max-width:100% non-binding, so each wrapper got an explicit width bound.
+
+Layout at 1728 is unchanged. For Arpitha: the tab-bar fit-content divergence (1364 → ~1458) is a new item for her ratification.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").

@@ -18,3 +18,7 @@ From the UMM build session, 14 August 2026. These are the points we deliberately
 6. **Tab bar export typo.** The tab-bar component export spells the CTA "Regsiter your interest". Build uses "Register your interest" per the copy doc.
 
 7. **Logo asset.** "Prototype" is set into the logo lockup next to "India campus" and now ships intentionally — Harsh wants the tag kept (14 Aug). A tag-free version is parked in `design-refs/logo-no-prototype.png` for the day the site formally drops prototype status.
+
+## Course-detail sticky tab bar: row widened beyond the 1364 grid
+
+The Figma tab-bar row is 1364px, but seven tabs plus the "Register your interest" CTA need ~1420px at design spacing — at 1364 the CTA covered the Admissions tab. The built page lets the row size to its content (~1458px, centred); every tab keeps the 12/24 padding and the CTA its design size. Same root cause as the earlier in-page-nav note on the first course page ("Register your interest" is wider than the mock's "Apply now"). Happy to instead tighten tab padding or shorten the CTA label if you prefer the row held at 1364.
