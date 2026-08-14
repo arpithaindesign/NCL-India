@@ -965,7 +965,7 @@ a {
 
 .gateway__row {
   display: flex;
-  align-items: flex-start;
+  flex-direction: column;
   gap: 40px;
   width: 100%;
 }
@@ -973,21 +973,21 @@ a {
 .gateway__intro {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  align-self: stretch;
-  width: min(640px, 100%);
-  padding-block: 12px;
+  gap: 24px;
+  width: 100%;
 }
 
 .gateway__intro-main {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  width: min(600px, 100%);
+  width: 100%;
 }
 
 .gateway__heading {
   margin: 0;
+  width: min(1300px, 100%);
+  text-wrap: balance;
   font-family: var(--font-heading);
   font-weight: var(--text-heading-weight);
   font-size: var(--text-heading-size);
@@ -998,6 +998,7 @@ a {
 
 .gateway__lede {
   margin: 0;
+  width: min(836px, 100%);
   font-family: var(--font-body);
   font-weight: var(--text-body-weight);
   font-size: var(--text-body-size);
@@ -1008,9 +1009,9 @@ a {
 
 .gateway__caption {
   margin: 0;
-  width: min(496px, 100%);
+  width: min(836px, 100%);
   font-family: var(--font-body);
-  font-weight: var(--text-body-weight);
+  font-weight: 300;
   font-size: var(--text-body-size);
   line-height: var(--text-body-line-height);
   letter-spacing: var(--text-body-letter-spacing);
@@ -1021,7 +1022,7 @@ a {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  width: min(970px, 100%);
+  width: 100%;
 }
 
 .gateway-carousel__track {
@@ -2368,12 +2369,6 @@ a {
     scrollbar-width: none;
   }
   .nav__links::-webkit-scrollbar { display: none; }
-  .gateway__row {
-    flex-direction: column;
-  }
-  .gateway__row > * {
-    width: 100%;
-  }
   .trust__row {
     flex-wrap: wrap;
     row-gap: 24px;

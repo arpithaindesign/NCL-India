@@ -6,26 +6,48 @@ function initCarousel({ trackId, prevId, nextId, pageId }) {
 
   if (!track || !prevBtn || !nextBtn || !pageCurrent) return;
 
+  const pageLabel = pageCurrent.parentElement;
   const cards = Array.from(track.children);
+  // pages = distinct scroll positions, not cards: at wide viewports several
+  // cards fit per view, so the last cards all resolve to the same max-scroll stop
+  let stops = [];
   let index = 0;
 
-  function update() {
-    const card = cards[index];
-    track.scrollTo({ left: card.offsetLeft - track.offsetLeft, behavior: 'smooth' });
+  function computeStops() {
+    const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+    stops = [];
+    cards.forEach((card) => {
+      const pos = Math.min(card.offsetLeft - track.offsetLeft, maxScroll);
+      if (!stops.some((s) => Math.abs(s - pos) < 2)) stops.push(pos);
+    });
+    index = Math.min(index, stops.length - 1);
+  }
+
+  function update(scroll) {
+    if (scroll) track.scrollTo({ left: stops[index], behavior: 'smooth' });
     pageCurrent.textContent = String(index + 1).padStart(2, '0');
+    pageLabel.lastChild.textContent = ' / ' + String(stops.length).padStart(2, '0');
     prevBtn.disabled = index === 0;
-    nextBtn.disabled = index === cards.length - 1;
+    nextBtn.disabled = index === stops.length - 1;
   }
 
   prevBtn.addEventListener('click', () => {
     index = Math.max(0, index - 1);
-    update();
+    update(true);
   });
 
   nextBtn.addEventListener('click', () => {
-    index = Math.min(cards.length - 1, index + 1);
-    update();
+    index = Math.min(stops.length - 1, index + 1);
+    update(true);
   });
+
+  window.addEventListener('resize', () => {
+    computeStops();
+    update(false);
+  });
+
+  computeStops();
+  update(false);
 }
 
 initCarousel({ trackId: 'gateway-track', prevId: 'gateway-prev', nextId: 'gateway-next', pageId: 'gateway-page-current' });
