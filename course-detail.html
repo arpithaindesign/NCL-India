@@ -168,16 +168,41 @@
       flex-shrink: 0;
     }
 
+    /* Prototype marker (Ajith, 15 Aug) — outlined letter-spaced badge in both
+       the top nav and the footer; identical to style.css. text-indent cancels
+       the trailing space letter-spacing adds after the last glyph. One of the
+       two deliberate prototype markers — do not remove. */
     .nav__prototype-badge {
-      display: flex;
-      align-items: flex-end;
-      align-self: stretch;
+      display: inline-block;
+      flex-shrink: 0;
+      /* Type spec straight from the Figma component export (Dark Nav Bar >
+         Nav_Primary / Footer > "Prototype"): Helvetica Neue Medium 20/20,
+         letter-spacing 24%, #FBFBFB. Box, radius and padding measured off the
+         matching 3x exports: 196x52 with a 10px radius. Padding and radius are
+         in em and the size in one clamp, so the whole badge scales down as the
+         nav narrows - at full size it is exactly the 196x52 of the design.
+         The asymmetric padding-block is the optical correction: the font's line
+         box sits taller above the caps than below the baseline, so symmetric
+         padding renders the word ~2px high. text-indent cancels the trailing
+         space letter-spacing adds after the last glyph. */
+      padding: 0.9em 0.65em 0.6em;
+      border: 1px solid var(--colour-background);
+      border-radius: 0.5em;
       font-family: var(--font-body);
-      font-weight: 300;
-      font-size: 12px;
-      line-height: 12px;
-      color: #fff;
+      font-weight: 500;
+      font-size: clamp(12px, 1.157vw, 20px);
+      line-height: 1;
+      letter-spacing: 0.24em;
+      text-indent: 0.24em;
+      text-transform: uppercase;
+      color: var(--colour-background);
       white-space: nowrap;
+    }
+
+    .site-footer__brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
     }
 
     .nav__logo {
@@ -1169,7 +1194,11 @@
       flex-direction: column;
       align-items: flex-start;
       width: 100%;
-      padding-inline: var(--section-padding);
+      /* Ajith, 15 Aug: the career card runs full-bleed like the accreditor
+         bar above it (the wrap's 80px inset is gone; the card's own inline
+         padding keeps the content on the grid). The negative margin cancels
+         the parent section's 24px flex gap so the two bands sit flush. */
+      margin-block-start: -24px;
     }
 
     .career-pathways {
@@ -1802,7 +1831,12 @@
       justify-content: flex-end;
       width: 100%;
       min-height: clamp(480px, 38.2vw, 660px);
-      padding: clamp(32px, 3.24vw, 56px) var(--section-padding);
+      /* Ajith, 15 Aug: inline padding centres the two fixed 668px text
+         frames (2 x 668 = 1336; at 1728 that is 196px each side). Below
+         1496 the padding floors at the section token and the frames share
+         the shortfall equally. */
+      padding: clamp(32px, 3.24vw, 56px)
+        max(var(--section-padding), calc((100% - 1336px) / 2));
       overflow: hidden;
     }
 
@@ -1832,26 +1866,29 @@
     .closing__band {
       display: flex;
       align-items: stretch;
-      width: min(1364px, 100%);
-      margin-inline: 0 auto;
+      justify-content: center;
+      width: 100%;
     }
 
+    /* Both text frames hold the design's 668px (Ajith, 15 Aug), shrinking
+       together only when the padded section is narrower than 1336px. */
     .closing__panel {
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      flex: 1 1 0;
+      flex: 0 1 668px;
       min-width: 0;
       gap: 12px;
       padding: clamp(20px, 1.62vw, 28px);
     }
 
+    /* Both frames at 98% opacity (Ajith, 15 Aug; advisor was 0.72). */
     .closing__panel--main {
-      background: rgba(206, 232, 247, 0.95);
+      background: rgba(206, 232, 247, 0.98);
     }
 
     .closing__panel--advisor {
-      background: rgba(206, 232, 247, 0.72);
+      background: rgba(206, 232, 247, 0.98);
       border-left: 1px solid var(--color-stroke-highlight);
     }
 
@@ -2406,11 +2443,11 @@
         <div class="nav__brand-group">
           <a class="nav__brand" href="index.html">
             <span class="nav__logo">
-              <svg class="nav__crest" viewBox="0 0 132 37.4473" width="132" height="36" aria-hidden="true" focusable="false">
-                <rect width="27.1127" height="11.9008" x="0.464844" y="0.446289" fill="#E31818"/>
-                <path d="M14.1761 31.2397L16.2677 30.4959L19.4437 28.3389L22.2325 25.438L24.2465 22.9835L26.2606 19.8595L27.8874 16.438V13.3141V12.9422H0.464844V15.2479L1.16203 18.1488L4.576 23.6529L6.81696 25.9587L10.5353 29.0083L12.3944 30.4959L14.1761 31.2397Z" fill="#003A65"/>
-              </svg>
-              <img class="nav__wordmark" src="home-assets/Imagery/Logo/newcastle-university-logo-white.png" alt="Newcastle University" width="132" height="37">
+                <svg class="nav__crest" viewBox="0 0 132 37.4473" width="132" height="36" aria-hidden="true" focusable="false">
+                  <rect width="27.1127" height="11.9008" x="0.464844" y="0.446289" fill="#E31818"/>
+                  <path d="M14.1761 31.2397L16.2677 30.4959L19.4437 28.3389L22.2325 25.438L24.2465 22.9835L26.2606 19.8595L27.8874 16.438V13.3141V12.9422H0.464844V15.2479L1.16203 18.1488L4.576 23.6529L6.81696 25.9587L10.5353 29.0083L12.3944 30.4959L14.1761 31.2397Z" fill="#003A65"/>
+                </svg>
+                <img class="nav__wordmark" src="home-assets/Imagery/Logo/newcastle-university-logo-white.png" alt="Newcastle University" width="132" height="37">
             </span>
             <span class="nav__campus">India campus</span>
           </a>
@@ -3058,15 +3095,18 @@
 
     <footer class="site-footer">
       <div class="site-footer__info">
-        <div class="site-footer__brand">
-          <span class="nav__logo">
-            <svg class="nav__crest" viewBox="0 0 132 37.4473" width="132" height="36" aria-hidden="true" focusable="false">
-              <rect width="27.1127" height="11.9008" x="0.464844" y="0.446289" fill="#E31818"/>
-              <path d="M14.1761 31.2397L16.2677 30.4959L19.4437 28.3389L22.2325 25.438L24.2465 22.9835L26.2606 19.8595L27.8874 16.438V13.3141V12.9422H0.464844V15.2479L1.16203 18.1488L4.576 23.6529L6.81696 25.9587L10.5353 29.0083L12.3944 30.4959L14.1761 31.2397Z" fill="#003A65"/>
-            </svg>
-            <img class="nav__wordmark" src="home-assets/Imagery/Logo/newcastle-university-logo-white.png" alt="Newcastle University" width="132" height="37">
-          </span>
-          <span class="site-footer__campus">India campus</span>
+        <div class="site-footer__brand-group">
+          <div class="site-footer__brand">
+            <span class="nav__logo">
+              <svg class="nav__crest" viewBox="0 0 132 37.4473" width="132" height="36" aria-hidden="true" focusable="false">
+                <rect width="27.1127" height="11.9008" x="0.464844" y="0.446289" fill="#E31818"/>
+                <path d="M14.1761 31.2397L16.2677 30.4959L19.4437 28.3389L22.2325 25.438L24.2465 22.9835L26.2606 19.8595L27.8874 16.438V13.3141V12.9422H0.464844V15.2479L1.16203 18.1488L4.576 23.6529L6.81696 25.9587L10.5353 29.0083L12.3944 30.4959L14.1761 31.2397Z" fill="#003A65"/>
+              </svg>
+              <img class="nav__wordmark" src="home-assets/Imagery/Logo/newcastle-university-logo-white.png" alt="Newcastle University" width="132" height="37">
+            </span>
+            <span class="site-footer__campus">India campus</span>
+          </div>
+          <span class="nav__prototype-badge">Prototype</span>
         </div>
         <p class="site-footer__disclaimer">TBH Education prepared this site to illustrate proposed messaging and structure for a Newcastle University campus in India. Content is adapted from Newcastle&rsquo;s UK website. Company names, partners, programme details and statistics are illustrative and represent no agreement or commitment. We will rewrite the content once Newcastle University approves the value proposition, the programmes and the academic claims.</p>
         <p class="site-footer__disclaimer">TBH Education, August 2026.</p>

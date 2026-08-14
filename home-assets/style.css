@@ -167,16 +167,44 @@ a {
   flex-shrink: 0;
 }
 
+/* Prototype marker (Ajith, 15 Aug): an outlined, letter-spaced badge rather
+   than the plain 12px word it used to be, carried in BOTH the top nav and the
+   footer. text-indent cancels the trailing space letter-spacing adds after the
+   last glyph, so the word sits optically centred in the box. One of the two
+   deliberate prototype markers — do not remove without Ajith or Harsh. */
 .nav__prototype-badge {
-  display: flex;
-  align-items: flex-end;
-  align-self: stretch;
+  display: inline-block;
+  flex-shrink: 0;
+  /* Type spec straight from the Figma component export (Dark Nav Bar >
+     Nav_Primary / Footer > "Prototype"): Helvetica Neue Medium 20/20,
+     letter-spacing 24%, #FBFBFB. Box, radius and padding measured off the
+     matching 3x exports: 196x52 with a 10px radius. Padding and radius are
+     in em and the size in one clamp, so the whole badge scales down as the
+     nav narrows - at full size it is exactly the 196x52 of the design.
+     The asymmetric padding-block is the optical correction: the font's line
+     box sits taller above the caps than below the baseline, so symmetric
+     padding renders the word ~2px high. text-indent cancels the trailing
+     space letter-spacing adds after the last glyph. */
+  padding: 0.9em 0.65em 0.6em;
+  border: 1px solid var(--colour-background);
+  border-radius: 0.5em;
   font-family: var(--font-body);
-  font-weight: 300;
-  font-size: 12px;
-  line-height: 12px;
-  color: #fff;
+  font-weight: 500;
+  font-size: clamp(12px, 1.157vw, 20px);
+  line-height: 1;
+  letter-spacing: 0.24em;
+  text-indent: 0.24em;
+  text-transform: uppercase;
+  color: var(--colour-background);
   white-space: nowrap;
+}
+
+/* Mirrors .nav__brand-group so the footer lockup and badge sit side by side
+   (the footer already reuses .nav__logo / .nav__crest the same way). */
+.site-footer__brand-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
 .nav__logo {
