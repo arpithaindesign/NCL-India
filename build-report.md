@@ -139,6 +139,10 @@ Three fixes on the new base page, all verified with the seven-width sweep (no ho
 
 Layout at 1728 is unchanged. For Arpitha: the tab-bar fit-content divergence (1364 → ~1458) is a new item for her ratification.
 
+### Update, 14 Aug: horizontal scrollbar bands closed
+
+Ajith saw a horizontal scrollbar. The seven test widths all passed, but a fine-grained sweep (every 16px, 360-1928) exposed three overflow bands sitting just above breakpoints, where fixed-width content only became flexible one breakpoint too late: 904-936 (accreditor logo strip, fixed 901px, flexible only at <=900), 1112-1128 (fees table, fixed 547px, couldn't shrink inside its flexed column), 1288-1352 (benefits grid, 3x424 held down to 1280). Fixes: the logo strip wraps and bounds at any width; fees blocks get real width bounds and the label column shrinks; the benefits grid steps to 2 columns at <=1440 (3 columns only genuinely fit above ~1430). Re-verified: zero overflow at every width 360-1928 in 4px steps, plus the standard seven-width checks. Lesson recorded: sweep fine-grained between breakpoints, not just at the seven canonical widths.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").

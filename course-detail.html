@@ -1119,8 +1119,11 @@
     .accreditations__bar-logos {
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 24px;
       flex-shrink: 0;
+      max-width: 100%;
+      min-width: 0;
       padding-left: 12px;
       border-left: 1px solid var(--color-stroke-highlight);
     }
@@ -1618,6 +1621,9 @@
       flex-direction: column;
       align-items: flex-start;
       gap: 24px;
+      width: 100%;
+      max-width: 547px;
+      min-width: 0;
     }
 
     .fees__block--tight {
@@ -1680,7 +1686,8 @@
     .fees-row__label {
       margin: 0;
       width: 302px;
-      flex-shrink: 0;
+      flex-shrink: 1;
+      min-width: 0;
       font-family: var(--font-body);
       font-weight: var(--text-body-weight);
       font-size: var(--text-body-size);
@@ -2202,6 +2209,14 @@
         flex-wrap: wrap;
         row-gap: 12px;
       }
+
+      .course-benefits__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .benefit-card {
+        width: 100%;
+      }
     }
 
     @media (max-width: 1280px) {
@@ -2237,14 +2252,6 @@
       .immersions__cards {
         justify-content: center;
         gap: 24px;
-      }
-
-      .course-benefits__grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .benefit-card {
-        width: 100%;
       }
 
       .career-icons {
