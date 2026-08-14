@@ -973,10 +973,8 @@ a {
 .gateway__intro {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  align-self: stretch;
+  gap: 24px;
   width: min(640px, 100%);
-  padding-block: 12px;
 }
 
 .gateway__intro-main {
@@ -1010,7 +1008,7 @@ a {
   margin: 0;
   width: min(496px, 100%);
   font-family: var(--font-body);
-  font-weight: var(--text-body-weight);
+  font-weight: 300;
   font-size: var(--text-body-size);
   line-height: var(--text-body-line-height);
   letter-spacing: var(--text-body-letter-spacing);
