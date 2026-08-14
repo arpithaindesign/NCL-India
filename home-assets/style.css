@@ -1989,7 +1989,6 @@ a {
   flex: 1 1 0;
   min-width: 0;
   max-width: 564px;
-  height: 662px;
   display: flex;
   flex-direction: column;
   gap: 24px;
@@ -2025,7 +2024,12 @@ a {
 }
 
 .ncl-global__card--malaysia .ncl-global__media {
-  height: 326px;
+  height: 404px;
+}
+
+.ncl-global__card--singapore .ncl-global__cta-list,
+.ncl-global__card--malaysia .ncl-global__cta-list {
+  margin-top: auto;
 }
 
 .ncl-global__media img {
@@ -2407,7 +2411,6 @@ a {
   .ncl-global__card {
     flex: 0 0 auto;
     max-width: none;
-    height: auto;
   }
   .course-search__inner {
     flex-wrap: wrap;
