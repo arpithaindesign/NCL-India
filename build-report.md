@@ -209,6 +209,10 @@ Clicking anywhere on a course card now follows the card's media link (script.js 
 
 Arpitha reviewed the 12-flag reconciliation list; Ajith's ruling: apply only flag 1, ignore the rest. Applied: hero H1 gains the doc's leading "A" ("A business degree built for your global career, from India"). Everything else stays as Arpitha built it - her explicit rejections (practice CTA stays "Explore course modules", network heading keeps "and aligned learning", Triple Crown keeps "for global credibility", 1% claim keeps "this triple crown"), her indifferents (study-card intro, why-bullets 2/4, fees "available", benefits wording), and the ambiguous items (immersions heading, benefits) all closed as keep-as-built. Note: her "NCL uses 'work' placement" comment was also set aside by Ajith's ruling - the card keeps "Paid placement" from the earlier IBM-treatment port. The full doc alignment I had staged in the working tree was reverted before this single change; no pending markers were added. The copy-reconciliation thread is CLOSED.
 
+### Update, 14 Aug: who-for aligned to the fees band's 1364 grid
+
+Ajith's screenshot caught the seam: when the fees band moved onto the 1364 grid, the who-for section above kept its centred-columns layout, so its left edge sat ~42px right of the fees heading (and ~46px at his 1512 MacBook width). who-for now uses the same padding formula (max(40px, calc((100% - 1364px)/2)), 24px stacked) with flex-start columns - headings and right columns are pixel-identical to the fees band at 1728/1512/1440/1280/1150 and stacked widths. Verified, deployed.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").

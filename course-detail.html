@@ -1455,13 +1455,15 @@
        Who this course is for — pixel-matched to Figma "course benefits"
        (node 1706:4441, file iXRv5ksmkA8LzVfu50NKQk)
        ========================================================================== */
+    /* Same 1364-grid alignment as the fees band below, so the two
+       sections' left edges line up (Ajith, 14 Aug). */
     .who-for {
       display: flex;
       gap: 40px;
       align-items: flex-start;
-      justify-content: center;
       width: 100%;
-      padding: var(--section-padding);
+      padding-block: var(--section-padding);
+      padding-inline: max(40px, calc((100% - 1364px) / 2));
       background: var(--colour-background);
     }
 
@@ -2267,6 +2269,7 @@
 
       .who-for {
         flex-direction: column;
+        padding-inline: 24px;
       }
 
       .who-for__intro,
