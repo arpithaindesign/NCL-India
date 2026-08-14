@@ -1014,10 +1014,11 @@ a {
   gap: 40px;
   width: 100%;
   padding: var(--section-padding);
-  /* The industry-partner strip below reads as a continuation of this section
-     (same breaker background), so the seam is halved — 40 here + the strip's
-     60 gives the ref's ~100px arrows-to-logos gap. Ajith/Harsh, 15 Aug. */
-  padding-bottom: calc(var(--section-padding) / 2);
+  /* The industry-partner strip below is a progressive part of this section
+     (same breaker background, no seam of its own), so this padding IS the
+     40px gap from the carousel's nav arrows to the logo container.
+     Ajith, 15 Aug. */
+  padding-bottom: 40px;
   background: var(--section-visualbreaker);
 }
 
@@ -1161,9 +1162,16 @@ a {
 /* ==========================================================================
    Trust — industry partner logos
    ========================================================================== */
+/* Industry-partner strip: a continuation of .gateway rather than a section of
+   its own, so it carries no top padding — the 40px gap above it comes from
+   .gateway's padding-bottom. The 80px below is the space after the logos,
+   running to where the breaker background ends and .pathway's tint begins.
+   The inline padding is short by the row's own 12px so the logos still line
+   up with the 80px page margin above them. Ajith, 15 Aug. */
 .trust {
   width: 100%;
-  padding: 60px var(--section-padding);
+  padding-block: 0 80px;
+  padding-inline: calc(var(--section-padding) - 12px);
   background: var(--section-visualbreaker);
 }
 
@@ -1173,6 +1181,7 @@ a {
   justify-content: space-between;
   gap: 48px;
   width: 100%;
+  padding: 12px;
 }
 
 .trust__label {
@@ -1432,19 +1441,21 @@ a {
    Entrepreneurship module — full-bleed image + overlay card
    Layout and image crop match Figma pixel values exactly (no reflow).
    ========================================================================== */
-/* Harsh, 15 Aug: the image bleeds the full width AND height of the section —
-   the 80px band above and below it is gone, so the section is exactly as tall
-   as the image. The media therefore sizes the section (relative, not absolute)
-   and only the card floats over it. */
+/* The 80px breaker band above and below the image is deliberate — the
+   15 Aug full-bleed version was reverted on Ajith's instruction, spacing
+   restored exactly as built. */
 .entrepreneurship {
   position: relative;
   width: 100%;
+  height: 792px;
   background: var(--section-visualbreaker);
 }
 
 .entrepreneurship__media {
-  position: relative;
-  width: 100%;
+  position: absolute;
+  left: 0;
+  top: 80px;
+  width: min(1728px, 100%);
   height: 632px;
   overflow: hidden;
 }
@@ -1459,19 +1470,19 @@ a {
   position: absolute;
   left: 0;
   top: -370px;
-  width: 100%;
+  width: min(1728px, 100%);
   height: 1152px;
   object-fit: cover;
 }
 
 /* Harsh, 15 Aug: text top-aligned, no distributed spacing, height hugs the
    content — so the card no longer stretches to the image's bottom edge.
-   top: 104px keeps its former offset from the image top (184 - the removed
-   80px band). */
+   (The section's 80px bands were reverted on 15 Aug, so `top` is back to its
+   original 184px; this top-alignment change was kept.) */
 .entrepreneurship__card {
   position: absolute;
   left: 80px;
-  top: 104px;
+  top: 184px;
   width: min(688px, 100%);
   padding: 40px 24px;
   display: flex;
@@ -2468,11 +2479,12 @@ a {
 }
 
 @media (max-width: 900px) {
-  /* Stacked: image first, card below it. The image still bleeds to the
-     section's top edge (no band above it) per Harsh's 15 Aug note. */
-  .entrepreneurship { padding-bottom: 40px; }
+  /* Stacked: image first, card below it. */
+  .entrepreneurship { height: auto; padding-bottom: 40px; }
   .entrepreneurship__media {
+    position: static;
     height: 340px;
+    margin-top: 40px;
   }
   .entrepreneurship__image {
     position: static;
