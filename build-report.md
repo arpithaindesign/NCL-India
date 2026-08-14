@@ -233,6 +233,10 @@ Ajith: too much padding above the UK card's image, and its text column ended sho
 
 Ajith's instruction: drop "Newcastle University India operates under the University Grants Commission framework governing campuses of foreign universities in India. Degrees are awarded by Newcastle University, United Kingdom." from `course-detail.html`'s footer. Done; the footer now carries the TBH Education disclaimer plus the "TBH Education, August 2026." line only (both protected markers intact, CTA unchanged). Flags: (1) that sentence IS copy-doc content - it appears verbatim in the doc's "Related courses & footer" section, so the doc and page now diverge there; worth deleting in the doc to keep them in sync. (2) It also settles the old cross-page conflict "homepage footer lacks the UGC line" - in the direction of neither page carrying it (that open item is now removed from CLAUDE.md). (3) `course-page-ibm.html` (frozen reference, unlinked but still deployed) still carries the line in its own footer - left as-is since it is no longer iterated; say the word to strip it there too.
 
+### Update, 14 Aug: "A Newcastle legacy built in India" set on one line
+
+Ajith: single line, no comma. The hard <br> and the comma are gone from the markup; the heading box widened from min(640px,100%) to min(800px,100%) because the phrase measures 771px at the 52px top of the clamp and was being forced to wrap by the 640px cap. Measured line counts: one line from 600px viewport upward (the clamp shrinks the type faster than the column narrows); two lines only at 480 and below, where 32px type genuinely needs ~474px against ~350px of available column - left to wrap naturally rather than shrinking the phone type further. Sweep green, deployed.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").

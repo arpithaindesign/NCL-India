@@ -1704,7 +1704,10 @@ a {
 
 .india-campus__heading {
   margin: 0;
-  width: min(640px, 100%);
+  /* 800px holds the headline on one line at the 52px top of the clamp
+     (it measures 771px); below that the type shrinks faster than the
+     column, so it stays one line down to phone widths (Ajith, 14 Aug). */
+  width: min(800px, 100%);
   font-family: var(--font-heading);
   font-weight: var(--text-heading-weight);
   font-size: var(--text-heading-size);
