@@ -164,6 +164,13 @@ Ajith compared both renderings and asked for the IBM treatment (his earlier iter
 
 Ajith supplied three card photos (numbered by card position) plus Business Management body copy in chat (authority 1; the copy doc still says "full text needed from design" for that card). Files committed with clean names: `related-accounting-finance.webp` (739x492, accounting desk), `related-mei.jpeg` (670x300, meeting scene), `related-business-management.webp` (628x942, two students at a desk). Default centre crops verified by render at 1728 - all three subjects read cleanly, no object-position overrides needed. The `.img-ph` placeholder CSS is retired from this page (no placeholders remain on course-detail). Flags: (1) cards 1 and 3 arrive pre-darkened while card 2 is bright - tonal mismatch across the row, and the immersion photos above are all bright; Arpitha may intend an overlay treatment, or matched-brightness sources are needed. (2) related-mei.jpeg is 670x300 and upscales ~1.4x in the card - same low-res issue as the homepage MEI card; a higher-res source is wanted for both. Verified: zero overflow 360-1928, seven-width checks green.
 
+### Update, 14 Aug: MEI card darkened to match; tab bar goes single-live; homepage links in
+
+- `related-mei.jpeg` re-baked from the bright source at 0.55 brightness (mean luminance 79.8 vs neighbour card 1's 79.9) - the related row now reads tonally even. Bright original stays in Ajith's Downloads; variants were compared in-card before choosing.
+- Sticky tab bar: only Overview is a live link now (href "#", back to top). The other six tabs are inert spans (aria-disabled, no hover brightening, default cursor) because their content will become separate views that don't exist yet - Ajith's call. The in-page anchor ids stay on the headings, so re-enabling a tab is just swapping its span back to an anchor.
+- Homepage IBM course card (media + arrow CTA) now links to `course-detail.html`. Note: the homepage no longer references `course-page-ibm.html` anywhere - the old page remains in the repo but is unlinked from the flow.
+Verified: tab stickiness and cursor states asserted, homepage click-through navigates, zero overflow 360-1928, seven-width checks green.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").

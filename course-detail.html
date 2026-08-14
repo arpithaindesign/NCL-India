@@ -515,6 +515,12 @@
       opacity: 1;
     }
 
+    .course-tabs__link--disabled,
+    .course-tabs__link--disabled:hover {
+      cursor: default;
+      opacity: 0.72;
+    }
+
     /* ==========================================================================
        Course modules — pixel-matched to Figma "What NCL Course teaches / accordian"
        (node 2045:7829, file iXRv5ksmkA8LzVfu50NKQk)
@@ -2487,14 +2493,17 @@
       </section>
       <nav class="course-tabs" aria-label="Course page sections">
         <div class="course-tabs__row">
+          <!-- Only Overview is live: the other tabs will become their own
+               content views and stay inert until that content exists
+               (Ajith, 14 Aug). -->
           <ul class="course-tabs__list">
             <li><a class="course-tabs__link course-tabs__link--active" href="#">Overview</a></li>
-            <li><a class="course-tabs__link" href="#structure-heading">Course modules</a></li>
-            <li><a class="course-tabs__link" href="#immersions-heading">Immersions</a></li>
-            <li><a class="course-tabs__link" href="#careers-heading">Careers</a></li>
-            <li><a class="course-tabs__link" href="#entry-requirements-heading">Entry requirements</a></li>
-            <li><a class="course-tabs__link" href="#fees-heading">Fees and funding</a></li>
-            <li><a class="course-tabs__link" href="#admissions-heading">Admissions</a></li>
+            <li><span class="course-tabs__link course-tabs__link--disabled" aria-disabled="true">Course modules</span></li>
+            <li><span class="course-tabs__link course-tabs__link--disabled" aria-disabled="true">Immersions</span></li>
+            <li><span class="course-tabs__link course-tabs__link--disabled" aria-disabled="true">Careers</span></li>
+            <li><span class="course-tabs__link course-tabs__link--disabled" aria-disabled="true">Entry requirements</span></li>
+            <li><span class="course-tabs__link course-tabs__link--disabled" aria-disabled="true">Fees and funding</span></li>
+            <li><span class="course-tabs__link course-tabs__link--disabled" aria-disabled="true">Admissions</span></li>
           </ul>
           <a class="cta" href="#">
             <span class="cta__label">Register your interest</span>
