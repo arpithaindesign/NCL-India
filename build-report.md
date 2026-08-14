@@ -179,6 +179,10 @@ Ajith spotted the focus card collapsing at mid widths: the study card was fixed 
 
 Both pages are live on Hostinger (subdomain `ncl.urbanmarketingmethods.com`, account u467957993, docroot `.../public_html/ncl` - it previously held a 13-Aug deploy of this same project, so replacing it was the intent). The archive carries the complete site state: `index.html`, `course-detail.html`, `course-page-ibm.html` (kept live even though the homepage no longer links to it), `assets/`, `home-assets/` (style.css, script.js, Imagery), plus `robots.txt` (Disallow all) and `.htaccess` (X-Robots-Tag noindex + DirectoryIndex) recreated to preserve the prototype's no-indexing - both now versioned at the repo root since each deploy wipes public_html. Deploy loop per the hostinger-deploy skill: archive > deployStaticWebsite > clearWebsiteCacheV1 > byte-verify. Verified live: all four URLs byte-identical to source; in-browser at 1728 both pages show zero broken images after a lazy-load scroll pass, Derailed loads, no overflow; homepage course card click-through navigates to the live course-detail page.
 
+### Update, 14 Aug: fees band inline padding
+
+Ajith caught the fees intro sitting flush against the navy band edge at mid widths: below 1440 the columns go flex 1 1 0 and fill the band, which had no inline padding of its own (at 1728 the centred fixed columns masked it). The band now carries padding-inline: 40px - unreachable by the centred columns at 1728, so the design frame is unchanged; the stacked <=1100 state keeps its 24px. Verified insets at 1728/1440/1400/1200/1100/768, no overflow anywhere; redeployed live.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").

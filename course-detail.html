@@ -1577,6 +1577,10 @@
       justify-content: center;
       width: 100%;
       padding-block: var(--section-padding);
+      /* the columns go fluid below 1440 and would otherwise sit flush
+         against the navy band edge; at 1728 the centred columns never
+         reach this padding, so the design frame is unchanged */
+      padding-inline: 40px;
       background: var(--secondary-richblue-background);
     }
 
