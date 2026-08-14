@@ -490,6 +490,10 @@ a {
   min-width: 0;
   max-width: 496px;
   height: auto;
+  /* column so the body fills the stretched card and the meta rule lands at
+     the same height across the row, whatever the description length */
+  display: flex;
+  flex-direction: column;
   scroll-snap-align: start;
   border-radius: 4px;
   overflow: hidden;
@@ -540,10 +544,13 @@ a {
   color: var(--text-body-colour);
 }
 
+/* Title and description keep a fixed 12px gap; only the meta row takes up
+   the card's spare height (space-between used to split the slack into both
+   gaps, so shorter cards drifted to 28px — Ajith, 14 Aug). */
 .course-card__body {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  flex: 1 1 auto;
   gap: 12px;
   min-height: 230px;
   padding-block: 12px;
@@ -574,6 +581,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  margin-block-start: auto;
   padding-block-start: 8px;
   padding-inline-end: 12px;
   border-block-start: 1px solid var(--color-stroke-highlight);

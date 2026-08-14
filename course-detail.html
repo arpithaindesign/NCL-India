@@ -1925,6 +1925,10 @@
       min-width: 0;
       max-width: 496px;
       height: auto;
+      /* column so the body fills the stretched card and the meta rule lands
+         at the same height across the row (see style.css) */
+      display: flex;
+      flex-direction: column;
       border-radius: 4px;
       overflow: hidden;
       cursor: pointer;
@@ -1952,10 +1956,12 @@
       transform: scale(1.04);
     }
 
+    /* Title/description keep a fixed 12px gap; only the meta row absorbs the
+       card's spare height (see style.css — same component). */
     .course-card__body {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      flex: 1 1 auto;
       gap: 12px;
       min-height: 230px;
       padding-block: 12px;
@@ -1986,6 +1992,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      margin-block-start: auto;
       padding-block-start: 8px;
       padding-inline-end: 12px;
       border-block-start: 1px solid var(--color-stroke-highlight);

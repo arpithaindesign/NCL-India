@@ -237,6 +237,10 @@ Ajith's instruction: drop "Newcastle University India operates under the Univers
 
 Ajith: single line, no comma. The hard <br> and the comma are gone from the markup; the heading box widened from min(640px,100%) to min(800px,100%) because the phrase measures 771px at the 52px top of the clamp and was being forced to wrap by the 640px cap. Measured line counts: one line from 600px viewport upward (the clamp shrinks the type faster than the column narrows); two lines only at 480 and below, where 32px type genuinely needs ~474px against ~350px of available column - left to wrap naturally rather than shrinking the phone type further. Sweep green, deployed.
 
+### Update, 14 Aug: course-card internals - even gaps, aligned meta rules
+
+Ajith: uneven spacing between heading and body across the degree cards (the AI card looked right, the others did not). Cause: `.course-card__body` used `justify-content: space-between`, so a card with less text had its spare height split into BOTH gaps - measured 12 / 28 / 15px title-to-description on the homepage. Fix (applied to `home-assets/style.css` and the inline copy in `course-detail.html`): body drops space-between and the meta row takes `margin-block-start: auto`, so only the meta absorbs slack. While there, made the alignment robust: `.course-card` is now a flex column with the body `flex: 1 1 auto`, so the body fills the stretched card and meta rules line up across the row. Measured after: title-to-description exactly 12px on every card, meta-bottom and image-top spread 0px, on BOTH pages at 1728/1440/1280/1150 (the related-courses row had a 51px meta spread before this - it predated the change; homepage's 1px was coincidence). Stacked widths keep `flex: 0 0 auto` so cards do not collapse (heights 530-540px verified). Sweeps green on both pages, deployed.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").
