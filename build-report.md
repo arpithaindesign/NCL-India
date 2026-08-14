@@ -191,6 +191,12 @@ Ajith didn't want the subdomain. The subdomain's docroot was already `public_htm
 
 Leftover for Ajith: two stale DNS records (ncl A + AAAA) remain in the urbanmarketingmethods.com zone - the API's delete endpoint wouldn't accept a record filter, and unfiltered deletion was not safe to attempt. Harmless (the dead subdomain 403s), removable in hPanel > Domains > DNS zone.
 
+### Update, 14 Aug: closing section redesigned to Ajith's screenshot; CTA identities settled
+
+- **Closing section rebuilt**: left tint column (23%), full-bleed advisor photo (the same how-to-apply-nudge asset the mock uses), and a bottom band of two panels - opaque main panel (alpha 0.95 of tint-lightblue-2) and translucent advisor panel (0.72) over the photo, thin stroke divider, band bottom-anchored with clamp padding. Copy per the screenshot (authority 1): headline is now Option 2 "Start the conversation" (Harsh's open pick, decided by Ajith's mock), body keeps the first sentence only - the pending founding-cohort sentence is dropped per the mock (flagged: it existed as bracketed doc copy); advisor panel reads "Not ready to apply yet?" with the friendly-advisors body from the mock (replaces the doc's "Talk to a course advisor" block); button is a blue "How to apply" (accents-blue via a .cta--blue custom-property override). Band stacks at <=1100. Old advisor-card component removed.
+- **CTA identities per Ajith**: homepage hero CTA changed from "Get updates for 2028 admissions" to "Register for 2028 admissions updates" (now matches homepage footer); course-detail footer CTA changed from "Register your interest" to "Register for 2028 admissions updates"; the course-detail sticky-bar CTA stays "Register your interest". CLAUDE.md's cross-page CTA conflict note updated.
+Verified: zero overflow 360-1928, seven-width checks green, closing rendered against the mock at 1728/1024/390. Redeployed live (full-root procedure).
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").

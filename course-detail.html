@@ -1783,28 +1783,70 @@
     }
 
     /* ==========================================================================
-       Closing / admissions — composed from this page's component vocabulary
-       (two-column layout per "Who this course is for", the shared .cta pill,
-       benefit-card border treatment). Content from course-page-ibm.html.
+       Closing / admissions — redesigned to Ajith's screenshot (14 Aug): left
+       tint column, full-bleed advisor photo, and a two-panel band along the
+       bottom (opaque main panel, translucent advisor panel over the photo).
+       Panel translucencies are alpha variants of tint-lightblue-2.
        ========================================================================== */
     .closing {
+      position: relative;
+      isolation: isolate;
       display: flex;
-      gap: 40px;
-      align-items: flex-start;
-      justify-content: center;
+      flex-direction: column;
+      justify-content: flex-end;
       width: 100%;
-      padding: var(--section-padding);
-      background: var(--colour-background);
+      min-height: clamp(480px, 38.2vw, 660px);
+      padding: clamp(32px, 3.24vw, 56px) var(--section-padding);
+      overflow: hidden;
     }
 
-    .closing__intro {
+    .closing::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      right: 77%;
+      z-index: -2;
+      background: var(--tint-lightblue-2);
+    }
+
+    .closing__media {
+      position: absolute;
+      inset: 0;
+      left: 23%;
+      z-index: -2;
+    }
+
+    .closing__photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 60% 20%;
+    }
+
+    .closing__band {
+      display: flex;
+      align-items: stretch;
+      width: min(1364px, 100%);
+      margin-inline: 0 auto;
+    }
+
+    .closing__panel {
       display: flex;
       flex-direction: column;
       align-items: flex-start;
+      flex: 1 1 0;
+      min-width: 0;
       gap: 12px;
-      width: 620px;
-      max-width: 100%;
-      flex-shrink: 0;
+      padding: clamp(20px, 1.62vw, 28px);
+    }
+
+    .closing__panel--main {
+      background: rgba(206, 232, 247, 0.95);
+    }
+
+    .closing__panel--advisor {
+      background: rgba(206, 232, 247, 0.72);
+      border-left: 1px solid var(--color-stroke-highlight);
     }
 
     .closing__heading {
@@ -1831,49 +1873,13 @@
       margin-top: 12px;
     }
 
-    .closing__media {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      width: 620px;
-      max-width: 100%;
-      flex-shrink: 0;
+    .cta--blue {
+      --cta-background: var(--accents-blue);
     }
 
-    .closing__photo {
-      display: block;
+    .closing__advisor-cta-row {
       width: 100%;
-      height: auto;
-      border-radius: 4px;
-    }
-
-    .advisor-card {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 12px;
-      padding: 24px;
-      border: 1px solid var(--color-stroke-highlight);
-      border-radius: 4px;
-    }
-
-    .advisor-card__title {
-      margin: 0;
-      font-family: var(--font-body);
-      font-weight: 700;
-      font-size: 20px;
-      line-height: 24px;
-      color: var(--text-body-colour);
-    }
-
-    .advisor-card__desc {
-      margin: 0;
-      font-family: var(--font-body);
-      font-weight: var(--text-body-weight);
-      font-size: var(--text-body-size);
-      line-height: var(--text-body-line-height);
-      letter-spacing: var(--text-body-letter-spacing);
-      color: var(--text-body-colour);
+      border-top: 1px solid var(--color-stroke-highlight);
     }
 
     /* ==========================================================================
@@ -2183,9 +2189,7 @@
       .who-for__intro,
       .who-for__requirements,
       .fees__intro,
-      .fees__requirements,
-      .closing__intro,
-      .closing__media {
+      .fees__requirements {
         flex: 1 1 0;
         width: auto;
         min-width: 0;
@@ -2289,12 +2293,16 @@
       }
 
       .closing {
+        padding-inline: 24px;
+      }
+
+      .closing__band {
         flex-direction: column;
       }
 
-      .closing__intro,
-      .closing__media {
-        width: 100%;
+      .closing__panel--advisor {
+        border-left: 0;
+        border-top: 1px solid var(--color-stroke-highlight);
       }
 
       /* stacking context: cards MUST keep flex-basis auto in a column, or
@@ -2956,29 +2964,33 @@
       </div>
 
       <section class="closing" aria-labelledby="admissions-heading">
-        <div class="closing__intro reveal">
-          <h2 id="admissions-heading" class="closing__heading">Your global career can start here</h2>
-          <p class="closing__lede">If the course fits your plans, register your interest and the admissions team will guide you from there. <span class="pending">Admissions for the founding cohort open ahead of the September 2028 intake.</span></p>
-          <div class="closing__cta-row">
-            <a class="cta" href="#">
-              <span class="cta__label">Register your interest</span>
-              <span class="cta__icon" aria-hidden="true">
-                <img src="home-assets/Imagery/Icons/arrow-right.svg" alt="" width="24" height="24">
-              </span>
-            </a>
-          </div>
+        <div class="closing__media" aria-hidden="true">
+          <img class="closing__photo" src="assets/img/how-to-apply-nudge.webp" alt="" loading="lazy">
         </div>
-        <div class="closing__media reveal">
-          <img class="closing__photo" src="assets/img/how-to-apply-nudge.webp" alt="" width="1140" height="620" loading="lazy">
-          <div class="advisor-card">
-            <h3 class="advisor-card__title">Talk to a course advisor</h3>
-            <p class="advisor-card__desc">Our advisors can walk you through the modules, enrolment, and the campus.</p>
-            <a class="course-modules__cta" href="#">
-              <span>Speak to an advisor</span>
-              <span class="course-modules__cta-icon" aria-hidden="true">
-                <img src="home-assets/Imagery/Icons/arrow-right-small-dark.svg" alt="" width="18" height="15">
-              </span>
-            </a>
+        <div class="closing__band reveal">
+          <div class="closing__panel closing__panel--main">
+            <h2 id="admissions-heading" class="closing__heading">Start the conversation</h2>
+            <p class="closing__lede">If the course fits your plans, register your interest and the admissions team will guide you from there.</p>
+            <div class="closing__cta-row">
+              <a class="cta cta--blue" href="#">
+                <span class="cta__label">How to apply</span>
+                <span class="cta__icon" aria-hidden="true">
+                  <img src="home-assets/Imagery/Icons/arrow-right.svg" alt="" width="24" height="24">
+                </span>
+              </a>
+            </div>
+          </div>
+          <div class="closing__panel closing__panel--advisor">
+            <h3 class="closing__heading">Not ready to apply yet?</h3>
+            <p class="closing__lede">Our friendly course advisors can help with everything you need to know about the course, including an outline of modules, key information about enrolment, and our campus.</p>
+            <div class="closing__advisor-cta-row">
+              <a class="course-modules__cta" href="#">
+                <span>Speak to an advisor</span>
+                <span class="course-modules__cta-icon" aria-hidden="true">
+                  <img src="home-assets/Imagery/Icons/arrow-right-small-dark.svg" alt="" width="18" height="15">
+                </span>
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -3075,7 +3087,7 @@
         <p class="site-footer__disclaimer">Newcastle University India operates under the University Grants Commission framework governing campuses of foreign universities in India. Degrees are awarded by Newcastle University, United Kingdom.</p>
       </div>
       <a class="site-footer__cta" href="#">
-        <span>Register your interest</span>
+        <span>Register for 2028 admissions updates</span>
         <span class="site-footer__cta-icon" aria-hidden="true">
           <img src="home-assets/Imagery/Icons/arrow-right-cta.svg" alt="" width="24" height="24">
         </span>
