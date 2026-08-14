@@ -221,6 +221,10 @@ Ajith asked about the pathway ("Expand your world...") column ratio: the image c
 
 Ajith saw the homepage render correctly in Safari but with old styling in Chrome (oversized "Tackle" heading wrapping, gateway caption misplaced). Fresh-Chromium test against the live site rendered correctly, proving no engine difference: Hostinger serves assets with cache-control: public, max-age=604800, so Ajith's Chrome had pinned a week-old style.css while fetching fresh HTML around it. Fix: the ncl .htaccess now sets Cache-Control: no-cache for html/css/js (etag revalidation = cheap 304s; images keep the long cache). Verified live on both file types; the agency root is untouched (rule scoped to /ncl). One hard refresh clears any browser still holding the old copy; after that, staleness cannot recur.
 
+### Update, 14 Aug: Malaysia campus card recropped
+
+Ajith: the brick building with the crest ran off the right edge of the ncl-global Malaysia card. Measured the source (1400x732): the brick facade occupies x=874-1210 (centre 1042), while the default 50% crop window at the 483px card ends at x~1138 - so the building was genuinely clipped. Now `object-position: 100% center` (inline, per the homepage per-image crop convention): the building is fully in frame at every width, its centre sitting at 59% (1728), 53% (1512), 51% (1440), 43% (1280). Known limit: at stacked widths (<=1100) the card becomes wide and short (1019x404), so cover crops vertically rather than horizontally and horizontal object-position has no effect - the building sits at ~74% there. Fixing that would need a re-baked asset or an art-directed source; not done, since the desktop 3-across row is where the issue was seen. Homepage sweep green (only the two documented pre-existing small-width image symptoms). Deployed.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").
