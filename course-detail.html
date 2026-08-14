@@ -1,0 +1,2323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>International Business Management | Newcastle University India</title>
+  <style>
+    /* ==========================================================================
+       Brand webfonts — same self-hosted files as the course page and homepage.
+       This page lives at the repo root, so paths have no ../ prefix.
+       ========================================================================== */
+    @font-face{
+      font-family:'Derailed';
+      src: url('assets/fonts/derailed-bold.woff2') format('woff2'),
+           url('assets/fonts/derailed-bold.woff') format('woff');
+      font-weight:700; font-style:normal; font-display:swap;
+    }
+    @font-face{
+      font-family:'Helvetica Neue';
+      src: url('assets/fonts/helveticaneue-light.woff2') format('woff2');
+      font-weight:300; font-style:normal; font-display:swap;
+    }
+    @font-face{
+      font-family:'Helvetica Neue';
+      src: url('assets/fonts/helveticaneue-roman.woff2') format('woff2');
+      font-weight:400; font-style:normal; font-display:swap;
+    }
+    @font-face{
+      font-family:'Helvetica Neue';
+      src: url('assets/fonts/helveticaneue-medium.woff2') format('woff2');
+      font-weight:500; font-style:normal; font-display:swap;
+    }
+    @font-face{
+      font-family:'Helvetica Neue';
+      src: url('assets/fonts/helveticaneue-bold.woff2') format('woff2');
+      font-weight:700; font-style:normal; font-display:swap;
+    }
+
+    /* ==========================================================================
+       Tokens — copied from style.css so this page matches index.html exactly.
+       ========================================================================== */
+    :root {
+      /* Colour */
+      --colour-background: #fbfbfb;
+      --primary-cta: #fdc72f;
+      --color-text-body: #474747;
+      --text-body-colour: #3e3e3e;
+      --colour-text-accentbkgnd: #2a2a2a;
+      --color-stroke-highlight: #bababa;
+      --text-disabled: #808080;
+      --section-visualbreaker: #f2f2f2;
+      --tint-lightblue-2: #cee8f7;
+      --accents-blue: #8ed9f8;
+      --primary-midblue-heading: #0173bc;
+      --secondary-richblue-background: #013a67;
+
+      /* Typography */
+      --font-heading: 'Derailed', Georgia, 'Times New Roman', serif;
+      --font-body: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+
+      --text-heading-size: 52px;
+      --text-heading-line-height: 56px;
+      --text-heading-letter-spacing: -1.24px;
+      --text-heading-weight: 700;
+
+      --text-heading2-size: 48px;
+      --text-heading2-line-height: 52px;
+      --text-heading2-letter-spacing: -1.24px;
+
+      --text-subheading-size: 28px;
+      --text-subheading-line-height: 32px;
+      --text-subheading-letter-spacing: -0.4px;
+
+      --text-body-size: 20px;
+      --text-body-line-height: 26px;
+      --text-body-letter-spacing: -0.08px;
+      --text-body-weight: 400;
+
+      --text-body-bold-weight: 700;
+
+      --text-cta-size: 20px;
+      --text-cta-line-height: 24px;
+      --text-cta-letter-spacing: -0.2px;
+      --text-cta-weight: 500;
+
+      /* Layout — fixed single-frame canvas per Figma (1728x1024, 80px side margins) */
+      --frame-width: 1728px;
+      --section-padding: 80px;
+    }
+
+    /* ==========================================================================
+       Reset
+       ========================================================================== */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--colour-background);
+    }
+
+    img {
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* ==========================================================================
+       Page frame — fixed 1728px canvas, centered
+       ========================================================================== */
+    .page-frame {
+      position: relative;
+      width: var(--frame-width);
+      margin-inline: auto;
+    }
+
+    /* ==========================================================================
+       Site header / primary nav — identical to index.html
+       ========================================================================== */
+    .site-header {
+      position: relative;
+      width: 100%;
+      z-index: 10;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      background: #051435;
+      backdrop-filter: blur(2px);
+      padding-inline: var(--section-padding);
+      padding-block: 12px;
+    }
+
+    .nav__brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .nav__brand {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 2px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .nav__prototype-badge {
+      display: flex;
+      align-items: flex-end;
+      align-self: stretch;
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 12px;
+      line-height: 12px;
+      color: #fff;
+      white-space: nowrap;
+    }
+
+    .nav__logo {
+      position: relative;
+      display: block;
+      width: 132px;
+      isolation: isolate;
+    }
+
+    .nav__crest {
+      position: absolute;
+      inset-block-start: 0;
+      inset-inline-start: 0;
+      width: 100%;
+      height: auto;
+      z-index: -1;
+    }
+
+    .nav__wordmark {
+      width: 100%;
+      height: auto;
+    }
+
+    .nav__campus {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 18px;
+      color: var(--colour-background);
+      white-space: nowrap;
+    }
+
+    .nav__links {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0;
+      padding: 4px;
+      border-radius: 12px;
+      list-style: none;
+    }
+
+    .nav__actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 4px;
+      border-radius: 12px;
+    }
+
+    .nav__link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 22px;
+      letter-spacing: -0.2px;
+      color: var(--colour-background);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav__chevron {
+      width: 11px;
+      height: 6px;
+    }
+
+    .nav__search {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: none;
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 16px;
+      color: var(--colour-background);
+      opacity: 0.8;
+      cursor: pointer;
+    }
+
+    /* ==========================================================================
+       CTA — every CTA on the site pairs a label with a sliding arrow icon.
+       ========================================================================== */
+    .cta {
+      --cta-shift: 4px;
+      --cta-background: #fdc82f;
+
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-shrink: 0;
+      height: 48px;
+      padding-inline: 12px;
+      border: 1px solid var(--cta-background);
+      border-radius: 4px;
+      background: var(--cta-background);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .cta__label {
+      font-family: var(--font-body);
+      font-weight: var(--text-cta-weight);
+      font-size: var(--text-cta-size);
+      line-height: var(--text-cta-line-height);
+      letter-spacing: var(--text-cta-letter-spacing);
+      color: var(--color-text-body);
+    }
+
+    .cta__icon {
+      display: flex;
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .cta:hover .cta__icon,
+    .cta:focus-visible .cta__icon {
+      transform: translateX(var(--cta-shift));
+    }
+
+    .cta:focus-visible {
+      outline: 2px solid var(--color-text-body);
+      outline-offset: 2px;
+    }
+
+    /* ==========================================================================
+       Course hero — pixel-matched to Figma "Hero and accreditions"
+       (node 2045:7749, file iXRv5ksmkA8LzVfu50NKQk)
+       ========================================================================== */
+    .course-hero {
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-end;
+      overflow: hidden;
+      width: 100%;
+      height: 559px;
+      background: #051435;
+    }
+
+    .course-hero__media {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+    }
+
+    .course-hero__image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 56%;
+    }
+
+    .course-hero__scrim {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(270deg, rgba(102, 102, 102, 0.6) 0%, rgba(5, 20, 53, 0.6) 47.115%, rgba(5, 20, 53, 0.6) 55.769%, rgba(5, 20, 53, 0.6) 66.827%, rgba(5, 20, 53, 0.6) 77.885%, rgba(5, 20, 53, 0.6) 90.865%, rgba(5, 20, 53, 0.6) 100%);
+    }
+
+    .course-hero__panel {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      padding: 24px 180px;
+      background: rgba(5, 20, 53, 0.8);
+    }
+
+    .course-hero__inner {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 40px;
+    }
+
+    .course-hero__title-block {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 2px;
+      padding-inline: 24px;
+      border-left: 8px solid #da1934;
+    }
+
+    .course-hero__kicker {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--colour-background);
+    }
+
+    .course-hero__title {
+      margin: 0;
+      width: 856px;
+      font-family: var(--font-heading);
+      font-weight: var(--text-heading-weight);
+      font-size: var(--text-heading-size);
+      line-height: var(--text-heading-line-height);
+      letter-spacing: var(--text-heading-letter-spacing);
+      color: var(--colour-background);
+    }
+
+    .course-hero__facts {
+      display: flex;
+      align-items: flex-end;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .course-hero__facts-item {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 12px;
+      align-self: stretch;
+      padding: 4px 12px;
+      border-left: 1px solid var(--color-stroke-highlight);
+    }
+
+    .course-hero__facts-label {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 16px;
+      line-height: normal;
+      color: var(--colour-background);
+    }
+
+    .course-hero__facts-value {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--colour-background);
+    }
+
+    .course-hero__facts-sub {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 16px;
+      line-height: normal;
+      color: var(--colour-background);
+    }
+
+    /* ==========================================================================
+       Sticky tab bar — pixel-matched to Figma "sticky tab bar"
+       (node 2045:7788, file iXRv5ksmkA8LzVfu50NKQk)
+       ========================================================================== */
+    .course-tabs {
+      position: sticky;
+      top: 0;
+      z-index: 9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 24px 12px;
+      background: #051435;
+    }
+
+    .course-tabs__row {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      width: 1364px;
+      max-width: 100%;
+    }
+
+    .course-tabs__list {
+      display: flex;
+      align-items: center;
+      flex: 1 0 0;
+      min-width: 0;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .course-tabs__link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-bottom: 4px solid transparent;
+      border-radius: 4px 4px 0 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: #ffffff;
+      opacity: 0.72;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: opacity 0.2s ease;
+    }
+
+    .course-tabs__link:hover,
+    .course-tabs__link:focus-visible {
+      opacity: 1;
+    }
+
+    .course-tabs__link--active {
+      border-bottom-color: var(--tint-lightblue-2);
+      font-weight: var(--text-body-bold-weight);
+      line-height: 24px;
+      color: #fbfbfb;
+      opacity: 1;
+    }
+
+    /* ==========================================================================
+       Course modules — pixel-matched to Figma "What NCL Course teaches / accordian"
+       (node 2045:7829, file iXRv5ksmkA8LzVfu50NKQk)
+       ========================================================================== */
+    .course-modules {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 40px;
+      width: 100%;
+      padding: var(--section-padding);
+      border-top: 1px solid var(--color-stroke-highlight);
+      background: var(--colour-background);
+    }
+
+    .course-modules__intro {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      width: 100%;
+    }
+
+    .course-modules__heading {
+      margin: 0;
+      width: 800px;
+      max-width: 100%;
+      font-family: var(--font-heading);
+      font-weight: var(--text-heading-weight);
+      font-size: var(--text-subheading-size);
+      line-height: var(--text-subheading-line-height);
+      letter-spacing: var(--text-subheading-letter-spacing);
+      color: #000000;
+    }
+
+    .course-modules__intro-body {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      width: 800px;
+      max-width: 100%;
+      color: var(--text-body-colour);
+    }
+
+    .course-modules__lede {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+    }
+
+    .course-modules__skills {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .course-modules__skills-title {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-cta-weight);
+      font-size: var(--text-cta-size);
+      line-height: 24px;
+      letter-spacing: var(--text-cta-letter-spacing);
+    }
+
+    .course-modules__row {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      width: 100%;
+    }
+
+    .course-modules__study-card,
+    .course-modules__focus-card {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      height: 684px;
+      padding: 40px;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .course-modules__study-card {
+      flex-shrink: 0;
+      width: 800px;
+      max-width: 100%;
+      background: var(--tint-lightblue-2);
+    }
+
+    .course-modules__focus-card {
+      flex: 1 0 0;
+      min-width: 0;
+      justify-content: space-between;
+      background: var(--secondary-richblue-background);
+    }
+
+    .course-modules__card-context {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .course-modules__card-heading {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-weight: var(--text-heading-weight);
+      font-size: var(--text-subheading-size);
+      line-height: var(--text-subheading-line-height);
+      letter-spacing: var(--text-subheading-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .course-modules__card-heading--light {
+      color: var(--colour-background);
+    }
+
+    .course-modules__card-desc {
+      margin: 0;
+      width: 720px;
+      max-width: 100%;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .course-modules__card-desc--light {
+      color: var(--colour-background);
+    }
+
+    .course-modules__accordion {
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 auto;
+      gap: 16px;
+      margin: 0;
+      padding: 0;
+      padding-right: 4px;
+      list-style: none;
+      width: 720px;
+      max-width: 100%;
+      min-height: 0;
+      overflow-y: auto;
+    }
+
+    .mod-card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      flex-shrink: 0;
+      width: 100%;
+      padding: 12px;
+      border-top: 1px solid var(--colour-text-accentbkgnd);
+      background: var(--tint-lightblue-2);
+      cursor: default;
+      outline: none;
+    }
+
+    .mod-card__row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .mod-card__title {
+      font-family: var(--font-body);
+      font-weight: var(--text-cta-weight);
+      font-size: var(--text-cta-size);
+      line-height: 24px;
+      letter-spacing: var(--text-cta-letter-spacing);
+      color: var(--colour-text-accentbkgnd);
+    }
+
+    .mod-card__icon {
+      display: flex;
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      color: var(--colour-text-accentbkgnd);
+    }
+
+    .mod-card:hover .mod-card__icon,
+    .mod-card:focus-within .mod-card__icon,
+    .mod-card:focus-visible .mod-card__icon {
+      display: none;
+    }
+
+    .mod-card__desc {
+      display: none;
+      margin: 12px 0 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--colour-text-accentbkgnd);
+    }
+
+    .mod-card:hover .mod-card__desc,
+    .mod-card:focus-within .mod-card__desc,
+    .mod-card:focus-visible .mod-card__desc {
+      display: block;
+    }
+
+    .course-modules__focus-list {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      width: 100%;
+    }
+
+    .course-modules__focus-list li {
+      flex-shrink: 0;
+      padding: 4px 0 12px;
+      border-top: 1px solid var(--color-stroke-highlight);
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--colour-background);
+    }
+
+    .course-modules__footer {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .course-modules__practice {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 800px;
+      max-width: 100%;
+      color: var(--text-body-colour);
+    }
+
+    .course-modules__practice-title {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-cta-weight);
+      font-size: var(--text-cta-size);
+      line-height: 24px;
+      letter-spacing: var(--text-cta-letter-spacing);
+    }
+
+    .course-modules__cta-row {
+      padding-top: 12px;
+      border-top: 1px solid var(--color-stroke-highlight);
+      width: 800px;
+      max-width: 100%;
+    }
+
+    .course-modules__cta {
+      --cta-shift: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      height: 48px;
+      padding-block: 12px;
+      text-decoration: none;
+      font-family: var(--font-body);
+      font-weight: var(--text-cta-weight);
+      font-size: var(--text-cta-size);
+      line-height: var(--text-cta-line-height);
+      letter-spacing: var(--text-cta-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .course-modules__cta-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      transition: transform 0.2s ease;
+    }
+
+    .course-modules__cta:hover .course-modules__cta-icon,
+    .course-modules__cta:focus-visible .course-modules__cta-icon {
+      transform: translateX(var(--cta-shift));
+    }
+
+    /* ==========================================================================
+       Immersions — pixel-matched to Figma "Career pathways/freeform"
+       (node 2045:7872, file iXRv5ksmkA8LzVfu50NKQk)
+       ========================================================================== */
+    .immersions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      width: 100%;
+      padding: var(--section-padding);
+      border-top: 1px solid var(--color-stroke-highlight);
+      background: var(--colour-background);
+    }
+
+    .immersions__intro {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .immersions__intro-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .immersions__heading {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-weight: var(--text-heading-weight);
+      font-size: var(--text-subheading-size);
+      line-height: var(--text-subheading-line-height);
+      letter-spacing: var(--text-subheading-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .immersions__row {
+      display: flex;
+      align-items: flex-start;
+      gap: 40px;
+      width: 100%;
+    }
+
+    .immersions__lede-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .immersions__lede {
+      margin: 0;
+      width: 424px;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .immersions__why-col {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      width: 620px;
+    }
+
+    .immersions__why-block {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: flex-start;
+      width: 535px;
+      max-width: 100%;
+    }
+
+    .immersions__why-title {
+      margin: 0;
+      width: 100%;
+      font-family: var(--font-body);
+      font-weight: var(--text-cta-weight);
+      font-size: var(--text-cta-size);
+      line-height: 24px;
+      letter-spacing: var(--text-cta-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .immersions__why-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      width: 100%;
+    }
+
+    .immersions__why-list li {
+      padding: 2px 0 4px;
+      border-top: 1px solid var(--color-stroke-highlight);
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .immersions__cta-row {
+      border-top: 1px solid var(--color-stroke-highlight);
+      width: 535px;
+      max-width: 100%;
+    }
+
+    .immersions__cards {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      width: 100%;
+      padding-bottom: 12px;
+    }
+
+    .immersion-card {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      width: 508px;
+      max-width: 100%;
+      height: 608px;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .immersion-card--light {
+      background: var(--tint-lightblue-2);
+    }
+
+    .immersion-card--dark {
+      background: var(--secondary-richblue-background);
+    }
+
+    .immersion-card__text {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      gap: 10px;
+      padding: 12px;
+    }
+
+    .immersion-card__title {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-weight: var(--text-heading-weight);
+      font-size: var(--text-subheading-size);
+      line-height: var(--text-subheading-line-height);
+      letter-spacing: var(--text-subheading-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .immersion-card--dark .immersion-card__title {
+      color: var(--colour-background);
+    }
+
+    .immersion-card__desc {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .immersion-card--dark .immersion-card__desc {
+      color: var(--colour-background);
+    }
+
+    .immersion-card__media {
+      flex: 1 1 auto;
+      min-height: 0;
+      padding-left: 12px;
+    }
+
+    .immersion-card__image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* ==========================================================================
+       Accreditations — pixel-matched to Figma "accreditations"
+       (node 1576:2897, file iXRv5ksmkA8LzVfu50NKQk)
+       ========================================================================== */
+    .accreditations {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      width: 100%;
+      padding-block: var(--section-padding);
+      border-top: 1px solid var(--color-stroke-highlight);
+      background: var(--colour-background);
+    }
+
+    .accreditations__intro {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      padding-inline: var(--section-padding);
+    }
+
+    .accreditations__intro-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .accreditations__heading {
+      margin: 0;
+      width: 800px;
+      max-width: 100%;
+      font-family: var(--font-heading);
+      font-weight: var(--text-heading-weight);
+      font-size: var(--text-subheading-size);
+      line-height: var(--text-subheading-line-height);
+      letter-spacing: var(--text-subheading-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .accreditations__lede {
+      margin: 0;
+      width: 800px;
+      max-width: 100%;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .accreditations__bar {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      width: 100%;
+      padding-inline: var(--section-padding);
+      background: var(--section-visualbreaker);
+    }
+
+    .accreditations__bar-info {
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 0;
+      gap: 12px;
+      padding-block: 12px;
+    }
+
+    .accreditations__bar-kicker {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 16px;
+      line-height: normal;
+      color: var(--text-body-colour);
+    }
+
+    .accreditations__bar-title {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-cta-weight);
+      font-size: var(--text-cta-size);
+      line-height: 24px;
+      letter-spacing: var(--text-cta-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .accreditations__bar-desc {
+      margin: 0;
+      width: 620px;
+      max-width: 100%;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .accreditations__bar-logos {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-shrink: 0;
+      padding-left: 12px;
+      border-left: 1px solid var(--color-stroke-highlight);
+    }
+
+    .accreditation-logo {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 12px;
+      width: 280px;
+      padding: 12px;
+    }
+
+    .accreditation-logo__image {
+      height: 64px;
+      width: auto;
+      object-fit: contain;
+      object-position: left;
+    }
+
+    .accreditation-logo__desc {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .career-pathways-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      padding-inline: var(--section-padding);
+    }
+
+    .career-pathways {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      width: 100%;
+      padding: 40px var(--section-padding);
+      background: var(--tint-lightblue-2);
+    }
+
+    .career-pathways__intro {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .career-pathways__heading {
+      margin: 0;
+      width: 800px;
+      max-width: 100%;
+      font-family: var(--font-heading);
+      font-weight: var(--text-heading-weight);
+      font-size: var(--text-subheading-size);
+      line-height: var(--text-subheading-line-height);
+      letter-spacing: var(--text-subheading-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .career-pathways__lede {
+      margin: 0;
+      width: 800px;
+      max-width: 100%;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .career-icons {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .career-icon {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .career-icon__badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 80px;
+      height: 80px;
+      border-radius: 50px;
+      background: rgba(206, 232, 247, 0.2);
+    }
+
+    .career-icon__glyph {
+      width: 48px;
+      height: 48px;
+    }
+
+    .career-icon__text {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .career-icon__title {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-cta-weight);
+      font-size: var(--text-cta-size);
+      line-height: 24px;
+      letter-spacing: var(--text-cta-letter-spacing);
+      color: var(--secondary-richblue-background);
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .career-icon__subtitle {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--secondary-richblue-background);
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .career-pathways__trust {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      width: 100%;
+      padding-block: 24px;
+    }
+
+    .career-pathways__trust-label {
+      margin: 0;
+      width: 100%;
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 16px;
+      line-height: normal;
+      color: var(--text-body-colour);
+      text-align: center;
+    }
+
+    .career-pathways__trust-logos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .trust-logo-cell {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 196px;
+      height: 60px;
+      border: 0.4px solid var(--color-stroke-highlight);
+    }
+
+    .trust-logo-cell__image {
+      max-width: 138px;
+      max-height: 50px;
+      object-fit: contain;
+    }
+
+    .career-support {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .career-support__inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      padding-inline: var(--section-padding);
+    }
+
+    .career-support__title {
+      margin: 0;
+      width: 800px;
+      max-width: 100%;
+      font-family: var(--font-body);
+      font-weight: var(--text-cta-weight);
+      font-size: var(--text-cta-size);
+      line-height: 24px;
+      letter-spacing: var(--text-cta-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .career-support__desc {
+      margin: 0;
+      width: 800px;
+      max-width: 100%;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .career-support__cta-row {
+      border-top: 1px solid var(--color-stroke-highlight);
+      width: 800px;
+      max-width: 100%;
+    }
+
+    /* ==========================================================================
+       Course benefits — pixel-matched to Figma "course benefits"
+       (node 1653:3884, file iXRv5ksmkA8LzVfu50NKQk)
+       ========================================================================== */
+    .course-benefits {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      width: 100%;
+      padding: var(--section-padding);
+      background: var(--section-visualbreaker);
+    }
+
+    .course-benefits__intro {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      width: 800px;
+      max-width: 100%;
+    }
+
+    .course-benefits__heading {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-weight: var(--text-heading-weight);
+      font-size: var(--text-subheading-size);
+      line-height: var(--text-subheading-line-height);
+      letter-spacing: var(--text-subheading-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .course-benefits__lede {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .course-benefits__grid {
+      display: grid;
+      grid-template-columns: repeat(3, auto);
+      gap: 12px;
+      max-width: 100%;
+    }
+
+    .benefit-card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      width: 424px;
+      max-width: 100%;
+      padding: 12px;
+      border: 1px solid var(--color-stroke-highlight);
+      border-radius: 4px;
+    }
+
+    .benefit-card__icon-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 80px;
+      height: 80px;
+      border-radius: 50px;
+      background: var(--tint-lightblue-2);
+      opacity: 0.8;
+    }
+
+    .benefit-card__icon {
+      width: 40px;
+      height: 40px;
+    }
+
+    .benefit-card__desc {
+      margin: 0;
+      width: 400px;
+      max-width: 100%;
+      font-family: var(--font-body);
+      font-weight: var(--text-cta-weight);
+      font-size: var(--text-cta-size);
+      line-height: 24px;
+      letter-spacing: var(--text-cta-letter-spacing);
+      color: var(--secondary-richblue-background);
+    }
+
+    /* ==========================================================================
+       Who this course is for — pixel-matched to Figma "course benefits"
+       (node 1706:4441, file iXRv5ksmkA8LzVfu50NKQk)
+       ========================================================================== */
+    .who-for {
+      display: flex;
+      gap: 40px;
+      align-items: flex-start;
+      justify-content: center;
+      width: 100%;
+      padding: var(--section-padding);
+      background: var(--colour-background);
+    }
+
+    .who-for__intro {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      width: 620px;
+      max-width: 100%;
+      flex-shrink: 0;
+    }
+
+    .who-for__heading {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-weight: var(--text-heading-weight);
+      font-size: var(--text-subheading-size);
+      line-height: var(--text-subheading-line-height);
+      letter-spacing: var(--text-subheading-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .who-for__lede {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .who-for__requirements {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      width: 620px;
+      max-width: 100%;
+      flex-shrink: 0;
+    }
+
+    .who-for__kicker {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 16px;
+      line-height: normal;
+      color: var(--colour-text-accentbkgnd);
+    }
+
+    .requirement-table {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .requirement-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-block: 4px;
+      border-top: 1px solid var(--color-stroke-highlight);
+    }
+
+    .requirement-row:last-child {
+      border-bottom: 1px solid var(--color-stroke-highlight);
+    }
+
+    .requirement-row__label {
+      margin: 0;
+      flex: 1 0 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--text-body-colour);
+    }
+
+    .requirement-row__value {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 24px;
+      color: var(--text-body-colour);
+      white-space: nowrap;
+    }
+
+    .who-for__cta-row {
+      width: 400px;
+      max-width: 100%;
+    }
+
+    /* ==========================================================================
+       Fees and funding — pixel-matched to Figma "course beneifts"
+       (node 1870:4882, file iXRv5ksmkA8LzVfu50NKQk)
+       ========================================================================== */
+    .fees-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      padding-inline: var(--section-padding);
+    }
+
+    .fees {
+      display: flex;
+      gap: 40px;
+      align-items: flex-start;
+      justify-content: center;
+      width: 100%;
+      padding-block: var(--section-padding);
+      background: var(--secondary-richblue-background);
+    }
+
+    .fees__intro {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      width: 620px;
+      max-width: 100%;
+      flex-shrink: 0;
+    }
+
+    .fees__heading {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-weight: var(--text-heading-weight);
+      font-size: var(--text-subheading-size);
+      line-height: var(--text-subheading-line-height);
+      letter-spacing: var(--text-subheading-letter-spacing);
+      color: var(--colour-background);
+    }
+
+    .fees__lede {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--colour-background);
+    }
+
+    .fees__requirements {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 40px;
+      flex-shrink: 0;
+    }
+
+    .fees__block {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .fees__block--tight {
+      gap: 12px;
+    }
+
+    .fees__kicker {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 16px;
+      line-height: normal;
+      color: var(--colour-background);
+    }
+
+    .fees-table {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 547px;
+      max-width: 100%;
+    }
+
+    .fees-table__header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .fees-table__header span {
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 16px;
+      line-height: normal;
+      color: var(--colour-background);
+    }
+
+    .fees-table__header span:first-child {
+      width: 302px;
+    }
+
+    .fees-table__rows {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .fees-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-block: 4px;
+      border-top: 1px solid var(--color-stroke-highlight);
+    }
+
+    .fees-row:last-child {
+      border-bottom: 1px solid var(--color-stroke-highlight);
+    }
+
+    .fees-row__label {
+      margin: 0;
+      width: 302px;
+      flex-shrink: 0;
+      font-family: var(--font-body);
+      font-weight: var(--text-body-weight);
+      font-size: var(--text-body-size);
+      line-height: var(--text-body-line-height);
+      letter-spacing: var(--text-body-letter-spacing);
+      color: var(--colour-background);
+    }
+
+    .fees-row__value {
+      margin: 0;
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 24px;
+      color: var(--colour-background);
+      white-space: nowrap;
+    }
+
+    .fees-tags {
+      display: flex;
+      align-items: center;
+      width: 547px;
+      max-width: 100%;
+    }
+
+    .fees-tags span {
+      padding: 4px 12px;
+      border-left: 1px solid var(--color-stroke-highlight);
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 16px;
+      line-height: normal;
+      color: var(--colour-background);
+      white-space: nowrap;
+    }
+
+    .fees__cta-row {
+      width: 620px;
+      max-width: 100%;
+    }
+
+    .fees__cta {
+      --cta-shift: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      height: 48px;
+      padding-block: 12px;
+      text-decoration: none;
+      font-family: var(--font-body);
+      font-weight: var(--text-cta-weight);
+      font-size: var(--text-cta-size);
+      line-height: var(--text-cta-line-height);
+      letter-spacing: var(--text-cta-letter-spacing);
+      color: var(--colour-background);
+    }
+
+    .fees__cta-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      transition: transform 0.2s ease;
+    }
+
+    .fees__cta:hover .fees__cta-icon,
+    .fees__cta:focus-visible .fees__cta-icon {
+      transform: translateX(var(--cta-shift));
+    }
+
+    /* ==========================================================================
+       Motion — identical to index.html
+       ========================================================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+      transition-delay: var(--reveal-delay, 0s);
+      will-change: opacity, transform;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-group > :nth-child(2) {
+      --reveal-delay: 0.08s;
+    }
+
+    .reveal-group > :nth-child(3) {
+      --reveal-delay: 0.16s;
+    }
+
+    .reveal-group > :nth-child(4) {
+      --reveal-delay: 0.24s;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-frame">
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <div class="nav__brand-group">
+          <a class="nav__brand" href="/">
+            <span class="nav__logo">
+              <svg class="nav__crest" viewBox="0 0 132 37.4473" width="132" height="36" aria-hidden="true" focusable="false">
+                <rect width="27.1127" height="11.9008" x="0.464844" y="0.446289" fill="#E31818"/>
+                <path d="M14.1761 31.2397L16.2677 30.4959L19.4437 28.3389L22.2325 25.438L24.2465 22.9835L26.2606 19.8595L27.8874 16.438V13.3141V12.9422H0.464844V15.2479L1.16203 18.1488L4.576 23.6529L6.81696 25.9587L10.5353 29.0083L12.3944 30.4959L14.1761 31.2397Z" fill="#003A65"/>
+              </svg>
+              <img class="nav__wordmark" src="home-assets/Imagery/Logo/newcastle-university-logo-white.png" alt="Newcastle University" width="132" height="37">
+            </span>
+            <span class="nav__campus">India campus</span>
+          </a>
+          <span class="nav__prototype-badge">Prototype</span>
+        </div>
+
+        <ul class="nav__links">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li>
+            <a class="nav__link nav__link--has-menu" href="#">About Us
+              <img class="nav__chevron" src="home-assets/Imagery/Icons/chevron-down.svg" alt="" width="11" height="6">
+            </a>
+          </li>
+          <li>
+            <a class="nav__link nav__link--has-menu" href="#">Courses
+              <img class="nav__chevron" src="home-assets/Imagery/Icons/chevron-down.svg" alt="" width="11" height="6">
+            </a>
+          </li>
+          <li>
+            <a class="nav__link nav__link--has-menu" href="#">Admissions
+              <img class="nav__chevron" src="home-assets/Imagery/Icons/chevron-down.svg" alt="" width="11" height="6">
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav__actions">
+          <button class="nav__search" type="button">
+            <span>Search</span>
+            <img src="home-assets/Imagery/Icons/magnifying-glass.svg" alt="" width="16" height="16">
+          </button>
+          <a class="nav__link" href="#">Contact us</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="course-hero" aria-labelledby="course-hero-title">
+        <div class="course-hero__media">
+          <img
+            class="course-hero__image"
+            src="home-assets/Imagery/Homepage%20immagery/course-hero-international-business-management.jpg"
+            alt="Students shaking hands over a table during a business meeting"
+            width="1726"
+            height="996"
+            loading="eager"
+            fetchpriority="high"
+          >
+        </div>
+        <div class="course-hero__scrim"></div>
+
+        <div class="course-hero__panel">
+          <div class="course-hero__inner">
+            <div class="course-hero__title-block">
+              <p class="course-hero__kicker">BSc Honours in</p>
+              <h1 id="course-hero-title" class="course-hero__title">International Business Management</h1>
+            </div>
+
+            <ul class="course-hero__facts">
+              <li class="course-hero__facts-item">
+                <p class="course-hero__facts-label">Duration</p>
+                <p class="course-hero__facts-value">3-4 years</p>
+                <p class="course-hero__facts-sub">Including 1 year industry placement</p>
+              </li>
+              <li class="course-hero__facts-item">
+                <p class="course-hero__facts-label">Award</p>
+                <p class="course-hero__facts-sub">School of Business</p>
+                <p class="course-hero__facts-value">Newcastle University UK</p>
+              </li>
+              <li class="course-hero__facts-item">
+                <p class="course-hero__facts-label">Format</p>
+                <p class="course-hero__facts-value">Full-time</p>
+              </li>
+              <li class="course-hero__facts-item">
+                <p class="course-hero__facts-label">Campus</p>
+                <p class="course-hero__facts-value">Hyderabad, India</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <nav class="course-tabs" aria-label="Course page sections">
+        <div class="course-tabs__row">
+          <ul class="course-tabs__list">
+            <li><a class="course-tabs__link course-tabs__link--active" href="#">Overview</a></li>
+            <li><a class="course-tabs__link" href="#structure-heading">Course modules</a></li>
+            <li><a class="course-tabs__link" href="#immersions-heading">Immersions</a></li>
+            <li><a class="course-tabs__link" href="#careers-heading">Careers</a></li>
+            <li><a class="course-tabs__link" href="#entry-requirements-heading">Entry requirements</a></li>
+            <li><a class="course-tabs__link" href="#fees-heading">Fees and funding</a></li>
+            <li><a class="course-tabs__link" href="#">Admissions</a></li>
+          </ul>
+          <a class="cta" href="#">
+            <span class="cta__label">Register your interest</span>
+            <span class="cta__icon" aria-hidden="true">
+              <img src="home-assets/Imagery/Icons/arrow-right.svg" alt="" width="24" height="24">
+            </span>
+          </a>
+        </div>
+      </nav>
+
+      <section class="course-modules" aria-labelledby="structure-heading">
+        <div class="course-modules__intro reveal">
+          <h2 id="structure-heading" class="course-modules__heading">Business degree built for your global career, from India</h2>
+          <div class="course-modules__intro-body">
+            <p class="course-modules__lede">This degree prepares you for the world of international business: the skills to operate across borders, and the judgement to lead there. You graduate fluent in global business.</p>
+            <div class="course-modules__skills">
+              <p class="course-modules__skills-title">Skills you&rsquo;ll build</p>
+              <p class="course-modules__lede">The International Business Management degree is shaped by how global business is practised, so you learn to think and work across markets from day one. You take on structured client projects: diagnosing business problems, researching markets, building recommendations, and presenting your thinking.</p>
+              <p class="course-modules__lede">This is how you develop business judgement, critical thinking, commercial awareness, and cross-cultural skills, for a strong start to your career.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-modules__row reveal">
+          <div class="course-modules__study-card">
+            <div class="course-modules__card-context">
+              <h3 class="course-modules__card-heading">What you&rsquo;ll study</h3>
+              <p class="course-modules__card-desc">Key theories and practical frameworks to understand how organisations operate across borders, what&rsquo;s changing, why it&rsquo;s changing, and how organisations can respond and adapt strategy - especially in today&rsquo;s fast-changing, and uncertain global environment.</p>
+            </div>
+            <ul class="course-modules__accordion">
+              <li class="mod-card" tabindex="0">
+                <div class="mod-card__row">
+                  <span class="mod-card__title">Globalisation and global markets</span>
+                  <span class="mod-card__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 19.5 19.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9.75 0C7.82164 0 5.93657 0.571828 4.33319 1.64317C2.72982 2.71452 1.48013 4.23726 0.742179 6.01884C0.00422452 7.80042 -0.188858 9.76082 0.187348 11.6521C0.563554 13.5434 1.49215 15.2807 2.85571 16.6443C4.21928 18.0079 5.95656 18.9365 7.84787 19.3127C9.73919 19.6889 11.6996 19.4958 13.4812 18.7578C15.2627 18.0199 16.7855 16.7702 17.8568 15.1668C18.9282 13.5634 19.5 11.6784 19.5 9.75C19.4973 7.16498 18.4692 4.68661 16.6413 2.85872C14.8134 1.03084 12.335 0.00272983 9.75 0ZM9.75 18C8.11831 18 6.52326 17.5161 5.16655 16.6096C3.80984 15.7031 2.75242 14.4146 2.128 12.9071C1.50358 11.3996 1.3402 9.74085 1.65853 8.14051C1.97685 6.54016 2.76259 5.07015 3.91637 3.91637C5.07016 2.76259 6.54017 1.97685 8.14051 1.65852C9.74085 1.34019 11.3997 1.50357 12.9071 2.12799C14.4146 2.75242 15.7031 3.80984 16.6096 5.16655C17.5162 6.52325 18 8.1183 18 9.75C17.9975 11.9373 17.1275 14.0343 15.5809 15.5809C14.0343 17.1275 11.9373 17.9975 9.75 18ZM14.25 9.75C14.25 9.94891 14.171 10.1397 14.0303 10.2803C13.8897 10.421 13.6989 10.5 13.5 10.5H10.5V13.5C10.5 13.6989 10.421 13.8897 10.2803 14.0303C10.1397 14.171 9.94892 14.25 9.75 14.25C9.55109 14.25 9.36033 14.171 9.21967 14.0303C9.07902 13.8897 9 13.6989 9 13.5V10.5H6C5.80109 10.5 5.61033 10.421 5.46967 10.2803C5.32902 10.1397 5.25 9.94891 5.25 9.75C5.25 9.55109 5.32902 9.36032 5.46967 9.21967C5.61033 9.07902 5.80109 9 6 9H9V6C9 5.80109 9.07902 5.61032 9.21967 5.46967C9.36033 5.32902 9.55109 5.25 9.75 5.25C9.94892 5.25 10.1397 5.32902 10.2803 5.46967C10.421 5.61032 10.5 5.80109 10.5 6V9H13.5C13.6989 9 13.8897 9.07902 14.0303 9.21967C14.171 9.36032 14.25 9.55109 14.25 9.75Z" fill="currentColor"/>
+                    </svg>
+                  </span>
+                </div>
+                <p class="mod-card__desc">How and why business activity spreads across countries</p>
+              </li>
+              <li class="mod-card" tabindex="0">
+                <div class="mod-card__row">
+                  <span class="mod-card__title">Multinational corporations (MNCs)</span>
+                  <span class="mod-card__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 19.5 19.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9.75 0C7.82164 0 5.93657 0.571828 4.33319 1.64317C2.72982 2.71452 1.48013 4.23726 0.742179 6.01884C0.00422452 7.80042 -0.188858 9.76082 0.187348 11.6521C0.563554 13.5434 1.49215 15.2807 2.85571 16.6443C4.21928 18.0079 5.95656 18.9365 7.84787 19.3127C9.73919 19.6889 11.6996 19.4958 13.4812 18.7578C15.2627 18.0199 16.7855 16.7702 17.8568 15.1668C18.9282 13.5634 19.5 11.6784 19.5 9.75C19.4973 7.16498 18.4692 4.68661 16.6413 2.85872C14.8134 1.03084 12.335 0.00272983 9.75 0ZM9.75 18C8.11831 18 6.52326 17.5161 5.16655 16.6096C3.80984 15.7031 2.75242 14.4146 2.128 12.9071C1.50358 11.3996 1.3402 9.74085 1.65853 8.14051C1.97685 6.54016 2.76259 5.07015 3.91637 3.91637C5.07016 2.76259 6.54017 1.97685 8.14051 1.65852C9.74085 1.34019 11.3997 1.50357 12.9071 2.12799C14.4146 2.75242 15.7031 3.80984 16.6096 5.16655C17.5162 6.52325 18 8.1183 18 9.75C17.9975 11.9373 17.1275 14.0343 15.5809 15.5809C14.0343 17.1275 11.9373 17.9975 9.75 18ZM14.25 9.75C14.25 9.94891 14.171 10.1397 14.0303 10.2803C13.8897 10.421 13.6989 10.5 13.5 10.5H10.5V13.5C10.5 13.6989 10.421 13.8897 10.2803 14.0303C10.1397 14.171 9.94892 14.25 9.75 14.25C9.55109 14.25 9.36033 14.171 9.21967 14.0303C9.07902 13.8897 9 13.6989 9 13.5V10.5H6C5.80109 10.5 5.61033 10.421 5.46967 10.2803C5.32902 10.1397 5.25 9.94891 5.25 9.75C5.25 9.55109 5.32902 9.36032 5.46967 9.21967C5.61033 9.07902 5.80109 9 6 9H9V6C9 5.80109 9.07902 5.61032 9.21967 5.46967C9.36033 5.32902 9.55109 5.25 9.75 5.25C9.94892 5.25 10.1397 5.32902 10.2803 5.46967C10.421 5.61032 10.5 5.80109 10.5 6V9H13.5C13.6989 9 13.8897 9.07902 14.0303 9.21967C14.171 9.36032 14.25 9.55109 14.25 9.75Z" fill="currentColor"/>
+                    </svg>
+                  </span>
+                </div>
+                <p class="mod-card__desc">How global firms are structured, managed, and regulated</p>
+              </li>
+              <li class="mod-card" tabindex="0">
+                <div class="mod-card__row">
+                  <span class="mod-card__title">International entry strategies</span>
+                  <span class="mod-card__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 19.5 19.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9.75 0C7.82164 0 5.93657 0.571828 4.33319 1.64317C2.72982 2.71452 1.48013 4.23726 0.742179 6.01884C0.00422452 7.80042 -0.188858 9.76082 0.187348 11.6521C0.563554 13.5434 1.49215 15.2807 2.85571 16.6443C4.21928 18.0079 5.95656 18.9365 7.84787 19.3127C9.73919 19.6889 11.6996 19.4958 13.4812 18.7578C15.2627 18.0199 16.7855 16.7702 17.8568 15.1668C18.9282 13.5634 19.5 11.6784 19.5 9.75C19.4973 7.16498 18.4692 4.68661 16.6413 2.85872C14.8134 1.03084 12.335 0.00272983 9.75 0ZM9.75 18C8.11831 18 6.52326 17.5161 5.16655 16.6096C3.80984 15.7031 2.75242 14.4146 2.128 12.9071C1.50358 11.3996 1.3402 9.74085 1.65853 8.14051C1.97685 6.54016 2.76259 5.07015 3.91637 3.91637C5.07016 2.76259 6.54017 1.97685 8.14051 1.65852C9.74085 1.34019 11.3997 1.50357 12.9071 2.12799C14.4146 2.75242 15.7031 3.80984 16.6096 5.16655C17.5162 6.52325 18 8.1183 18 9.75C17.9975 11.9373 17.1275 14.0343 15.5809 15.5809C14.0343 17.1275 11.9373 17.9975 9.75 18ZM14.25 9.75C14.25 9.94891 14.171 10.1397 14.0303 10.2803C13.8897 10.421 13.6989 10.5 13.5 10.5H10.5V13.5C10.5 13.6989 10.421 13.8897 10.2803 14.0303C10.1397 14.171 9.94892 14.25 9.75 14.25C9.55109 14.25 9.36033 14.171 9.21967 14.0303C9.07902 13.8897 9 13.6989 9 13.5V10.5H6C5.80109 10.5 5.61033 10.421 5.46967 10.2803C5.32902 10.1397 5.25 9.94891 5.25 9.75C5.25 9.55109 5.32902 9.36032 5.46967 9.21967C5.61033 9.07902 5.80109 9 6 9H9V6C9 5.80109 9.07902 5.61032 9.21967 5.46967C9.36033 5.32902 9.55109 5.25 9.75 5.25C9.94892 5.25 10.1397 5.32902 10.2803 5.46967C10.421 5.61032 10.5 5.80109 10.5 6V9H13.5C13.6989 9 13.8897 9.07902 14.0303 9.21967C14.171 9.36032 14.25 9.55109 14.25 9.75Z" fill="currentColor"/>
+                    </svg>
+                  </span>
+                </div>
+                <p class="mod-card__desc">How organisations choose new countries and market routes</p>
+              </li>
+              <li class="mod-card" tabindex="0">
+                <div class="mod-card__row">
+                  <span class="mod-card__title">International Finance</span>
+                  <span class="mod-card__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 19.5 19.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9.75 0C7.82164 0 5.93657 0.571828 4.33319 1.64317C2.72982 2.71452 1.48013 4.23726 0.742179 6.01884C0.00422452 7.80042 -0.188858 9.76082 0.187348 11.6521C0.563554 13.5434 1.49215 15.2807 2.85571 16.6443C4.21928 18.0079 5.95656 18.9365 7.84787 19.3127C9.73919 19.6889 11.6996 19.4958 13.4812 18.7578C15.2627 18.0199 16.7855 16.7702 17.8568 15.1668C18.9282 13.5634 19.5 11.6784 19.5 9.75C19.4973 7.16498 18.4692 4.68661 16.6413 2.85872C14.8134 1.03084 12.335 0.00272983 9.75 0ZM9.75 18C8.11831 18 6.52326 17.5161 5.16655 16.6096C3.80984 15.7031 2.75242 14.4146 2.128 12.9071C1.50358 11.3996 1.3402 9.74085 1.65853 8.14051C1.97685 6.54016 2.76259 5.07015 3.91637 3.91637C5.07016 2.76259 6.54017 1.97685 8.14051 1.65852C9.74085 1.34019 11.3997 1.50357 12.9071 2.12799C14.4146 2.75242 15.7031 3.80984 16.6096 5.16655C17.5162 6.52325 18 8.1183 18 9.75C17.9975 11.9373 17.1275 14.0343 15.5809 15.5809C14.0343 17.1275 11.9373 17.9975 9.75 18ZM14.25 9.75C14.25 9.94891 14.171 10.1397 14.0303 10.2803C13.8897 10.421 13.6989 10.5 13.5 10.5H10.5V13.5C10.5 13.6989 10.421 13.8897 10.2803 14.0303C10.1397 14.171 9.94892 14.25 9.75 14.25C9.55109 14.25 9.36033 14.171 9.21967 14.0303C9.07902 13.8897 9 13.6989 9 13.5V10.5H6C5.80109 10.5 5.61033 10.421 5.46967 10.2803C5.32902 10.1397 5.25 9.94891 5.25 9.75C5.25 9.55109 5.32902 9.36032 5.46967 9.21967C5.61033 9.07902 5.80109 9 6 9H9V6C9 5.80109 9.07902 5.61032 9.21967 5.46967C9.36033 5.32902 9.55109 5.25 9.75 5.25C9.94892 5.25 10.1397 5.32902 10.2803 5.46967C10.421 5.61032 10.5 5.80109 10.5 6V9H13.5C13.6989 9 13.8897 9.07902 14.0303 9.21967C14.171 9.36032 14.25 9.55109 14.25 9.75Z" fill="currentColor"/>
+                    </svg>
+                  </span>
+                </div>
+                <p class="mod-card__desc">Currency, risk, and cross-border financial decisions</p>
+              </li>
+              <li class="mod-card" tabindex="0">
+                <div class="mod-card__row">
+                  <span class="mod-card__title">International HRM</span>
+                  <span class="mod-card__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 19.5 19.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9.75 0C7.82164 0 5.93657 0.571828 4.33319 1.64317C2.72982 2.71452 1.48013 4.23726 0.742179 6.01884C0.00422452 7.80042 -0.188858 9.76082 0.187348 11.6521C0.563554 13.5434 1.49215 15.2807 2.85571 16.6443C4.21928 18.0079 5.95656 18.9365 7.84787 19.3127C9.73919 19.6889 11.6996 19.4958 13.4812 18.7578C15.2627 18.0199 16.7855 16.7702 17.8568 15.1668C18.9282 13.5634 19.5 11.6784 19.5 9.75C19.4973 7.16498 18.4692 4.68661 16.6413 2.85872C14.8134 1.03084 12.335 0.00272983 9.75 0ZM9.75 18C8.11831 18 6.52326 17.5161 5.16655 16.6096C3.80984 15.7031 2.75242 14.4146 2.128 12.9071C1.50358 11.3996 1.3402 9.74085 1.65853 8.14051C1.97685 6.54016 2.76259 5.07015 3.91637 3.91637C5.07016 2.76259 6.54017 1.97685 8.14051 1.65852C9.74085 1.34019 11.3997 1.50357 12.9071 2.12799C14.4146 2.75242 15.7031 3.80984 16.6096 5.16655C17.5162 6.52325 18 8.1183 18 9.75C17.9975 11.9373 17.1275 14.0343 15.5809 15.5809C14.0343 17.1275 11.9373 17.9975 9.75 18ZM14.25 9.75C14.25 9.94891 14.171 10.1397 14.0303 10.2803C13.8897 10.421 13.6989 10.5 13.5 10.5H10.5V13.5C10.5 13.6989 10.421 13.8897 10.2803 14.0303C10.1397 14.171 9.94892 14.25 9.75 14.25C9.55109 14.25 9.36033 14.171 9.21967 14.0303C9.07902 13.8897 9 13.6989 9 13.5V10.5H6C5.80109 10.5 5.61033 10.421 5.46967 10.2803C5.32902 10.1397 5.25 9.94891 5.25 9.75C5.25 9.55109 5.32902 9.36032 5.46967 9.21967C5.61033 9.07902 5.80109 9 6 9H9V6C9 5.80109 9.07902 5.61032 9.21967 5.46967C9.36033 5.32902 9.55109 5.25 9.75 5.25C9.94892 5.25 10.1397 5.32902 10.2803 5.46967C10.421 5.61032 10.5 5.80109 10.5 6V9H13.5C13.6989 9 13.8897 9.07902 14.0303 9.21967C14.171 9.36032 14.25 9.55109 14.25 9.75Z" fill="currentColor"/>
+                    </svg>
+                  </span>
+                </div>
+                <p class="mod-card__desc">Managing people, leadership, and culture across different regions</p>
+              </li>
+              <li class="mod-card" tabindex="0">
+                <div class="mod-card__row">
+                  <span class="mod-card__title">Corporate social responsibility</span>
+                  <span class="mod-card__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 19.5 19.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9.75 0C7.82164 0 5.93657 0.571828 4.33319 1.64317C2.72982 2.71452 1.48013 4.23726 0.742179 6.01884C0.00422452 7.80042 -0.188858 9.76082 0.187348 11.6521C0.563554 13.5434 1.49215 15.2807 2.85571 16.6443C4.21928 18.0079 5.95656 18.9365 7.84787 19.3127C9.73919 19.6889 11.6996 19.4958 13.4812 18.7578C15.2627 18.0199 16.7855 16.7702 17.8568 15.1668C18.9282 13.5634 19.5 11.6784 19.5 9.75C19.4973 7.16498 18.4692 4.68661 16.6413 2.85872C14.8134 1.03084 12.335 0.00272983 9.75 0ZM9.75 18C8.11831 18 6.52326 17.5161 5.16655 16.6096C3.80984 15.7031 2.75242 14.4146 2.128 12.9071C1.50358 11.3996 1.3402 9.74085 1.65853 8.14051C1.97685 6.54016 2.76259 5.07015 3.91637 3.91637C5.07016 2.76259 6.54017 1.97685 8.14051 1.65852C9.74085 1.34019 11.3997 1.50357 12.9071 2.12799C14.4146 2.75242 15.7031 3.80984 16.6096 5.16655C17.5162 6.52325 18 8.1183 18 9.75C17.9975 11.9373 17.1275 14.0343 15.5809 15.5809C14.0343 17.1275 11.9373 17.9975 9.75 18ZM14.25 9.75C14.25 9.94891 14.171 10.1397 14.0303 10.2803C13.8897 10.421 13.6989 10.5 13.5 10.5H10.5V13.5C10.5 13.6989 10.421 13.8897 10.2803 14.0303C10.1397 14.171 9.94892 14.25 9.75 14.25C9.55109 14.25 9.36033 14.171 9.21967 14.0303C9.07902 13.8897 9 13.6989 9 13.5V10.5H6C5.80109 10.5 5.61033 10.421 5.46967 10.2803C5.32902 10.1397 5.25 9.94891 5.25 9.75C5.25 9.55109 5.32902 9.36032 5.46967 9.21967C5.61033 9.07902 5.80109 9 6 9H9V6C9 5.80109 9.07902 5.61032 9.21967 5.46967C9.36033 5.32902 9.55109 5.25 9.75 5.25C9.94892 5.25 10.1397 5.32902 10.2803 5.46967C10.421 5.61032 10.5 5.80109 10.5 6V9H13.5C13.6989 9 13.8897 9.07902 14.0303 9.21967C14.171 9.36032 14.25 9.55109 14.25 9.75Z" fill="currentColor"/>
+                    </svg>
+                  </span>
+                </div>
+                <p class="mod-card__desc">Ethics, sustainability, and responsible global business</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="course-modules__focus-card">
+            <div class="course-modules__card-context course-modules__card-context--dark">
+              <h3 class="course-modules__card-heading course-modules__card-heading--light">What you&rsquo;ll focus on</h3>
+              <p class="course-modules__card-desc course-modules__card-desc--light">The bigger questions you&rsquo;ll be able to answer based on the forces shaping international business</p>
+            </div>
+            <ul class="course-modules__focus-list">
+              <li>How global trade, investment, and finance are developed and regulated</li>
+              <li>The changing role of governments (the state) in the global economy</li>
+              <li>How business and society influence each other as companies expand internationally</li>
+              <li>Different ways to understand global business, including varieties of capitalism and competing perspectives on globalisation</li>
+              <li>How to formulate and implement global strategy</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="course-modules__footer reveal">
+          <div class="course-modules__practice">
+            <p class="course-modules__practice-title">Practice-led learning</p>
+            <p class="course-modules__lede">Teaching moves from core concepts to applied practice: lectures, seminars, workshops, and simulations.</p>
+            <p class="course-modules__lede">Assessment follows the same principle, combining assignments, case studies, group projects, exams, and a final-year dissertation or research project.</p>
+          </div>
+          <div class="course-modules__cta-row">
+            <a class="course-modules__cta" href="#structure-heading">
+              <span>Explore course modules</span>
+              <span class="course-modules__cta-icon" aria-hidden="true">
+                <img src="home-assets/Imagery/Icons/arrow-right-small-dark.svg" alt="" width="18" height="15">
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="course-benefits" aria-labelledby="course-benefits-heading">
+        <div class="course-benefits__intro reveal">
+          <h2 id="course-benefits-heading" class="course-benefits__heading">Course benefits</h2>
+          <p class="course-benefits__lede">Shape a pathway that fits your goals, with the flexibility to customise your experience, backed by real-world support.</p>
+        </div>
+
+        <div class="course-benefits__grid reveal-group">
+          <div class="benefit-card reveal">
+            <span class="benefit-card__icon-wrapper"><img class="benefit-card__icon" src="home-assets/Imagery/Icons/benefit-degree-path.svg" alt=""></span>
+            <p class="benefit-card__desc">Customisable degree path, with student exchange and paid placement</p>
+          </div>
+          <div class="benefit-card reveal">
+            <span class="benefit-card__icon-wrapper"><img class="benefit-card__icon" src="home-assets/Imagery/Icons/benefit-research-placement.svg" alt=""></span>
+            <p class="benefit-card__desc">Paid research and one year industry placement to add to your skill-set</p>
+          </div>
+          <div class="benefit-card reveal">
+            <span class="benefit-card__icon-wrapper"><img class="benefit-card__icon" src="home-assets/Imagery/Icons/benefit-small-group-teaching.svg" alt=""></span>
+            <p class="benefit-card__desc">Dynamic learning with small-group teaching, client projects, collaborations</p>
+          </div>
+          <div class="benefit-card reveal">
+            <span class="benefit-card__icon-wrapper"><img class="benefit-card__icon" src="home-assets/Imagery/Icons/benefit-entrepreneurial-guidance.svg" alt=""></span>
+            <p class="benefit-card__desc">Entrepreneurial and venture guidance if you want to build your own business</p>
+          </div>
+          <div class="benefit-card reveal">
+            <span class="benefit-card__icon-wrapper"><img class="benefit-card__icon" src="home-assets/Imagery/Icons/benefit-academic-advising.svg" alt=""></span>
+            <p class="benefit-card__desc">Personalised academic and career advising from day 1</p>
+          </div>
+          <div class="benefit-card reveal">
+            <span class="benefit-card__icon-wrapper"><img class="benefit-card__icon" src="home-assets/Imagery/Icons/benefit-alumni-community.svg" alt=""></span>
+            <p class="benefit-card__desc">You&rsquo;ll join a global alumni community who can open doors, beyond your graduation</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="immersions" aria-labelledby="immersions-heading">
+        <div class="immersions__intro reveal">
+          <div class="immersions__intro-inner">
+            <h2 id="immersions-heading" class="immersions__heading">Expand your graduation with international study and work experiences</h2>
+            <div class="immersions__row">
+              <div class="immersions__lede-col">
+                <p class="immersions__lede">Customise your degree path with a work placement year, or study at 250+ partner universities, or travel for short-term global projects to experience cross-cultural links and how businesses work across the world.</p>
+              </div>
+              <div class="immersions__why-col">
+                <div class="immersions__why-block">
+                  <p class="immersions__why-title">Why should you do it?</p>
+                  <ul class="immersions__why-list">
+                    <li>Develop industry-specific skills and knowledge</li>
+                    <li>Increase commercial acumen and occupational awareness</li>
+                    <li>Network with potential graduate employers</li>
+                    <li>Earn a salary, and return to your final year with experience behind you</li>
+                  </ul>
+                </div>
+                <div class="immersions__cta-row">
+                  <a class="course-modules__cta" href="#">
+                    <span>Know about immersions</span>
+                    <span class="course-modules__cta-icon" aria-hidden="true">
+                      <img src="home-assets/Imagery/Icons/arrow-right-small-dark.svg" alt="" width="18" height="15">
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="immersions__cards reveal-group">
+          <div class="immersion-card immersion-card--light reveal">
+            <div class="immersion-card__text">
+              <h3 class="immersion-card__title">International study</h3>
+              <p class="immersion-card__desc">Study at any of our 250+ partner universities in 39 countries for a year</p>
+            </div>
+            <div class="immersion-card__media">
+              <img class="immersion-card__image" src="home-assets/Imagery/Homepage%20immagery/immersion-international-study.jpg" alt="A student holding a folder, talking with a peer on a staircase" loading="lazy">
+            </div>
+          </div>
+
+          <div class="immersion-card immersion-card--dark reveal">
+            <div class="immersion-card__text">
+              <h3 class="immersion-card__title">Work placement</h3>
+              <p class="immersion-card__desc">Spend 9 to 12 months working full-time in a company aligned with your career goals, and see how businesses build, scale, and run.</p>
+            </div>
+            <div class="immersion-card__media">
+              <img class="immersion-card__image" src="home-assets/Imagery/Homepage%20immagery/immersion-work-placement.jpg" alt="A student holding folders in an office" loading="lazy">
+            </div>
+          </div>
+
+          <div class="immersion-card immersion-card--light reveal">
+            <div class="immersion-card__text">
+              <h3 class="immersion-card__title">Short-term global projects</h3>
+              <p class="immersion-card__desc">From multinationals to startups, learn how business decisions are made, and how companies operate on the ground.</p>
+            </div>
+            <div class="immersion-card__media">
+              <img class="immersion-card__image" src="home-assets/Imagery/Homepage%20immagery/immersion-short-term-global-projects.png" alt="Three colleagues reviewing work together on a laptop" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="accreditations" aria-labelledby="accreditations-heading">
+        <div class="accreditations__intro reveal">
+          <div class="accreditations__intro-inner">
+            <h2 id="accreditations-heading" class="accreditations__heading">Benefit from our industry network and aligned learning</h2>
+            <p class="accreditations__lede">The university&rsquo;s industry relationships translate into partner projects and placement opportunities. These give you real contexts to test your cross-cultural and business judgement, grow your professional confidence, and explore career paths.</p>
+          </div>
+        </div>
+
+        <div class="accreditations__bar reveal">
+          <div class="accreditations__bar-info">
+            <p class="accreditations__bar-kicker">This course is accredited by</p>
+            <p class="accreditations__bar-title">&lsquo;Triple Crown&rsquo; accredited for global credibility</p>
+            <p class="accreditations__bar-desc">Only 1% of business schools worldwide hold this triple crown. Each is an independent check on teaching, programme design, and industry relevance.</p>
+          </div>
+          <div class="accreditations__bar-logos">
+            <div class="accreditation-logo">
+              <img class="accreditation-logo__image" src="home-assets/Imagery/Accreditation%20logos/aacsb-accredited-logo.png" alt="AACSB Accredited">
+              <p class="accreditation-logo__desc">Association of Advanced Collegiate School of Business accreditation for business administration and accounting degrees</p>
+            </div>
+            <div class="accreditation-logo">
+              <img class="accreditation-logo__image" src="home-assets/Imagery/Accreditation%20logos/amba-accredited-logo.png" alt="AMBA Accredited">
+              <p class="accreditation-logo__desc">Held highest accreditation from Association of MBAs for highest standard of postgraduate business education</p>
+            </div>
+            <div class="accreditation-logo">
+              <img class="accreditation-logo__image" src="home-assets/Imagery/Accreditation%20logos/equis-accredited-logo.png" alt="EQUIS Accredited">
+              <p class="accreditation-logo__desc">Accreditation from European Quality Improvement System for management and business administration</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="career-pathways-wrap reveal">
+          <div class="career-pathways">
+            <div class="career-pathways__intro">
+              <h3 id="careers-heading" class="career-pathways__heading">Career directions this course supports</h3>
+              <p class="career-pathways__lede">The strategic, analytical and global business judgement you build on this course supports a wide range of roles, and entrepreneurial ambitions of your own.</p>
+            </div>
+
+            <div class="career-icons">
+              <div class="career-icon">
+                <span class="career-icon__badge"><img class="career-icon__glyph" src="home-assets/Imagery/Icons/globe.svg" alt=""></span>
+                <div class="career-icon__text">
+                  <p class="career-icon__title">Growth analyst</p>
+                  <p class="career-icon__subtitle">International business</p>
+                </div>
+              </div>
+              <div class="career-icon">
+                <span class="career-icon__badge"><img class="career-icon__glyph" src="home-assets/Imagery/Icons/chart-line.svg" alt=""></span>
+                <div class="career-icon__text">
+                  <p class="career-icon__title">Brand/Category analyst</p>
+                  <p class="career-icon__subtitle">Strategic marketing</p>
+                </div>
+              </div>
+              <div class="career-icon">
+                <span class="career-icon__badge"><img class="career-icon__glyph" src="home-assets/Imagery/Icons/users.svg" alt=""></span>
+                <div class="career-icon__text">
+                  <p class="career-icon__title">Management consultant</p>
+                  <p class="career-icon__subtitle">Consulting and advisory</p>
+                </div>
+              </div>
+              <div class="career-icon">
+                <span class="career-icon__badge"><img class="career-icon__glyph" src="home-assets/Imagery/Icons/chart-pie.svg" alt=""></span>
+                <div class="career-icon__text">
+                  <p class="career-icon__title">Finance analyst</p>
+                  <p class="career-icon__subtitle">Corporate finance</p>
+                </div>
+              </div>
+              <div class="career-icon">
+                <span class="career-icon__badge"><img class="career-icon__glyph" src="home-assets/Imagery/Icons/cog.svg" alt=""></span>
+                <div class="career-icon__text">
+                  <p class="career-icon__title">Logistics analyst</p>
+                  <p class="career-icon__subtitle">Trade/Supply chain</p>
+                </div>
+              </div>
+              <div class="career-icon">
+                <span class="career-icon__badge"><img class="career-icon__glyph" src="home-assets/Imagery/Icons/rocket.svg" alt=""></span>
+                <div class="career-icon__text">
+                  <p class="career-icon__title">Entrepreneur</p>
+                  <p class="career-icon__subtitle">Venture/Personal business</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="career-pathways__trust">
+              <p class="career-pathways__trust-label">A few of the businesses that have hired our graduates</p>
+              <div class="career-pathways__trust-logos">
+                <div class="trust-logo-cell">
+                  <img class="trust-logo-cell__image" src="home-assets/Imagery/Homepage%20company%20logos/Accenture-logo-1536x864%201.webp" alt="Accenture">
+                </div>
+                <div class="trust-logo-cell">
+                  <img class="trust-logo-cell__image" src="home-assets/Imagery/Homepage%20company%20logos/Whitbread-logo.png" alt="Whitbread">
+                </div>
+                <div class="trust-logo-cell">
+                  <img class="trust-logo-cell__image" src="home-assets/Imagery/Homepage%20company%20logos/Capita-logo.png" alt="Capita">
+                </div>
+                <div class="trust-logo-cell">
+                  <img class="trust-logo-cell__image" src="home-assets/Imagery/Homepage%20company%20logos/Ernst-Young-EY-logo.png" alt="EY">
+                </div>
+                <div class="trust-logo-cell">
+                  <img class="trust-logo-cell__image" src="home-assets/Imagery/Homepage%20company%20logos/KPMG-logo.png" alt="KPMG">
+                </div>
+                <div class="trust-logo-cell">
+                  <img class="trust-logo-cell__image" src="home-assets/Imagery/Homepage%20company%20logos/Amazon-logo.png" alt="Amazon">
+                </div>
+                <div class="trust-logo-cell">
+                  <img class="trust-logo-cell__image" src="home-assets/Imagery/Homepage%20company%20logos/Barclays-logo.png" alt="Barclays">
+                </div>
+                <div class="trust-logo-cell">
+                  <img class="trust-logo-cell__image" src="home-assets/Imagery/Homepage%20company%20logos/British-Airways-logo.png" alt="British Airways">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="career-support reveal">
+          <div class="career-support__inner">
+            <p class="career-support__title">Career support</p>
+            <p class="career-support__desc">Our Careers Service is one of the largest and best in the world, with strong employer links. Through the ncl+ initiative, every student gets access to an extensive range of career opportunities.</p>
+          </div>
+          <div class="career-support__cta-row">
+            <a class="course-modules__cta" href="#">
+              <span>Learn about career services</span>
+              <span class="course-modules__cta-icon" aria-hidden="true">
+                <img src="home-assets/Imagery/Icons/arrow-right-small-dark.svg" alt="" width="18" height="15">
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="who-for" aria-labelledby="entry-requirements-heading">
+        <div class="who-for__intro reveal">
+          <h2 id="entry-requirements-heading" class="who-for__heading">Who this course is for</h2>
+          <p class="who-for__lede">This course is for students aiming at international business careers, as analysts, consultants, or aspiring entrepreneurs. Check the minimum qualifications you&rsquo;ll need to apply.</p>
+        </div>
+
+        <div class="who-for__requirements reveal">
+          <p class="who-for__kicker">Requirements</p>
+          <div class="requirement-table">
+            <div class="requirement-row">
+              <p class="requirement-row__label">A Level</p>
+              <p class="requirement-row__value">ABB</p>
+            </div>
+            <div class="requirement-row">
+              <p class="requirement-row__label">IB</p>
+              <p class="requirement-row__value">32 points</p>
+            </div>
+            <div class="requirement-row">
+              <p class="requirement-row__label">ICSE/CBSE</p>
+              <p class="requirement-row__value">A2</p>
+            </div>
+            <div class="requirement-row">
+              <p class="requirement-row__label">State</p>
+              <p class="requirement-row__value">A</p>
+            </div>
+          </div>
+          <div class="who-for__cta-row">
+            <a class="course-modules__cta" href="#">
+              <span>Check full entry requirements</span>
+              <span class="course-modules__cta-icon" aria-hidden="true">
+                <img src="home-assets/Imagery/Icons/arrow-right-small-dark.svg" alt="" width="18" height="15">
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="fees-wrap">
+        <section class="fees" aria-labelledby="fees-heading">
+          <div class="fees__intro reveal">
+            <h2 id="fees-heading" class="fees__heading">Understand the investment</h2>
+            <p class="fees__lede">See the tuition fees, scholarships and funding options available for your Newcastle degree in India.</p>
+          </div>
+
+          <div class="fees__requirements reveal">
+            <div class="fees__block">
+              <p class="fees__kicker">Fees for your Newcastle degree in India</p>
+              <div class="fees-table">
+                <div class="fees-table__header">
+                  <span>Student type</span>
+                  <span>Indicative tuition fee</span>
+                </div>
+                <div class="fees-table__rows">
+                  <div class="fees-row">
+                    <p class="fees-row__label">Indian student</p>
+                    <p class="fees-row__value">INR 12,00,000 lakh/year</p>
+                  </div>
+                  <div class="fees-row">
+                    <p class="fees-row__label">International student</p>
+                    <p class="fees-row__value">INR 14,00,000 lakh/year</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="fees__block fees__block--tight">
+              <p class="fees__kicker">Funding your degree</p>
+              <div class="fees-tags">
+                <span>Scholarships available</span>
+                <span>Funding options</span>
+                <span>Payment options</span>
+              </div>
+            </div>
+
+            <div class="fees__cta-row">
+              <a class="fees__cta" href="#">
+                <span>View fees and funding</span>
+                <span class="fees__cta-icon" aria-hidden="true">
+                  <img src="home-assets/Imagery/Icons/arrow-right-white.svg" alt="" width="18" height="15">
+                </span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="home-assets/script.js"></script>
+</body>
+</html>
