@@ -54,38 +54,39 @@
       --primary-midblue-heading: #0173bc;
       --secondary-richblue-background: #013a67;
 
-      /* Typography */
-      --font-heading: 'Derailed', Georgia, 'Times New Roman', serif;
+      /* Typography — fluid tokens, kept in sync with style.css: design value
+         at the 1728 frame, scaling down via clamp() */
+      --font-heading: 'Derailed', 'Helvetica Neue', Helvetica, Arial, sans-serif;
       --font-body: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 
-      --text-heading-size: 52px;
-      --text-heading-line-height: 56px;
+      --text-heading-size: clamp(32px, 3.01vw, 52px);
+      --text-heading-line-height: 1.077;
       --text-heading-letter-spacing: -1.24px;
       --text-heading-weight: 700;
 
-      --text-heading2-size: 48px;
-      --text-heading2-line-height: 52px;
+      --text-heading2-size: clamp(30px, 2.78vw, 48px);
+      --text-heading2-line-height: 1.083;
       --text-heading2-letter-spacing: -1.24px;
 
-      --text-subheading-size: 28px;
-      --text-subheading-line-height: 32px;
+      --text-subheading-size: clamp(22px, 1.62vw, 28px);
+      --text-subheading-line-height: 1.143;
       --text-subheading-letter-spacing: -0.4px;
 
-      --text-body-size: 20px;
-      --text-body-line-height: 26px;
+      --text-body-size: clamp(17px, 1.16vw, 20px);
+      --text-body-line-height: 1.3;
       --text-body-letter-spacing: -0.08px;
       --text-body-weight: 400;
 
       --text-body-bold-weight: 700;
 
-      --text-cta-size: 20px;
-      --text-cta-line-height: 24px;
+      --text-cta-size: clamp(17px, 1.16vw, 20px);
+      --text-cta-line-height: 1.2;
       --text-cta-letter-spacing: -0.2px;
       --text-cta-weight: 500;
 
-      /* Layout — fixed single-frame canvas per Figma (1728x1024, 80px side margins) */
-      --frame-width: 1728px;
-      --section-padding: 80px;
+      /* Layout — fluid frame: 1728 design canvas scaling down with the viewport */
+      --frame-width: min(1728px, 100%);
+      --section-padding: clamp(20px, 4.63vw, 80px);
     }
 
     /* ==========================================================================
@@ -347,7 +348,7 @@
       flex-direction: column;
       align-items: flex-start;
       width: 100%;
-      padding: 24px 180px;
+      padding: 24px clamp(20px, 10.42vw, 180px);
       background: rgba(5, 20, 53, 0.8);
     }
 
@@ -356,6 +357,7 @@
       flex-direction: column;
       align-items: flex-start;
       gap: 40px;
+      width: 100%;
     }
 
     .course-hero__title-block {
@@ -363,6 +365,7 @@
       flex-direction: column;
       justify-content: center;
       gap: 2px;
+      max-width: 100%;
       padding-inline: 24px;
       border-left: 8px solid #da1934;
     }
@@ -380,6 +383,7 @@
     .course-hero__title {
       margin: 0;
       width: 856px;
+      max-width: 100%;
       font-family: var(--font-heading);
       font-weight: var(--text-heading-weight);
       font-size: var(--text-heading-size);
@@ -450,11 +454,16 @@
       background: #051435;
     }
 
+    /* The Figma row is 1364px, but seven tabs plus the "Register your
+       interest" CTA need ~1420px: at 1364 the CTA covered the Admissions
+       tab (same root cause as the IBM page's in-page-nav divergence).
+       fit-content keeps every tab and CTA at design spacing, centred. */
     .course-tabs__row {
       display: flex;
       align-items: center;
       gap: 40px;
-      width: 1364px;
+      width: fit-content;
+      min-width: min(1364px, 100%);
       max-width: 100%;
     }
 
@@ -466,6 +475,12 @@
       margin: 0;
       padding: 0;
       list-style: none;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .course-tabs__list::-webkit-scrollbar {
+      display: none;
     }
 
     .course-tabs__link {
@@ -857,6 +872,7 @@
     .immersions__lede {
       margin: 0;
       width: 424px;
+      max-width: 100%;
       font-family: var(--font-body);
       font-weight: var(--text-body-weight);
       font-size: var(--text-body-size);
@@ -870,6 +886,7 @@
       flex-direction: column;
       gap: 24px;
       width: 620px;
+      max-width: 100%;
     }
 
     .immersions__why-block {
@@ -1023,6 +1040,7 @@
       flex-direction: column;
       align-items: flex-start;
       gap: 12px;
+      width: min(800px, 100%);
     }
 
     .accreditations__heading {
@@ -1062,6 +1080,7 @@
       display: flex;
       flex-direction: column;
       flex: 1 1 0;
+      min-width: 0;
       gap: 12px;
       padding-block: 12px;
     }
@@ -1118,6 +1137,7 @@
     .accreditation-logo__image {
       height: 64px;
       width: auto;
+      max-width: 100%;
       object-fit: contain;
       object-position: left;
     }
@@ -1156,6 +1176,7 @@
       flex-direction: column;
       align-items: flex-start;
       gap: 12px;
+      width: min(800px, 100%);
     }
 
     .career-pathways__heading {
@@ -1267,6 +1288,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      flex-wrap: wrap;
       width: 100%;
     }
 
@@ -2158,6 +2180,233 @@
         transform: none;
       }
     }
+
+    /* ==========================================================================
+       Responsive layer — same system as style.css: the mock is a fixed 1728
+       canvas; below it the frame is fluid, type scales via the clamp() tokens,
+       and these rules reflow the fixed-width rows.
+       ========================================================================== */
+    @media (max-width: 1440px) {
+      .who-for__intro,
+      .who-for__requirements,
+      .fees__intro,
+      .fees__requirements,
+      .closing__intro,
+      .closing__media {
+        flex: 1 1 0;
+        width: auto;
+        min-width: 0;
+      }
+
+      .accreditations__bar {
+        flex-wrap: wrap;
+        row-gap: 12px;
+      }
+    }
+
+    @media (max-width: 1280px) {
+      .course-modules__row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .course-modules__study-card,
+      .course-modules__focus-card {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        flex: 0 0 auto;
+      }
+
+      .immersions__intro-inner {
+        width: 100%;
+      }
+
+      .immersions__row {
+        flex-direction: column;
+      }
+
+      .immersions__why-col {
+        width: 100%;
+      }
+
+      .immersions__lede {
+        width: 100%;
+      }
+
+      .immersions__cards {
+        justify-content: center;
+        gap: 24px;
+      }
+
+      .course-benefits__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .benefit-card {
+        width: 100%;
+      }
+
+      .career-icons {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 24px;
+      }
+
+      .career-pathways__trust-logos {
+        flex-wrap: wrap;
+      }
+    }
+
+    @media (max-width: 1100px) {
+      .nav {
+        flex-wrap: wrap;
+        row-gap: 4px;
+        padding-block: 10px;
+      }
+
+      .nav__links {
+        order: 3;
+        flex: 1 1 100%;
+        overflow-x: auto;
+        scrollbar-width: none;
+      }
+
+      .nav__links::-webkit-scrollbar {
+        display: none;
+      }
+
+      .who-for {
+        flex-direction: column;
+      }
+
+      .who-for__intro,
+      .who-for__requirements {
+        width: 100%;
+      }
+
+      .fees {
+        flex-direction: column;
+        padding-inline: 24px;
+      }
+
+      .fees__intro,
+      .fees__requirements {
+        width: 100%;
+        min-width: 0;
+      }
+
+      .fees__block {
+        width: 100%;
+      }
+
+      .closing {
+        flex-direction: column;
+      }
+
+      .closing__intro,
+      .closing__media {
+        width: 100%;
+      }
+
+      /* stacking context: cards MUST keep flex-basis auto in a column, or
+         they collapse to zero height (same bug the homepage cards shipped) */
+      .related-courses__row {
+        flex-direction: column;
+      }
+
+      .course-card {
+        flex: 0 0 auto;
+        max-width: none;
+        width: 100%;
+      }
+
+      .site-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 28px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .course-hero {
+        height: auto;
+        min-height: 559px;
+        padding-top: 120px;
+      }
+
+      .course-hero__facts {
+        flex-wrap: wrap;
+        row-gap: 12px;
+      }
+
+      .course-tabs__row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        width: 100%;
+        min-width: 0;
+      }
+
+      .course-tabs .cta {
+        align-self: flex-start;
+      }
+
+      /* the stacked tab bar is taller; keep jumped-to headings clear of it */
+      main [id] {
+        scroll-margin-top: 190px;
+      }
+
+      .accreditations__bar-logos {
+        flex: 1 1 100%;
+        min-width: 0;
+        max-width: 100%;
+        flex-wrap: wrap;
+        border-left: 0;
+        padding-left: 0;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav__actions .nav__search span {
+        display: none;
+      }
+
+      .course-modules__study-card,
+      .course-modules__focus-card {
+        padding: 20px;
+      }
+
+      .course-benefits__grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .accreditation-logo {
+        width: 100%;
+      }
+
+      .fees-tags {
+        flex-wrap: wrap;
+        row-gap: 8px;
+      }
+
+      .fees-table__header span:first-child,
+      .fees-row__label {
+        width: auto;
+        flex: 1 1 auto;
+      }
+
+      .accreditations__bar-desc {
+        width: 100%;
+      }
+
+      .site-footer__cta {
+        white-space: normal;
+        text-align: left;
+        height: auto;
+        min-height: 48px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -2677,11 +2926,11 @@
                 <div class="fees-table__rows">
                   <div class="fees-row">
                     <p class="fees-row__label">Indian student</p>
-                    <p class="fees-row__value">INR 12,00,000 lakh/year</p>
+                    <p class="fees-row__value">INR 12 lakh/year</p>
                   </div>
                   <div class="fees-row">
                     <p class="fees-row__label">International student</p>
-                    <p class="fees-row__value">INR 14,00,000 lakh/year</p>
+                    <p class="fees-row__value">INR 14 lakh/year</p>
                   </div>
                 </div>
               </div>
