@@ -2004,7 +2004,6 @@ a {
 
 .ncl-global__card--uk {
   background: var(--secondary-richblue-background);
-  justify-content: center;
 }
 
 .ncl-global__card--singapore {
@@ -2022,8 +2021,20 @@ a {
   overflow: hidden;
 }
 
+/* The UK card's image tops out level with the other two (all cards share the
+   40px padding) and grows to absorb the card's spare height, so its last CTA
+   lands level with theirs (Ajith, 14 Aug — it used to centre its content,
+   leaving a gap above the image and a short column below). */
 .ncl-global__card--uk .ncl-global__media {
-  height: 232px;
+  flex: 1 1 auto;
+  height: auto;
+  min-height: 232px;
+  position: relative;
+}
+
+.ncl-global__card--uk .ncl-global__media img {
+  position: absolute;
+  inset: 0;
 }
 
 .ncl-global__card--singapore .ncl-global__media {
