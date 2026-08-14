@@ -171,6 +171,10 @@ Ajith supplied three card photos (numbered by card position) plus Business Manag
 - Homepage IBM course card (media + arrow CTA) now links to `course-detail.html`. Note: the homepage no longer references `course-page-ibm.html` anywhere - the old page remains in the repo but is unlinked from the flow.
 Verified: tab stickiness and cursor states asserted, homepage click-through navigates, zero overflow 360-1928, seven-width checks green.
 
+### Update, 14 Aug: study/focus cards share the row proportionally
+
+Ajith spotted the focus card collapsing at mid widths: the study card was fixed at 800px, so in the 1281-1728 band every lost pixel came out of the focus card alone (at ~1490 it was down to ~520px). Both cards now flex at their 1728 design ratio (flex-grow 800 vs 728, basis 0), so they shrink together - ratio holds at ~1.087 across the whole band, the 1728 rendering is visually unchanged (796/732 vs the design's 800/728), and the 1280 stack is untouched. Verified across the band and with the full sweeps.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").

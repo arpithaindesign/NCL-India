@@ -609,15 +609,17 @@
       overflow: hidden;
     }
 
+    /* The two cards share the row at their 1728 design ratio (800:728),
+       so narrower viewports shrink both proportionally instead of taking
+       everything out of the focus card. */
     .course-modules__study-card {
-      flex-shrink: 0;
-      width: 800px;
-      max-width: 100%;
+      flex: 800 1 0;
+      min-width: 0;
       background: var(--tint-lightblue-2);
     }
 
     .course-modules__focus-card {
-      flex: 1 0 0;
+      flex: 728 1 0;
       min-width: 0;
       justify-content: space-between;
       background: var(--secondary-richblue-background);
