@@ -205,6 +205,10 @@ Per Ajith's mock, the "Understand the investment" navy band now spans the full f
 
 Clicking anywhere on a course card now follows the card's media link (script.js delegate: non-link clicks inside .course-card trigger the media anchor; real links like the arrow CTA still handle themselves). Animation behaviour untouched - image and arrow button only. Since script.js is shared, the course-detail related cards inherit the same behaviour (harmless: their links are all "#"). Verified: body/title clicks navigate to course-detail.html on the IBM card, CTA still navigates, placeholder cards stay put. Redeployed live.
 
+### Update, 14 Aug: copy alignment resolved by Arpitha's review - one change applied
+
+Arpitha reviewed the 12-flag reconciliation list; Ajith's ruling: apply only flag 1, ignore the rest. Applied: hero H1 gains the doc's leading "A" ("A business degree built for your global career, from India"). Everything else stays as Arpitha built it - her explicit rejections (practice CTA stays "Explore course modules", network heading keeps "and aligned learning", Triple Crown keeps "for global credibility", 1% claim keeps "this triple crown"), her indifferents (study-card intro, why-bullets 2/4, fees "available", benefits wording), and the ambiguous items (immersions heading, benefits) all closed as keep-as-built. Note: her "NCL uses 'work' placement" comment was also set aside by Ajith's ruling - the card keeps "Paid placement" from the earlier IBM-treatment port. The full doc alignment I had staged in the working tree was reverted before this single change; no pending markers were added. The copy-reconciliation thread is CLOSED.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").

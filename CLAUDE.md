@@ -80,7 +80,7 @@ Open the changed page via `file:///Users/ajithsmacmini4/Projects_Mini/NCL%20Buil
 ## Current open items (as of 14 Aug 2026, end of day)
 
 Course page (`course-detail.html`):
-- **Copy reconciliation deferred by Ajith ("remind me")**: 12 wording mismatches against the review doc (Arpitha's Figma text vs the doc's accepted state), plus the masthead's missing Eligibility fact and mostly-absent `.pending` markers. Full flag list in the build-report entry "course-detail copy reconciled against the review doc"; the suggestion-state decode (entrepreneurs / minimum / 12 / 14) is already done.
+- Copy reconciliation CLOSED (14 Aug): Arpitha reviewed the 12-flag list; Ajith ruled "apply flag 1, ignore the rest" - only the hero H1 leading "A" was applied; her Figma wording stands everywhere else. The masthead Eligibility gap and the absent `.pending` markers remain un-ruled (the doc's masthead block is itself still draft).
 - The founding-cohort sentence ("Admissions for the founding cohort open ahead of the September 2028 intake.") was dropped from the closing section per Ajith's mock — it was bracket-tracked doc copy, so Harsh may want it re-homed.
 - Closing headline is now Option 2 "Start the conversation" (decided via Ajith's mock); the doc still shows both options.
 - AACSB description as supplied reads "Association of Advanced Collegiate School of Business"; the accreditor's actual name is "Association to Advance Collegiate Schools of Business" — flagged, awaiting confirmation.
