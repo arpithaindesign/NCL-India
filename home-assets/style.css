@@ -619,16 +619,12 @@ a {
 }
 
 .course-card__cta:hover .course-card__cta-icon,
-.course-card__cta:focus-visible .course-card__cta-icon,
-.course-card:hover .course-card__cta-icon,
-.course-card:focus-within .course-card__cta-icon {
+.course-card__cta:focus-visible .course-card__cta-icon {
   transform: translateX(2px);
 }
 
 .course-card__cta:hover,
-.course-card__cta:focus-visible,
-.course-card:hover .course-card__cta,
-.course-card:focus-within .course-card__cta {
+.course-card__cta:focus-visible {
   background: #051435;
   color: #fbfbfb;
 }
