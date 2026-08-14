@@ -1,0 +1,2614 @@
+{
+  "extractedAt": "2026-08-13T17:30:12.771Z",
+  "figmaFileKey": "",
+  "figmaFileName": "Newcastle India_Website Plan",
+  "pageId": "69:464",
+  "pageName": "Course Page",
+  "components": [
+    {
+      "componentName": "Mod 1",
+      "description": "",
+      "componentSetId": "1511:5211",
+      "variantProperties": [
+        {
+          "name": "Show PlusCircle#1511:1",
+          "values": [],
+          "default": true
+        },
+        {
+          "name": "State",
+          "values": [
+            "Default",
+            "expand"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Show PlusCircle#1511:1": {
+            "propName": "show pluscircle#1511:1",
+            "type": "enum",
+            "values": []
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1511:5210",
+          "properties": {
+            "State": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 440,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1511:5201",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Globalisation and global markets",
+              "content": "Globalisation and global markets",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 12,
+            "paddingRight": 12,
+            "paddingBottom": 12,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 10,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": []
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#2A2A2A",
+              "align": "INSIDE"
+            }
+          ],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1511:5212",
+          "properties": {
+            "State": "expand"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 440,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1511:5216",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Globalisation and global markets",
+              "content": "Globalisation and global markets",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            },
+            {
+              "name": "How and why business activity spreads across countries",
+              "content": "How and why business activity spreads across countries",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 12,
+            "paddingRight": 12,
+            "paddingBottom": 12,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 12,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 247",
+                  "How and why business activity spreads across countries"
+                ],
+                "value": 12,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#2A2A2A",
+              "align": "INSIDE"
+            }
+          ],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "State=Default",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 247",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Globalisation and global markets",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "State=expand",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 247",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Globalisation and global markets",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "How and why business activity spreads across countries",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "Mod 2",
+      "description": "",
+      "componentSetId": "1511:5222",
+      "variantProperties": [
+        {
+          "name": "Show PlusCircle#1511:1",
+          "values": [],
+          "default": true
+        },
+        {
+          "name": "State",
+          "values": [
+            "Default",
+            "expand"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Show PlusCircle#1511:1": {
+            "propName": "show pluscircle#1511:1",
+            "type": "enum",
+            "values": []
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1511:5223",
+          "properties": {
+            "State": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1511:5227",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Multinational corporations (MNCs)",
+              "content": "Multinational corporations (MNCs)",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 12,
+            "paddingRight": 12,
+            "paddingBottom": 12,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 10,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "HUG",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": []
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#2A2A2A",
+              "align": "INSIDE"
+            }
+          ],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1511:5228",
+          "properties": {
+            "State": "expand"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 440,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1511:5232",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Multinational corporations (MNCs)",
+              "content": "Multinational corporations (MNCs)",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            },
+            {
+              "name": "How global firms are structured, managed, and regulated",
+              "content": "How global firms are structured, managed, and regulated",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 12,
+            "paddingRight": 12,
+            "paddingBottom": 12,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 12,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 247",
+                  "How global firms are structured, managed, and regulated"
+                ],
+                "value": 12,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#2A2A2A",
+              "align": "INSIDE"
+            }
+          ],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "State=Default",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 247",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Multinational corporations (MNCs)",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "State=expand",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 247",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Multinational corporations (MNCs)",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "How global firms are structured, managed, and regulated",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "Mod 3",
+      "description": "",
+      "componentSetId": "1511:5234",
+      "variantProperties": [
+        {
+          "name": "Show PlusCircle#1511:1",
+          "values": [],
+          "default": true
+        },
+        {
+          "name": "State",
+          "values": [
+            "Default",
+            "expand"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Show PlusCircle#1511:1": {
+            "propName": "show pluscircle#1511:1",
+            "type": "enum",
+            "values": []
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1511:5235",
+          "properties": {
+            "State": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 440,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1511:5239",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "International entry strategies",
+              "content": "International entry strategies",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 12,
+            "paddingRight": 12,
+            "paddingBottom": 12,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 10,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": []
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#2A2A2A",
+              "align": "INSIDE"
+            }
+          ],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1511:5240",
+          "properties": {
+            "State": "expand"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 440,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1511:5244",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "International entry strategies",
+              "content": "International entry strategies",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            },
+            {
+              "name": "How organisations choose new countries and market routes ",
+              "content": "How organisations choose new countries and market routes ",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 12,
+            "paddingRight": 12,
+            "paddingBottom": 12,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 12,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 247",
+                  "How organisations choose new countries and market routes "
+                ],
+                "value": 12,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#2A2A2A",
+              "align": "INSIDE"
+            }
+          ],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "State=Default",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 247",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "International entry strategies",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "State=expand",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 247",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "International entry strategies",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "How organisations choose new countries and market routes ",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "Mod 4",
+      "description": "",
+      "componentSetId": "1511:5246",
+      "variantProperties": [
+        {
+          "name": "Show PlusCircle#1511:1",
+          "values": [],
+          "default": true
+        },
+        {
+          "name": "State",
+          "values": [
+            "Default",
+            "expand"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Show PlusCircle#1511:1": {
+            "propName": "show pluscircle#1511:1",
+            "type": "enum",
+            "values": []
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1511:5247",
+          "properties": {
+            "State": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 440,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1511:5251",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "International Finance",
+              "content": "International Finance",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 12,
+            "paddingRight": 12,
+            "paddingBottom": 12,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 10,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": []
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#2A2A2A",
+              "align": "INSIDE"
+            }
+          ],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1511:5252",
+          "properties": {
+            "State": "expand"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 440,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1511:5256",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "International Finance",
+              "content": "International Finance",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            },
+            {
+              "name": "Currency, risk, and cross-border financial decisions",
+              "content": "Currency, risk, and cross-border financial decisions",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 12,
+            "paddingRight": 12,
+            "paddingBottom": 12,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 12,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 247",
+                  "Currency, risk, and cross-border financial decisions"
+                ],
+                "value": 12,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#2A2A2A",
+              "align": "INSIDE"
+            }
+          ],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "State=Default",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 247",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "International Finance",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "State=expand",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 247",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "International Finance",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Currency, risk, and cross-border financial decisions",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "Mod 5",
+      "description": "",
+      "componentSetId": "1511:5258",
+      "variantProperties": [
+        {
+          "name": "Show PlusCircle#1511:1",
+          "values": [],
+          "default": true
+        },
+        {
+          "name": "State",
+          "values": [
+            "Default",
+            "expand"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Show PlusCircle#1511:1": {
+            "propName": "show pluscircle#1511:1",
+            "type": "enum",
+            "values": []
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1511:5259",
+          "properties": {
+            "State": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 440,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1511:5263",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "International HRM",
+              "content": "International HRM",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 12,
+            "paddingRight": 12,
+            "paddingBottom": 12,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 10,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": []
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#2A2A2A",
+              "align": "INSIDE"
+            }
+          ],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1511:5264",
+          "properties": {
+            "State": "expand"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 440,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1511:5268",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "International HRM",
+              "content": "International HRM",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            },
+            {
+              "name": "Managing people, leadership, and culture across different regions ",
+              "content": "Managing people, leadership, and culture across different regions ",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 12,
+            "paddingRight": 12,
+            "paddingBottom": 12,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 12,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 247",
+                  "Managing people, leadership, and culture across different regions "
+                ],
+                "value": 12,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#2A2A2A",
+              "align": "INSIDE"
+            }
+          ],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "State=Default",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 247",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "International HRM",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "State=expand",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 247",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "International HRM",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Managing people, leadership, and culture across different regions ",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        }
+      ]
+    },
+    {
+      "componentName": "Mod 6",
+      "description": "",
+      "componentSetId": "1511:5270",
+      "variantProperties": [
+        {
+          "name": "Show PlusCircle#1511:1",
+          "values": [],
+          "default": true
+        },
+        {
+          "name": "State",
+          "values": [
+            "Default",
+            "expand"
+          ],
+          "default": "Default"
+        }
+      ],
+      "structure": {
+        "type": "container",
+        "hasIcon": false,
+        "hasText": false,
+        "children": []
+      },
+      "propMapping": {
+        "variants": {
+          "Show PlusCircle#1511:1": {
+            "propName": "show pluscircle#1511:1",
+            "type": "enum",
+            "values": []
+          }
+        },
+        "booleans": {},
+        "content": {}
+      },
+      "defaultContent": {
+        "text": "",
+        "iconName": null
+      },
+      "eventHandlers": [],
+      "accessibility": {
+        "role": null,
+        "ariaLabel": null,
+        "tabIndex": 0
+      },
+      "variants": [
+        {
+          "variantId": "1511:5271",
+          "properties": {
+            "State": "Default"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 440,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1511:5275",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Corporate social responsibility",
+              "content": "Corporate social responsibility",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 12,
+            "paddingRight": 12,
+            "paddingBottom": 12,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 10,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": []
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#2A2A2A",
+              "align": "INSIDE"
+            }
+          ],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        },
+        {
+          "variantId": "1511:5276",
+          "properties": {
+            "State": "expand"
+          },
+          "dimensions": {
+            "width": {
+              "mode": "FIXED",
+              "value": 440,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "height": {
+              "mode": "HUG",
+              "value": null,
+              "variableName": null,
+              "variableId": null,
+              "min": null,
+              "max": null
+            },
+            "aspectRatio": null,
+            "isResponsive": false
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#CEE8F7"
+            }
+          ],
+          "icons": [
+            {
+              "name": "Vector",
+              "type": "VECTOR",
+              "libraryName": null,
+              "iconName": null,
+              "iconId": "1511:5280",
+              "fallbackSvg": null,
+              "size": 19.500003814697266,
+              "color": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#000000"
+              }
+            }
+          ],
+          "textNodes": [
+            {
+              "name": "Corporate social responsibility",
+              "content": "Corporate social responsibility",
+              "textStyleName": "Text-Subheading-2",
+              "textStyleId": "S:2193f1bcd296db50472375f87de97b27e2cb26b5,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Medium",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 24
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.20000000298023224
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            },
+            {
+              "name": "Ethics, sustainability, and responsible global business",
+              "content": "Ethics, sustainability, and responsible global business",
+              "textStyleName": "Text-Body",
+              "textStyleId": "S:9370059a502530aff989b9e112ba27ea9deb8b4a,",
+              "fontFamily": "Helvetica Neue",
+              "fontSize": 20,
+              "fontWeight": "Regular",
+              "lineHeight": {
+                "unit": "PIXELS",
+                "value": 26
+              },
+              "letterSpacing": {
+                "unit": "PIXELS",
+                "value": -0.07999999821186066
+              },
+              "textColor": {
+                "variableName": null,
+                "variableId": null,
+                "lightModeValue": null,
+                "darkModeValue": null,
+                "fallbackColor": "#2A2A2A"
+              }
+            }
+          ],
+          "nestedComponents": [],
+          "layout": {
+            "mode": "VERTICAL",
+            "primaryAxisAlignItems": "MIN",
+            "counterAxisAlignItems": "MIN",
+            "paddingTop": 12,
+            "paddingRight": 12,
+            "paddingBottom": 12,
+            "paddingLeft": 12,
+            "paddingVariableName": null,
+            "paddingVariableId": null,
+            "itemSpacing": 12,
+            "itemSpacingVariableName": null,
+            "itemSpacingVariableId": null,
+            "layoutSizingHorizontal": "FIXED",
+            "layoutSizingVertical": "HUG"
+          },
+          "spacing": {
+            "internal": [
+              {
+                "between": [
+                  "Frame 247",
+                  "Ethics, sustainability, and responsible global business"
+                ],
+                "value": 12,
+                "variableName": null,
+                "variableId": null
+              }
+            ]
+          },
+          "cornerRadius": {
+            "variableName": null,
+            "variableId": null,
+            "fallbackValue": 0,
+            "isUniform": true,
+            "topLeft": 0,
+            "topRight": 0,
+            "bottomLeft": 0,
+            "bottomRight": 0
+          },
+          "strokes": [
+            {
+              "type": "SOLID",
+              "variableName": null,
+              "variableId": null,
+              "lightModeValue": null,
+              "darkModeValue": null,
+              "fallbackColor": "#2A2A2A",
+              "align": "INSIDE"
+            }
+          ],
+          "effects": [],
+          "states": {
+            "hover": null,
+            "active": null,
+            "focus": null,
+            "disabled": null
+          },
+          "conditionalChildren": [],
+          "transitions": {
+            "background": {
+              "duration": 200,
+              "easing": "ease-in-out",
+              "property": "background-color"
+            }
+          }
+        }
+      ],
+      "conditionalChildren": [
+        {
+          "name": "State=Default",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 247",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Corporate social responsibility",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "Default"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "State=expand",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Frame 247",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Corporate social responsibility",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "PlusCircle",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Vector",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        },
+        {
+          "name": "Ethics, sustainability, and responsible global business",
+          "visibleWhen": {
+            "State": "expand"
+          },
+          "requiredProps": []
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
