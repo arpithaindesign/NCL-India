@@ -83,6 +83,12 @@
       --text-cta-line-height: 1.2;
       --text-cta-letter-spacing: -0.2px;
       --text-cta-weight: 500;
+      /* Optical centring for CTA labels (15 Aug change request) — see the
+         matching note in style.css. Helvetica Neue Medium's line box is
+         asymmetric, so geometric centring leaves the cap band high by
+         cap/2 - (ascent - descent)/2 = .0885em. Font characteristics
+         are untouched. */
+      --cta-optical-shift: 0.0885em;
 
       /* Layout — fluid frame: 1728 design canvas scaling down with the viewport */
       --frame-width: min(1728px, 100%);
@@ -286,6 +292,7 @@
       line-height: var(--text-cta-line-height);
       letter-spacing: var(--text-cta-letter-spacing);
       color: var(--color-text-body);
+      transform: translateY(var(--cta-optical-shift));
     }
 
     .cta__icon {
@@ -1998,11 +2005,12 @@
       border-block-start: 1px solid var(--color-stroke-highlight);
     }
 
+    /* Identical to style.css — the wrap guard that used to live here was
+       masking a copy divergence, not a styling one (15 Aug change request). */
     .course-card__meta-list {
       display: flex;
       align-items: center;
-      flex-wrap: wrap;
-      gap: 4px 8px;
+      gap: 8px;
       margin: 0;
       padding: 0;
       list-style: none;
@@ -2012,10 +2020,6 @@
       line-height: var(--text-body-line-height);
       letter-spacing: var(--text-body-letter-spacing);
       color: var(--text-body-colour);
-    }
-
-    .course-card__meta-list li {
-      white-space: nowrap;
     }
 
     .course-card__meta-list li + li {
@@ -2128,6 +2132,11 @@
       color: var(--text-body-colour);
     }
 
+    /* The footer CTA's label is a bare span; same optical nudge as .cta__label. */
+    .site-footer__cta > span:first-child {
+      transform: translateY(var(--cta-optical-shift));
+    }
+
     .site-footer__cta-icon {
       display: flex;
       width: 24px;
@@ -2142,40 +2151,10 @@
     }
 
     /* ==========================================================================
-       Motion — identical to index.html
+       Motion — identical to index.html. The scroll-linked fade-reveal was
+       removed on Harsh's instruction, 15 Aug 2026 (no progressive scroll).
        ========================================================================== */
-    .reveal {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
-      transition-delay: var(--reveal-delay, 0s);
-      will-change: opacity, transform;
-    }
-
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .reveal-group > :nth-child(2) {
-      --reveal-delay: 0.08s;
-    }
-
-    .reveal-group > :nth-child(3) {
-      --reveal-delay: 0.16s;
-    }
-
-    .reveal-group > :nth-child(4) {
-      --reveal-delay: 0.24s;
-    }
-
     @media (prefers-reduced-motion: reduce) {
-      .reveal {
-        opacity: 1;
-        transform: none;
-        transition: none;
-      }
-
       .course-card__image {
         transition: none;
       }
@@ -2536,7 +2515,7 @@
       </nav>
 
       <section class="course-modules" aria-labelledby="structure-heading">
-        <div class="course-modules__intro reveal">
+        <div class="course-modules__intro">
           <h2 id="structure-heading" class="course-modules__heading">A business degree built for your global career, from India</h2>
           <div class="course-modules__intro-body">
             <p class="course-modules__lede">This degree prepares you for the world of international business: the skills to operate across borders, and the judgement to lead there. You graduate fluent in global business.</p>
@@ -2548,7 +2527,7 @@
           </div>
         </div>
 
-        <div class="course-modules__row reveal">
+        <div class="course-modules__row">
           <div class="course-modules__study-card">
             <div class="course-modules__card-context">
               <h3 class="course-modules__card-heading">What you&rsquo;ll study</h3>
@@ -2639,7 +2618,7 @@
           </div>
         </div>
 
-        <div class="course-modules__footer reveal">
+        <div class="course-modules__footer">
           <div class="course-modules__practice">
             <p class="course-modules__practice-title">Practice-led learning</p>
             <p class="course-modules__lede">Teaching moves from core concepts to applied practice: lectures, seminars, workshops, and simulations.</p>
@@ -2657,7 +2636,7 @@
       </section>
 
       <section class="immersions" aria-labelledby="immersions-heading">
-        <div class="immersions__intro reveal">
+        <div class="immersions__intro">
           <div class="immersions__intro-inner">
             <h2 id="immersions-heading" class="immersions__heading">Expand your graduation with international study and work experiences</h2>
             <div class="immersions__row">
@@ -2687,8 +2666,8 @@
           </div>
         </div>
 
-        <div class="immersions__cards reveal-group">
-          <div class="immersion-card reveal">
+        <div class="immersions__cards">
+          <div class="immersion-card">
             <div class="immersion-card__text">
               <h3 class="immersion-card__title">International study</h3>
               <p class="immersion-card__desc">Study at any of our 250+ partner universities in 39 countries for a year.</p>
@@ -2698,7 +2677,7 @@
             </div>
           </div>
 
-          <div class="immersion-card reveal">
+          <div class="immersion-card">
             <div class="immersion-card__text">
               <h3 class="immersion-card__title">Paid placement</h3>
               <p class="immersion-card__desc">Spend 9 to 12 months working full-time in a company aligned with your career goals, and see how businesses build, scale, and run <span class="pending">in different markets</span>.</p>
@@ -2708,7 +2687,7 @@
             </div>
           </div>
 
-          <div class="immersion-card reveal">
+          <div class="immersion-card">
             <div class="immersion-card__text">
               <h3 class="immersion-card__title">Short-term global projects</h3>
               <p class="immersion-card__desc">From multinationals to startups, learn how business decisions are made, and how companies operate on the ground.</p>
@@ -2721,14 +2700,14 @@
       </section>
 
       <section class="accreditations" aria-labelledby="accreditations-heading">
-        <div class="accreditations__intro reveal">
+        <div class="accreditations__intro">
           <div class="accreditations__intro-inner">
             <h2 id="accreditations-heading" class="accreditations__heading">Benefit from our industry network and aligned learning</h2>
             <p class="accreditations__lede">The university&rsquo;s industry relationships translate into partner projects and placement opportunities. These give you real contexts to test your cross-cultural and business judgement, grow your professional confidence, and explore career paths.</p>
           </div>
         </div>
 
-        <div class="accreditations__bar reveal">
+        <div class="accreditations__bar">
           <div class="accreditations__bar-info">
             <p class="accreditations__bar-kicker">This course is accredited by</p>
             <p class="accreditations__bar-title">&lsquo;Triple Crown&rsquo; accredited for global credibility</p>
@@ -2750,7 +2729,7 @@
           </div>
         </div>
 
-        <div class="career-pathways-wrap reveal">
+        <div class="career-pathways-wrap">
           <div class="career-pathways">
             <div class="career-pathways__intro">
               <h3 id="careers-heading" class="career-pathways__heading">Career directions this course supports</h3>
@@ -2834,7 +2813,7 @@
           </div>
         </div>
 
-        <div class="career-support reveal">
+        <div class="career-support">
           <div class="career-support__inner">
             <p class="career-support__title">Career support</p>
             <p class="career-support__desc">Our Careers Service is one of the largest and best in the world, with strong employer links. Through the ncl+ initiative, every student gets access to an extensive range of career opportunities.</p>
@@ -2851,33 +2830,33 @@
       </section>
 
       <section class="course-benefits" aria-labelledby="course-benefits-heading">
-        <div class="course-benefits__intro reveal">
+        <div class="course-benefits__intro">
           <h2 id="course-benefits-heading" class="course-benefits__heading">Course benefits</h2>
           <p class="course-benefits__lede">Shape a pathway that fits your goals, with the flexibility to customise your experience, backed by real-world support.</p>
         </div>
 
-        <div class="course-benefits__grid reveal-group">
-          <div class="benefit-card reveal">
+        <div class="course-benefits__grid">
+          <div class="benefit-card">
             <span class="benefit-card__icon-wrapper"><img class="benefit-card__icon" src="home-assets/Imagery/Icons/benefit-degree-path.svg" alt=""></span>
             <p class="benefit-card__desc">Customisable degree path, with student exchange and paid placement</p>
           </div>
-          <div class="benefit-card reveal">
+          <div class="benefit-card">
             <span class="benefit-card__icon-wrapper"><img class="benefit-card__icon" src="home-assets/Imagery/Icons/benefit-research-placement.svg" alt=""></span>
             <p class="benefit-card__desc">Paid research and one year industry placement to add to your skill-set</p>
           </div>
-          <div class="benefit-card reveal">
+          <div class="benefit-card">
             <span class="benefit-card__icon-wrapper"><img class="benefit-card__icon" src="home-assets/Imagery/Icons/benefit-small-group-teaching.svg" alt=""></span>
             <p class="benefit-card__desc">Dynamic learning with small-group teaching, client projects, collaborations</p>
           </div>
-          <div class="benefit-card reveal">
+          <div class="benefit-card">
             <span class="benefit-card__icon-wrapper"><img class="benefit-card__icon" src="home-assets/Imagery/Icons/benefit-entrepreneurial-guidance.svg" alt=""></span>
             <p class="benefit-card__desc">Entrepreneurial and venture guidance if you want to build your own business</p>
           </div>
-          <div class="benefit-card reveal">
+          <div class="benefit-card">
             <span class="benefit-card__icon-wrapper"><img class="benefit-card__icon" src="home-assets/Imagery/Icons/benefit-academic-advising.svg" alt=""></span>
             <p class="benefit-card__desc">Personalised academic and career advising from day 1</p>
           </div>
-          <div class="benefit-card reveal">
+          <div class="benefit-card">
             <span class="benefit-card__icon-wrapper"><img class="benefit-card__icon" src="home-assets/Imagery/Icons/benefit-alumni-community.svg" alt=""></span>
             <p class="benefit-card__desc">You&rsquo;ll join a global alumni community who can open doors, beyond your graduation</p>
           </div>
@@ -2885,12 +2864,12 @@
       </section>
 
       <section class="who-for" aria-labelledby="entry-requirements-heading">
-        <div class="who-for__intro reveal">
+        <div class="who-for__intro">
           <h2 id="entry-requirements-heading" class="who-for__heading">Who this course is for</h2>
           <p class="who-for__lede">This course is for students aiming at international business careers, as analysts, consultants, or aspiring entrepreneurs. Check the minimum qualifications you&rsquo;ll need to apply.</p>
         </div>
 
-        <div class="who-for__requirements reveal">
+        <div class="who-for__requirements">
           <p class="who-for__kicker">Requirements</p>
           <div class="requirement-table">
             <div class="requirement-row">
@@ -2923,12 +2902,12 @@
 
       <div class="fees-wrap">
         <section class="fees" aria-labelledby="fees-heading">
-          <div class="fees__intro reveal">
+          <div class="fees__intro">
             <h2 id="fees-heading" class="fees__heading">Understand the investment</h2>
             <p class="fees__lede">See the tuition fees, scholarships and funding options available for your Newcastle degree in India.</p>
           </div>
 
-          <div class="fees__requirements reveal">
+          <div class="fees__requirements">
             <div class="fees__block">
               <p class="fees__kicker">Fees for your Newcastle degree in India</p>
               <div class="fees-table">
@@ -2974,7 +2953,7 @@
         <div class="closing__media" aria-hidden="true">
           <img class="closing__photo" src="assets/img/how-to-apply-nudge.webp" alt="" loading="lazy">
         </div>
-        <div class="closing__band reveal">
+        <div class="closing__band">
           <div class="closing__panel closing__panel--main">
             <h2 id="admissions-heading" class="closing__heading">Start the conversation</h2>
             <p class="closing__lede">If the course fits your plans, register your interest and the admissions team will guide you from there.</p>
@@ -3003,11 +2982,11 @@
       </section>
 
       <section class="related-courses" aria-labelledby="related-heading">
-        <div class="related-courses__intro reveal">
+        <div class="related-courses__intro">
           <h2 id="related-heading" class="related-courses__heading">You may also be interested in</h2>
         </div>
-        <ul class="related-courses__row reveal-group">
-          <li class="course-card reveal">
+        <ul class="related-courses__row">
+          <li class="course-card">
             <a class="course-card__media" href="#">
               <img class="course-card__image" src="assets/img/related-accounting-finance.webp" alt="" loading="lazy">
             </a>
@@ -3016,7 +2995,7 @@
               <p class="course-card__desc">Learn about the academic theory that underpins professional accounting and finance practice, and get equipped with real-world, problem-solving skills.</p>
               <div class="course-card__meta">
                 <ul class="course-card__meta-list">
-                  <li>Newcastle Business School</li>
+                  <li>Business School</li>
                   <li>BSc Honours</li>
                   <li>3 years</li>
                 </ul>
@@ -3029,7 +3008,7 @@
             </div>
           </li>
 
-          <li class="course-card reveal">
+          <li class="course-card">
             <a class="course-card__media" href="#">
               <img class="course-card__image" src="assets/img/related-mei.jpeg" alt="" loading="lazy">
             </a>
@@ -3038,7 +3017,7 @@
               <p class="course-card__desc">Combine business management behaviours and know-how with enterprising skills, entrepreneurial thinking, and innovation management.</p>
               <div class="course-card__meta">
                 <ul class="course-card__meta-list">
-                  <li>Newcastle Business School</li>
+                  <li>Business School</li>
                   <li>BSc Honours</li>
                   <li>3 years</li>
                 </ul>
@@ -3051,7 +3030,7 @@
             </div>
           </li>
 
-          <li class="course-card reveal">
+          <li class="course-card">
             <a class="course-card__media" href="#">
               <img class="course-card__image" src="assets/img/related-business-management.webp" alt="" loading="lazy">
             </a>
@@ -3060,7 +3039,7 @@
               <p class="course-card__desc">Contemporary business practices combined with world-class research through a structured learning strategy that values applied learning.</p>
               <div class="course-card__meta">
                 <ul class="course-card__meta-list">
-                  <li>Newcastle Business School</li>
+                  <li>Business School</li>
                   <li>BSc Honours</li>
                   <li>3 years</li>
                 </ul>

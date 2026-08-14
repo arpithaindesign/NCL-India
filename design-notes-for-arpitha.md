@@ -22,3 +22,15 @@ From the UMM build session, 14 August 2026. These are the points we deliberately
 ## Course-detail sticky tab bar: row widened beyond the 1364 grid
 
 The Figma tab-bar row is 1364px, but seven tabs plus the "Register your interest" CTA need ~1420px at design spacing — at 1364 the CTA covered the Admissions tab. The built page lets the row size to its content (~1458px, centred); every tab keeps the 12/24 padding and the CTA its design size. Same root cause as the earlier in-page-nav note on the first course page ("Register your interest" is wider than the mock's "Apply now"). Happy to instead tighten tab padding or shorten the CTA label if you prefer the row held at 1364.
+
+## Homepage projects carousel and controls (15 Aug)
+
+From Ajith's and Harsh's design-fixes list, built and now live in the page:
+
+8. **Carousel bleeds to the right frame edge.** The projects row no longer stops at the section's 80px right margin - it runs to the edge of the frame so cards clip at the screen edge, per the reference image in the fixes doc. The left text column is untouched in content; it does return to its intended 640px width, because it had been absorbing all of the row's shrink.
+
+9. **Carousel controls are left-aligned** under the first card, not centred under the row as your component has them. Ajith's call, matching the same reference image. Say if you would rather keep them centred.
+
+10. **Search-bar placeholder** is now "Enter search keyword". The homepage design still shows "Enter keyword for subject area or course name" - worth updating the file so the long version does not get reapplied. (Same class of problem as the stale footer export in point 5.)
+
+11. **Primary CTA labels carry a .0885em optical nudge.** Geometric centring left the visible cap band high in the button, because Helvetica Neue Medium's line box is asymmetric (ascent .714em vs descent .191em against a .700em cap height). The nudge centres the cap band, level with the arrow. No font characteristics changed. If your Figma buttons are set with the same line height, they will show the same optical lift.
