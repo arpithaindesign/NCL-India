@@ -201,6 +201,10 @@ Verified: zero overflow 360-1928, seven-width checks green, closing rendered aga
 
 Per Ajith's mock, the "Understand the investment" navy band now spans the full frame width (the Figma design inset it by the 80px wrap padding - overridden on his call). Content aligns to the 1364 grid via padding-inline: max(40px, calc((100% - 1364px)/2)): heading inset 182px at 1728, 40px through the fluid band, 24px stacked. Verified at 1728/1440/1200/768, zero overflow 360-1928, seven-width checks green, redeployed live.
 
+### Update, 14 Aug: whole degree card clickable on the homepage
+
+Clicking anywhere on a course card now follows the card's media link (script.js delegate: non-link clicks inside .course-card trigger the media anchor; real links like the arrow CTA still handle themselves). Animation behaviour untouched - image and arrow button only. Since script.js is shared, the course-detail related cards inherit the same behaviour (harmless: their links are all "#"). Verified: body/title clicks navigate to course-detail.html on the IBM card, CTA still navigates, placeholder cards stay put. Redeployed live.
+
 ### Remaining conflicts needing decision
 1. **Employer strip claim.** "A few of the businesses that have hired our graduates" (`.pending`): the India campus has no graduates yet (first intake 2028), so this needs approval or a rewrite.
 2. **Career support wording.** Harsh's open comment above ("Adapt language to suit India").

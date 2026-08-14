@@ -75,3 +75,15 @@ if (revealTargets.length && !prefersReducedMotion && 'IntersectionObserver' in w
 } else {
   revealTargets.forEach((el) => el.classList.add('is-visible'));
 }
+
+// Whole degree card acts as a link to the card's media href; real links
+// inside the card (the arrow CTA) still handle themselves. Only the image
+// and arrow button animate on hover - the card itself never moves.
+document.querySelectorAll('.course-card').forEach((card) => {
+  const link = card.querySelector('.course-card__media');
+  if (!link) return;
+  card.addEventListener('click', (event) => {
+    if (event.target.closest('a')) return;
+    link.click();
+  });
+});
