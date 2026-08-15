@@ -9,7 +9,7 @@ From the UMM build session, 14 August 2026. These are the points we deliberately
 
 3. **Art direction on the photos.** The human scale jumps card to card (waist-up centre, full scene right, three-quarter left), which keeps the row from reading as a set. A consistent framing distance across the three would help. In the build we adjusted crop focus with CSS (`object-position`) as a stopgap: card 1 now crops toward the student rather than the staircase, card 3 crops left.
 
-4. **Trademark in card 3.** The supplied `global projects.webp` shows a laptop with a visible Apple logo. We cropped it out of view in the build, but the logo is still in the source file; a cleared or retouched image would be safer for a live page.
+4. **Trademark in card 3.** The supplied `global projects.webp` shows a laptop with a visible Apple logo. We cropped it out of view in the build, but the logo is still in the source file; a cleared or retouched image would be safer for a live page. **Update 15 Aug: no longer applies to the live course page** — card 3's image was swapped to your new `new-globalprojects` drop (see point 12). The note stands only for the frozen `course-page-ibm.html`, which still uses the original `global-projects.webp`.
 
 ## Carried over from earlier (also logged in build-report.md)
 
@@ -34,3 +34,9 @@ From Ajith's and Harsh's design-fixes list, built and now live in the page:
 10. **Search-bar placeholder** is now "Enter search keyword". The homepage design still shows "Enter keyword for subject area or course name" - worth updating the file so the long version does not get reapplied. (Same class of problem as the stale footer export in point 5.)
 
 11. **Primary CTA labels carry a .0885em optical nudge.** Geometric centring left the visible cap band high in the button, because Helvetica Neue Medium's line box is asymmetric (ascent .714em vs descent .191em against a .700em cap height). The nudge centres the cap band, level with the arrow. No font characteristics changed. If your Figma buttons are set with the same line height, they will show the same optical lift.
+
+## Card imagery swapped to your `new-` drops (15 Aug)
+
+Your four `new-` images (folder `1JIGGMBqCKabejRsILPKIe1RKDpOkA0ZS`) replaced the pixelated card images and are now live. Mapping: `new-cousecard1` → homepage MEI card + course-page related MEI card; `new-coursecard2` → homepage IBM card; `new-internationalstudy` → immersion "International study"; `new-globalprojects` → immersion "Short-term global projects". Crops set per image via `object-position`; the two oversized sources were resized to ~2x display width and re-encoded webp for weight.
+
+12. **Higher-res "Short-term global projects" wanted.** `new-globalprojects` is only 596×335. The immersion card displays at up to ~504×460 (larger on high-res screens), so it renders slightly soft. Could you supply a higher-resolution version, ideally ~1000px+ on the long edge? The other three drops are sharp at their display sizes; this is the only one. (`new-cousecard1` at 732×366 is holding up but is the next-smallest if a larger original is easy.)
