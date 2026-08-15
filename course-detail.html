@@ -1036,14 +1036,14 @@
       object-fit: cover;
     }
 
-    /* crop focus: keep the subject in frame (card 1), lose the branded
-       laptop (card 3) — crops tuned on the IBM page, same source images */
+    /* crop focus: centre the study group (card 1); keep the speaking/
+       listening pair in frame for card 3 (crops tuned for the new photos) */
     .immersion-card:nth-child(1) .immersion-card__image {
-      object-position: 72% 35%;
+      object-position: center;
     }
 
     .immersion-card:nth-child(3) .immersion-card__image {
-      object-position: 2% center;
+      object-position: 40% center;
     }
 
     /* ==========================================================================
@@ -2710,7 +2710,7 @@
               <p class="immersion-card__desc">Study at any of our 250+ partner universities in 39 countries for a year.</p>
             </div>
             <div class="immersion-card__media">
-              <img class="immersion-card__image" src="assets/img/student-mobility.webp" alt="A student holding a folder, talking with a peer on a staircase" loading="lazy">
+              <img class="immersion-card__image" src="assets/img/immersion-international-study.webp" alt="Students studying together around a table in a university library" loading="lazy">
             </div>
           </div>
 
@@ -2730,7 +2730,7 @@
               <p class="immersion-card__desc">From multinationals to startups, learn how business decisions are made, and how companies operate on the ground.</p>
             </div>
             <div class="immersion-card__media">
-              <img class="immersion-card__image" src="assets/img/global-projects.webp" alt="Three colleagues reviewing work together on a laptop" loading="lazy">
+              <img class="immersion-card__image" src="assets/img/immersion-global-projects.webp" alt="Three colleagues discussing work together at a table" loading="lazy">
             </div>
           </div>
         </div>
@@ -3047,7 +3047,7 @@
 
           <li class="course-card">
             <a class="course-card__media" href="#">
-              <img class="course-card__image" src="assets/img/related-mei.jpeg" alt="" loading="lazy">
+              <img class="course-card__image" src="assets/img/related-mei.webp" alt="" loading="lazy" style="object-position: 30% center;">
             </a>
             <div class="course-card__body">
               <h3 class="course-card__title">Management, Entrepreneurship and Innovation</h3>
