@@ -2066,6 +2066,31 @@
       border-inline-start: 1px solid var(--color-stroke-highlight);
     }
 
+    /* Narrow 3-up band: shrink the meta so the longest label stays on one
+       line instead of wrapping (Ajith, 15 Aug — matches style.css; card
+       widths are identical to the homepage at a given viewport). */
+    @media (min-width: 1101px) and (max-width: 1400px) {
+      .course-card__meta-list {
+        font-size: clamp(11px, calc(1.55vw - 5.5px), var(--text-body-size));
+      }
+
+      .course-card__meta-list li {
+        white-space: nowrap;
+      }
+    }
+
+    /* Stacked phone widths: full-width card is ~320-380px, too tight for the
+       longest meta, so shrink to keep one line (matches style.css). */
+    @media (max-width: 440px) {
+      .course-card__meta-list {
+        font-size: clamp(11px, calc(5.625vw - 7.75px), var(--text-body-size));
+      }
+
+      .course-card__meta-list li {
+        white-space: nowrap;
+      }
+    }
+
     .course-card__cta {
       display: flex;
       align-items: center;
