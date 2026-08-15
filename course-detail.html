@@ -1926,8 +1926,10 @@
     }
 
     /* ==========================================================================
-       Related courses — homepage course-card component (style.css), on this
-       page's 1364px content width. Content from course-page-ibm.html.
+       Related courses — homepage course-card component (style.css). Row widened
+       to 1568px (3 x 496 + 2 x 40) so the cards match the homepage's 496px width
+       and fixed 654px height, per the 15 Aug card-spacing doc; this deliberately
+       runs wider than the 1364 fees/who-for grid. Content from course-page-ibm.html.
        ========================================================================== */
     .related-courses {
       display: flex;
@@ -1940,7 +1942,7 @@
     }
 
     .related-courses__intro {
-      width: 1364px;
+      width: 1568px;
       max-width: 100%;
     }
 
@@ -1957,7 +1959,7 @@
     .related-courses__row {
       display: flex;
       gap: 40px;
-      width: 1364px;
+      width: 1568px;
       max-width: 100%;
       margin: 0;
       padding: 0;
